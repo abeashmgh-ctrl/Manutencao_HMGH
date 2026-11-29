@@ -124,3 +124,52 @@
 | **21.03** | Existem registros de fator de potência, harmônicos, desequilíbrio e níveis de tensão? Quais correções são necessárias? | ⏳ Pendente | |
 | **21.04** | Quais profissionais estão autorizados e qualificados para operar as instalações? Como é controlado o acesso? | ⏳ Pendente | |
 | **21.05** | Quantos nobreaks existem, quais cargas atendem e qual a autonomia comprovada? Há baterias ou componentes pendentes? | ⏳ Pendente | |
+| **21.06** | Qual a contingência para falhas na subestação, transformador e nobreaks? Informar contratos, custos e prazos. | ⏳ Pendente | |
+
+---
+
+## 4.23. Fossa e esgotamento sanitário
+*Fonte: p. 7 do levantamento.*
+
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
+| :--- | :--- | :--- | :--- |
+| **23.01** | Qual a configuração atual de fossas, sumidouros e rede pública, se disponível? O sistema é suficiente para a demanda hospitalar? | ⏳ Pendente | |
+| **23.02** | Apresentar projeto de esgotamento, histórico de sucção, limpeza, desobstrução e destinação dos resíduos. | ⏳ Pendente | |
+| **23.03** | Existem extravasamentos, retornos, odores ou obstruções? Os fechos hídricos, sifões e ralos funcionam? | ⏳ Pendente | |
+| **23.04** | Qual a origem da ligação irregular cruzada mencionada? Quais correções são necessárias no trecho entre fossa e decantação e nas redes pluvial e sanitária? | ⏳ Pendente | |
+| **23.05** | Quais tampas e caixas precisam de reparo? Existem riscos ambientais ou sanitários identificados? | ⏳ Pendente | |
+| **23.06** | Qual o investimento para regularização definitiva, responsáveis, prazos e contingência durante interrupções? | ⏳ Pendente | |
+
+---
+
+## 4.27. Oxigênio, gases medicinais e vácuo clínico
+*Fonte: p. 8 do levantamento.*
+
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
+| :--- | :--- | :--- | :--- |
+| **27.01** | Qual a capacidade do tanque de oxigênio líquido, consumo médio e autonomia? Existe sistema de reserva e plano para atrasos de fornecimento? | ⏳ Pendente | |
+| **27.02** | Apresentar contratos de fornecimento e manutenção, cobertura de serviços e custos mensais. | ⏳ Pendente | |
+| **27.03** | Os sistemas de distribuição, alarmes e centrais estão operacionais? Há registros de vazamentos ou quedas de pressão? | ⏳ Pendente | |
+| **27.04** | Apresentar inventário de pontos de oxigênio e vácuo por setor, laudos de estanqueidade, testes e indisponibilidades. | ⚠️ Ressalva VISA | Conforme Processo VISA nº 20260226 (p. 2), a rede de gases nas enfermarias foi executada nas paredes laterais sem aprovação prévia (projeto original previa parede de fundo). Estrutura impede alteração física; exige formalização *as built*. [Ver Dossiê 4.30](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md) |
+| **27.05** | Existe redundância de vácuo e suporte de contingência para aspiração? Há necessidade de ampliação da rede? | ⏳ Pendente | |
+| **27.06** | Como é garantida a disponibilidade, integridade e rastreabilidade de conectores, fluxômetros, umidificadores, manômetros e demais acessórios? | ⏳ Pendente | |
+| **27.07** | Quais intervenções são necessárias, com orçamento, prazo, responsáveis e medidas de continuidade assistencial? | ⏳ Pendente | |
+
+---
+
+## 4.30. Projeto arquitetônico e regularização sanitária
+*Fonte: p. 9–10 do levantamento.*
+
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
+| :--- | :--- | :--- | :--- |
+| **30.01** | Existe projeto arquitetônico aprovado? Apresentar a última versão, data, protocolos e eventuais condicionantes. | 🔴 Reprovado | **Não aprovado.** O Projeto Arquitetônico e o Memorial Descritivo foram **reprovados** pela Gerência de Vigilância Sanitária de Anápolis em **02/10/2026** (Processo nº **20260226**). [📋 Dossiê Completo 4.30](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md) |
+| **30.02** | Anexar o relatório de reprovação mencionado no levantamento. Qual a data, os itens reprovados, os prazos e as medidas já executadas? | 🔴 Em Análise | Relatório Fiscal emitido em **02/10/2026** contendo **32 exigências técnicas** (CME, Estabilização, Abrigo de Resíduos, Laboratório, Nutrição, Farmácia/CAF, Tomografia/Raio-X e Enfermarias). [📄 Baixar Relatório VISA PDF](../anexos/relatorio_reprovacao_visa_20260226.pdf) |
+| **30.03** | Qual a situação do alvará sanitário e demais licenças? Existe autorização provisória, restrição formal ou processo de fiscalização em andamento? | 🔴 Pendente | Alvará sanitário condicionado à aprovação do projeto arquitetônico revisado e atendimento das exigências do Processo Fiscal nº **20260226**. |
+| **30.04** | Existem projetos complementares de arquitetura, estrutura, elétrica, hidráulica, climatização, gases e incêndio? Há arquivos digitais e projetos *as built*? | ⚠️ Parcial | Existem pranchas arquitetônicas, memorial descritivo sanitário e cálculos preliminares de blindagem (Radionuclear), porém **incompatibilizados** entre si e sem *as built* atualizado das alterações executadas em obra. |
+| **30.05** | Quais divergências existem entre a estrutura construída, os projetos e os fluxos assistenciais? As disciplinas foram compatibilizadas? | 🔴 Não Conforme | VISA apontou: (1) rede de gases nas paredes laterais das enfermarias e rodapés abaulados em granitina executados sem aprovação; (2) ambientes com nomes duplicados/divergentes entre pranchas na Nutrição e Farmácia/CAF; (3) medidas divergentes na Tomografia; (4) fluxos cruzados na CME. [Ver Lista 32 Itens](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md#3-levantamento-completo-das-adequações-exigidas-por-setor-32-itens) |
+| **30.06** | Quais adequações estão associadas à RDC 50, citada no levantamento, e às exigências dos órgãos competentes? Apresentar parecer técnico e projeto de correção. | 🔴 Pendente | Adequações regidas pela **RDC 50/02** (fluxo CME, isolamento, sala de lavagem no laboratório, climatização/exaustão), **RDC 222/18** (abrigo de resíduos Grupos A, D e E), **RDC 978/25** (sala de coleta laboratorial), **RDC 503/21** (nutrição enteral) e **Levantamento Radiométrico** (Tomografia). |
+| **30.07** | Existe cronograma de renovação do alvará, auditoria interna e atualização dos laudos, PMOC, água, qualidade do ar e controle de pragas? | ⏳ Pendente | A estruturar junto à Engenharia, SCIH e Direção Técnica após levantamento de prazos e orçamentos das adequações do Processo 20260226. |
+| **30.08** | Qual o custo estimado e o prazo para cada adequação? Existe previsão orçamentária municipal ou serviço já contratado? | ⏳ Pendente | Orçamento **a levantar** (requer contratação de arquiteto hospitalar para revisão de pranchas/memorial + planilha orçamentária de obras civis, hidráulicas e HVAC). |
+| **30.09** | A SEMUSA recebeu formalmente as pendências? Quais intervenções cabem à gestão atual, ao Município ou à futura gestora, conforme contrato? | 🟡 Encaminhar | Como o relatório foi emitido pela própria Secretaria Municipal de Saúde (Gerência de Vigilância Sanitária) em 02/10/2026, as pendências estruturais pré-existentes devem ser formalizadas à SEMUSA para definição de custeio (Quesitos S.05/S.06). |
+| **30.10** | Existem garantias de obras ou instalações que possam ser acionadas? Como será registrado o recebimento da infraestrutura com pendências? | 🟡 Formalizar | Todas as 32 exigências do Processo VISA 20260226 estão consolidadas na **Ficha Individual de Pendência (Anexo II)** para constar obrigatoriamente no **Termo de Transferência com Ressalvas**. |
+
