@@ -1,7 +1,7 @@
 * [📊 Painel de Controle Geral](README.md)
 
 * **📂 Setores Individualizados (4.01 a 4.33)**
-  * [4.01 Abrigo de resíduos](setores/4.01_abrigo_residuos.md)
+  * [4.01. Abrigo de resíduos](setores/4.01_abrigo_residuos.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
