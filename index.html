@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HMGH • Manutenção e Infraestrutura Hospitalar</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    .markdown-section table { display: table; width: 100%; font-size: 0.9em; }
+    .markdown-section blockquote { border-left: 4px solid #0056b3; background: #f4f8fb; padding: 10px 15px; }
+    .badge-critica { background: #d9534f; color: white; padding: 2px 6px; border-radius: 4px; font-size: 0.8em; }
+    .badge-alta { background: #f0ad4e; color: white; padding: 2px 6px; border-radius: 4px; font-size: 0.8em; }
+  </style>
+</head>
+<body>
+  <div id="app">Carregando diagnóstico HMGH...</div>
+  <script>
+    window.$docsify = {
+      name: '🏥 HMGH • Infraestrutura',
+      loadSidebar: true,
+      subMaxLevel: 3,
+      auto2top: true,
+      search: {
+        maxAge: 60000,
+        paths: 'auto',
+        placeholder: '🔍 Buscar código (ex: 05.01, UTI, AVCB, OS)...',
+        noData: 'Nenhum registro encontrado.',
+        depth: 4
+      }
+    }
+  </script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/zoom-image.min.js"></script>
+</body>
+</html>
