@@ -47,7 +47,9 @@
   * [4.32. Roçagem e áreas externas](setores/4.32_rocagem_areas_externas.md)
 
 * **📁 Registros Diários (Automático)**
-  
+  * [02/10 - Reprovação VISA (Proc. 20260226)](diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md)
+  * [30/11 - Vistoria Climatização (ISOLAMENTO)](diario/2026-11-30_Vistoria-ISOLAMENTO-Climatizacao.md)
+
 * **📂 Setores Individualizados (4.01 a 4.33)**
   * [4.01. Abrigo de resíduos](setores/4.01_abrigo_residuos.md)
   * [4.02. Acessibilidade](setores/4.02_acessibilidade.md)
