@@ -48,7 +48,7 @@
 
 * **📁 Registros Diários (Automático)**
   * [02/10 - Reprovação VISA (Proc. 20260226)](diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md)
-  * [30/11 - Vistoria Climatização (ISOLAMENTO)](diario/2026-11-30_Vistoria-Isolamento-Climatizacao.md)
+  * [30/11 - Vistoria Climatização (Isolamento)](diario/2026-11-30_Vistoria-Isolamento-Climatizacao.md)
 
 * **📂 Setores Individualizados (4.01 a 4.33)**
   * [4.01. Abrigo de resíduos](setores/4.01_abrigo_residuos.md)
