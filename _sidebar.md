@@ -83,8 +83,14 @@
   * [4.32. Roçagem e áreas externas](setores/4.32_rocagem_areas_externas.md)
   * [4.33. Telhado e cobertura](setores/4.33_telhado_cobertura.md)
 
-* **📅 Rotinas e Checklists Mensais**
+* **📅 Rotinas, Checklists e POPs Mensais**
   * [Painel de Rotinas Mensais](rotinas/README.md)
-  * [CHK-010: Checklist Bebedouros](rotinas/chk_010_bebedouros.md)
+  * [CHK-010: Bebedouros](rotinas/chk_010_bebedouros.md)
   * [CHK-013: Inspeção Setores HMGH](rotinas/chk_013_inspecao_setores_hmgh.md)
+  * [CHK-014: Limpeza Equip. Elétricos](rotinas/chk_014_limpeza_equipamentos_eletricos.md)
+  * [CHK-QDF: Quadro Elétrico](rotinas/chk_quadro_eletrico.md)
+  * [CHK-TEL: Telhado e Calhas](rotinas/chk_telhado.md)
+  * [FRM-MAT: Controle de Materiais](rotinas/frm_controle_materiais.md)
+  * [POP-MAN-003: Gases Medicinais](rotinas/pop_man_003_gases_medicinais.md)
+  * [POP-MAN-009: Gerador de Energia](rotinas/pop_man_009_utilizacao_gerador.md)
 
