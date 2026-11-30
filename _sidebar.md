@@ -84,7 +84,7 @@
   * [4.33. Telhado e cobertura](setores/4.33_telhado_cobertura.md)
 
 * **📅 Rotinas, Checklists e POPs**
-  * [Painel de Rotinas Mensais](rotinas/)
+  * [Painel de Rotinas Mensais](rotinas/painel_rotinas.md)
   * [CHK-010: Bebedouros](rotinas/chk_010_bebedouros.md)
   * [CHK-013: Inspeção Setores HMGH](rotinas/chk_013_inspecao_setores_hmgh.md)
   * [CHK-014: Limpeza Equip. Elétricos](rotinas/chk_014_limpeza_equipamentos_eletricos.md)
