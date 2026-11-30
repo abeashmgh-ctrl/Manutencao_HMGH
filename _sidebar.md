@@ -14,6 +14,7 @@
   * [4.11. Calhas](setores/4.11_calhas.md)
   * [4.12. Camas hospitalares e colchões](setores/4.12_camas_hospitalares_colchoes.md)
   * [4.13. Câmara fria do necrotério](setores/4.13_camara_fria_necroterio.md)
+  * [4.14. Chuveiros elétricos](setores/4.14_chuveiros_eletricos.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
