@@ -32,6 +32,7 @@
   * [4.29. Portas e portões](setores/4.29_portas_portoes.md)
 * [4.30. Projeto arquitetônico e regularização](setores/4.30_projeto_arquitetonico_regularizacao_sanitaria.md)
     * [4.31. Refeitório](setores/4.31_refeitorio.md)
+  * [4.32. Roçagem e áreas externas](setores/4.32_rocagem_areas_externas.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
