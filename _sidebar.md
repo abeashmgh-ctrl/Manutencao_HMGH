@@ -83,4 +83,8 @@
   * [4.32. Roçagem e áreas externas](setores/4.32_rocagem_areas_externas.md)
   * [4.33. Telhado e cobertura](setores/4.33_telhado_cobertura.md)
 
+* **📅 Rotinas e Checklists Mensais**
+  * [Painel de Rotinas Mensais](rotinas/README.md)
+  * [CHK-010: Checklist Bebedouros](rotinas/chk_010_bebedouros.md)
+  * [CHK-013: Inspeção Setores HMGH](rotinas/chk_013_inspecao_setores_hmgh.md)
 
