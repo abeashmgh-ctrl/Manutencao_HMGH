@@ -10,6 +10,7 @@
   * [4.07. Bebedouros](setores/4.07_bebedouros.md)
   * [4.08. Cadeiras e mobiliário de transporte](setores/4.08_cadeiras_mobiliario_transporte.md)
   * [4.09. Caixas-d’água e reservatórios](setores/4.09_caixas_dagua_reservatorios.md)
+  * [4.10. Caixa de gordura](setores/4.10_caixa_gordura.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
