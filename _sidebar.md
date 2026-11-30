@@ -18,6 +18,7 @@
   * [4.15. Central de Material Esterilizado – CME](setores/4.15_cme.md)
   * [4.16. Prevenção e combate a incêndio](setores/4.16_prevencao_combate_incendio.md)
   * [4.17. Cozinha hospitalar](setores/4.17_cozinha_hospitalar.md)
+  * [4.18. Dedetização e controle de pragas](setores/4.18_dedetizacao_controle_pragas.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
