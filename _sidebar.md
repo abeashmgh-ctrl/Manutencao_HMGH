@@ -40,5 +40,12 @@
   * [🟠 Prioridade Alta (13 Áreas)](questionarios/02_altas.md)
   * [🟡 Prioridade Moderada (8 Áreas)](questionarios/03_moderadas.md)
   * [🏛️ Gestão, Contratos, SEMUSA e Anexos](questionarios/gestao_semusa.md)
+    
+* **🏛️ Gestão, Contratos e SEMUSA**
+  * [Bloco 5: Gestão, Equipe e OS](gestao/05_gestao_manutencao_equipe.md)
+  * [Bloco 6: Contratos e Orçamento](gestao/06_contratos_custos_orcamento.md)
+  * [Bloco 7: Áreas Complementares (9 Áreas)](gestao/07_areas_complementares.md)
+  * [Blocos 8–10: SEMUSA e Ata Liderança](gestao/08_questionamentos_semusa_e_reuniao.md)
+  * [Anexo I: Checklist Documentos (18 Itens)](gestao/anexo_01_checklist_documentos.md)
 
 * **📁 Registros Diários (Automático)**
