@@ -17,6 +17,7 @@
   * [4.14. Chuveiros elétricos](setores/4.14_chuveiros_eletricos.md)
   * [4.15. Central de Material Esterilizado – CME](setores/4.15_cme.md)
   * [4.16. Prevenção e combate a incêndio](setores/4.16_prevencao_combate_incendio.md)
+  * [4.17. Cozinha hospitalar](setores/4.17_cozinha_hospitalar.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
