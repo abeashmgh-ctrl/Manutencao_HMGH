@@ -95,3 +95,27 @@
 | **Bloco 7** | [Áreas Complementares (9 Áreas)](gestao/07_areas_complementares.md) | Eng. Clínica, Imagem/Lab, TI, Segurança, Farmácia/Frio, Lavanderia, Patrimônio, SESMT | ⏳ Pendente |
 | **Blocos 8–10** | [Tratativas SEMUSA e Reunião Liderança](gestao/08_questionamentos_semusa_e_reuniao.md) | 10 quesitos SEMUSA (S.01–S.10), Matriz de Responsabilidades e Ata (R.01–R.05) | 🟡 Em Andamento |
 | **Anexo I** | [Checklist Geral de Documentos (18 Itens)](gestao/anexo_01_checklist_documentos.md) | Controle mestre de recebimento de licenças, laudos, projetos, contratos e atas | 🟡 1/18 Parcial |
+
+# 📅 Painel de Rotinas Diárias e Evidências Mensais — HMGH
+
+Controle centralizado das rondas técnicas, checklists operacionais e registros mensais de manutenção preventiva/inspeção do **Hospital Municipal Georges Hajjar – HMGH**.
+
+> **Objetivo Auditável:** Comprovar a execução contínua das rotinas operacionais exigidas pela **ABEAS (Quesito G2.04)**, **ANVISA (RDC 50/02, Portaria 888/21)** e **Vigilância Sanitária de Anápolis**, alimentando mensalmente o dossiê de evidências.
+
+---
+
+## 📋 Catálogo de Checklists Operacionais Ativos
+
+| Código | Documento / Rotina | Periodicidade | Setor Vinculado | Status Mensal (Nov/2026) |
+| :---: | :--- | :---: | :--- | :---: |
+| **CHK-010** | [Checklist de Bebedouros (Higienização, Filtros e Qualidade)](rotinas/chk_010_bebedouros.md) | Diária / Mensal | [4.07. Bebedouros](../setores/4.07_bebedouros.md) | 🟡 Em Implantação |
+| **CHK-013** | [Checklist de Inspeção Geral dos Setores HMGH (Ronda Técnica)](rotinas/chk_013_inspecao_setores_hmgh.md) | Diária / Mensal | [Painel Geral 33 Áreas](../README.md) | 🟡 Em Implantação |
+
+---
+
+## 📁 Repositório de Evidências Mensais (Fechamento por Competência)
+*Salve as planilhas assinadas, fotos e certificados de cada mês na pasta `anexos/rotinas_mensais/` e registre abaixo:*
+
+* **Competência 11/2026 (Novembro):** *Em consolidação (Transição de Gestão).*
+* **Competência 12/2026 (Dezembro):** *Programado.*
+
