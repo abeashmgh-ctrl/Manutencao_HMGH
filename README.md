@@ -98,8 +98,6 @@
 
 # 📅 Painel de Rotinas Diárias, Checklists e POPs — HMGH
 
-> **Objetivo Auditável:** Comprovar a execução contínua das rotinas operacionais exigidas pela **ABEAS (Quesito G2.04)**, **ANVISA (RDC 50/02, Portaria 888/21)** e **Vigilância Sanitária de Anápolis**, alimentando mensalmente o dossiê de evidências.
-
 Controle centralizado das rondas técnicas, checklists operacionais, formulários de estoque e Procedimentos Operacionais Padrão (POPs) apresentados mensalmente como evidência de manutenção do **HMGH**.
 
 ---
