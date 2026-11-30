@@ -27,6 +27,7 @@
   * [4.24. Iluminação](setores/4.24_iluminacao.md)
   * [4.25. Janelas](setores/4.25_janelas.md)
   * [4.26. Móveis e armazenamento](setores/4.26_moveis_armazenamento.md)
+  * [4.27. Oxigênio, gases e vácuo clínico](setores/4.27_oxigenio_gases_medicinais_vacuo.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
