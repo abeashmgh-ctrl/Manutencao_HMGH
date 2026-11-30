@@ -78,8 +78,8 @@
   * [4.27. Oxigênio, gases e vácuo clínico](setores/4.27_oxigenio_gases_medicinais_vacuo.md)
   * [4.28. Pintura](setores/4.28_pintura.md)
   * [4.29. Portas e portões](setores/4.29_portas_portoes.md)
-* [4.30. Projeto arquitetônico e regularização](setores/4.30_projeto_arquitetonico_regularizacao_sanitaria.md)
-    * [4.31. Refeitório](setores/4.31_refeitorio.md)
+  * [4.30. Projeto arquitetônico e regularização](setores/4.30_projeto_arquitetonico_regularizacao_sanitaria.md)
+  * [4.31. Refeitório](setores/4.31_refeitorio.md)
   * [4.32. Roçagem e áreas externas](setores/4.32_rocagem_areas_externas.md)
   * [4.33. Telhado e cobertura](setores/4.33_telhado_cobertura.md)
 
