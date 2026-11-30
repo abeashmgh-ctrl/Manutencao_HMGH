@@ -33,6 +33,7 @@
 * [4.30. Projeto arquitetônico e regularização](setores/4.30_projeto_arquitetonico_regularizacao_sanitaria.md)
     * [4.31. Refeitório](setores/4.31_refeitorio.md)
   * [4.32. Roçagem e áreas externas](setores/4.32_rocagem_areas_externas.md)
+  * [4.33. Telhado e cobertura](setores/4.33_telhado_cobertura.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
