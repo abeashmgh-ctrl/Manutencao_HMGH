@@ -4,6 +4,7 @@
   * [4.01. Abrigo de resíduos](setores/4.01_abrigo_residuos.md)
   * [4.02. Acessibilidade](setores/4.02_acessibilidade.md)
   * [4.03. Água](setores/4.03_agua.md)
+  * [4.04. Águas pluviais e infiltrações](setores/4.04_aguas_pluviais_infiltracoes.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
