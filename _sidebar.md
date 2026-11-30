@@ -6,7 +6,7 @@
   * [Bloco 7: Áreas Complementares (9 Áreas)](gestao/07_areas_complementares.md)
   * [Blocos 8–10: SEMUSA e Ata Liderança](gestao/08_questionamentos_semusa_e_reuniao.md)
   * [Anexo I: Checklist Documentos (18 Itens)](gestao/anexo_01_checklist_documentos.md)
-    * [Escala de Serviço (Dez/2026)](gestao/escala_manutencao_dez2026.md)
+  * [Escala de Serviço (Dez/2026)](gestao/escala_manutencao_dez2026.md)
 
 
 * **🔴 Prioridade Crítica (12 Setores)**
