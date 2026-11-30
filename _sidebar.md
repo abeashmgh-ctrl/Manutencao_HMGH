@@ -22,6 +22,7 @@
   * [4.19. Gerador de energia](setores/4.19_gerador_energia.md)
   * [4.20. Quadros de distribuição elétrica](setores/4.20_quadros_distribuicao_eletrica.md)
   * [4.21. Subestação, transformador e nobreaks](setores/4.21_subestacao_transformador_nobreaks.md)
+  * [4.22. Forros](setores/4.22_forros.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
