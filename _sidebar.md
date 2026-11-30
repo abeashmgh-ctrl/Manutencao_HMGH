@@ -20,6 +20,7 @@
   * [4.17. Cozinha hospitalar](setores/4.17_cozinha_hospitalar.md)
   * [4.18. Dedetização e controle de pragas](setores/4.18_dedetizacao_controle_pragas.md)
   * [4.19. Gerador de energia](setores/4.19_gerador_energia.md)
+  * [4.20. Quadros de distribuição elétrica](setores/4.20_quadros_distribuicao_eletrica.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
