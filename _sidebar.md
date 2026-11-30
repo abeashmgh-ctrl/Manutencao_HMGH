@@ -13,6 +13,7 @@
   * [4.10. Caixa de gordura](setores/4.10_caixa_gordura.md)
   * [4.11. Calhas](setores/4.11_calhas.md)
   * [4.12. Camas hospitalares e colchões](setores/4.12_camas_hospitalares_colchoes.md)
+  * [4.13. Câmara fria do necrotério](setores/4.13_camara_fria_necroterio.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
