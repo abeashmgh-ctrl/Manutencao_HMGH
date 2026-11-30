@@ -96,3 +96,5 @@
   * [POP-MAN-003: Gases Medicinais](rotinas/pop_man_003_gases_medicinais.md)
   * [POP-MAN-009: Gerador de Energia](rotinas/pop_man_009_utilizacao_gerador.md)
 
+
+  * [30/11 - isolamento (lampada queimada)](diario/2026-11-30_isolamento_lampada-queimada.md)
