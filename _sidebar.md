@@ -19,6 +19,7 @@
   * [4.16. Prevenção e combate a incêndio](setores/4.16_prevencao_combate_incendio.md)
   * [4.17. Cozinha hospitalar](setores/4.17_cozinha_hospitalar.md)
   * [4.18. Dedetização e controle de pragas](setores/4.18_dedetizacao_controle_pragas.md)
+  * [4.19. Gerador de energia](setores/4.19_gerador_energia.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
