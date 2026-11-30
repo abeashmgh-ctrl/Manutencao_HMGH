@@ -5,6 +5,7 @@
   * [4.02. Acessibilidade](setores/4.02_acessibilidade.md)
   * [4.03. Água](setores/4.03_agua.md)
   * [4.04. Águas pluviais e infiltrações](setores/4.04_aguas_pluviais_infiltracoes.md)
+  * [4.05. Ar comprimido](setores/4.05_ar_comprimido.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
