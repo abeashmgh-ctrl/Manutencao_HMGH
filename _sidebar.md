@@ -3,6 +3,7 @@
 * **📂 Setores Individualizados (4.01 a 4.33)**
   * [4.01. Abrigo de resíduos](setores/4.01_abrigo_residuos.md)
   * [4.02. Acessibilidade](setores/4.02_acessibilidade.md)
+  * [4.03. Água](setores/4.03_agua.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
