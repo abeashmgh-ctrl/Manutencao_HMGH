@@ -25,6 +25,7 @@
   * [4.22. Forros](setores/4.22_forros.md)
   * [4.23. Fossa e esgotamento sanitário](setores/4.23_fossa_esgotamento_sanitario.md)
   * [4.24. Iluminação](setores/4.24_iluminacao.md)
+  * [4.25. Janelas](setores/4.25_janelas.md)
 
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
