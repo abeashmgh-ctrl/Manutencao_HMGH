@@ -1,5 +1,53 @@
 * [📊 Painel de Controle Geral](README.md)
 
+* **🏛️ Gestão, Contratos e SEMUSA**
+  * [Bloco 5: Gestão, Equipe e OS](gestao/05_gestao_manutencao_equipe.md)
+  * [Bloco 6: Contratos e Orçamento](gestao/06_contratos_custos_orcamento.md)
+  * [Bloco 7: Áreas Complementares (9 Áreas)](gestao/07_areas_complementares.md)
+  * [Blocos 8–10: SEMUSA e Ata Liderança](gestao/08_questionamentos_semusa_e_reuniao.md)
+  * [Anexo I: Checklist Documentos (18 Itens)](gestao/anexo_01_checklist_documentos.md)
+
+* **🔴 Prioridade Crítica (12 Setores)**
+  * [4.03. Água](setores/4.03_agua.md)
+  * [4.05. Ar comprimido](setores/4.05_ar_comprimido.md)
+  * [4.06. Ar-condicionado e climatização](setores/4.06_ar_condicionado_climatizacao.md)
+  * [4.09. Caixas-d’água e reservatórios](setores/4.09_caixas_dagua_reservatorios.md)
+  * [4.15. Central de Material Esterilizado – CME](setores/4.15_cme.md)
+  * [4.16. Prevenção e combate a incêndio](setores/4.16_prevencao_combate_incendio.md)
+  * [4.19. Gerador de energia](setores/4.19_gerador_energia.md)
+  * [4.20. Quadros de distribuição elétrica](setores/4.20_quadros_distribuicao_eletrica.md)
+  * [4.21. Subestação, transformador e nobreaks](setores/4.21_subestacao_transformador_nobreaks.md)
+  * [4.23. Fossa e esgotamento sanitário](setores/4.23_fossa_esgotamento_sanitario.md)
+  * [4.27. Oxigênio, gases e vácuo clínico](setores/4.27_oxigenio_gases_medicinais_vacuo.md)
+  * [4.30. Projeto arquitetônico e regularização](setores/4.30_projeto_arquitetonico_regularizacao_sanitaria.md)
+
+* **🟠 Prioridade Alta (13 Setores)**
+  * [4.01. Abrigo de resíduos](setores/4.01_abrigo_residuos.md)
+  * [4.02. Acessibilidade](setores/4.02_acessibilidade.md)
+  * [4.04. Águas pluviais e infiltrações](setores/4.04_aguas_pluviais_infiltracoes.md)
+  * [4.10. Caixa de gordura](setores/4.10_caixa_gordura.md)
+  * [4.11. Calhas](setores/4.11_calhas.md)
+  * [4.12. Camas hospitalares e colchões](setores/4.12_camas_hospitalares_colchoes.md)
+  * [4.13. Câmara fria do necrotério](setores/4.13_camara_fria_necroterio.md)
+  * [4.14. Chuveiros elétricos](setores/4.14_chuveiros_eletricos.md)
+  * [4.17. Cozinha hospitalar](setores/4.17_cozinha_hospitalar.md)
+  * [4.18. Dedetização e controle de pragas](setores/4.18_dedetizacao_controle_pragas.md)
+  * [4.29. Portas e portões](setores/4.29_portas_portoes.md)
+  * [4.31. Refeitório](setores/4.31_refeitorio.md)
+  * [4.33. Telhado e cobertura](setores/4.33_telhado_cobertura.md)
+
+* **🟡 Prioridade Moderada (8 Setores)**
+  * [4.07. Bebedouros](setores/4.07_bebedouros.md)
+  * [4.08. Cadeiras e mobiliário de transporte](setores/4.08_cadeiras_mobiliario_transporte.md)
+  * [4.22. Forros](setores/4.22_forros.md)
+  * [4.24. Iluminação](setores/4.24_iluminacao.md)
+  * [4.25. Janelas](setores/4.25_janelas.md)
+  * [4.26. Móveis e armazenamento](setores/4.26_moveis_armazenamento.md)
+  * [4.28. Pintura](setores/4.28_pintura.md)
+  * [4.32. Roçagem e áreas externas](setores/4.32_rocagem_areas_externas.md)
+
+* **📁 Registros Diários (Automático)**
+  
 * **📂 Setores Individualizados (4.01 a 4.33)**
   * [4.01. Abrigo de resíduos](setores/4.01_abrigo_residuos.md)
   * [4.02. Acessibilidade](setores/4.02_acessibilidade.md)
@@ -35,17 +83,4 @@
   * [4.32. Roçagem e áreas externas](setores/4.32_rocagem_areas_externas.md)
   * [4.33. Telhado e cobertura](setores/4.33_telhado_cobertura.md)
 
-* **📋 Painel por Tópicos (33 Grupos)**
-  * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
-  * [🟠 Prioridade Alta (13 Áreas)](questionarios/02_altas.md)
-  * [🟡 Prioridade Moderada (8 Áreas)](questionarios/03_moderadas.md)
-  * [🏛️ Gestão, Contratos, SEMUSA e Anexos](questionarios/gestao_semusa.md)
-    
-* **🏛️ Gestão, Contratos e SEMUSA**
-  * [Bloco 5: Gestão, Equipe e OS](gestao/05_gestao_manutencao_equipe.md)
-  * [Bloco 6: Contratos e Orçamento](gestao/06_contratos_custos_orcamento.md)
-  * [Bloco 7: Áreas Complementares (9 Áreas)](gestao/07_areas_complementares.md)
-  * [Blocos 8–10: SEMUSA e Ata Liderança](gestao/08_questionamentos_semusa_e_reuniao.md)
-  * [Anexo I: Checklist Documentos (18 Itens)](gestao/anexo_01_checklist_documentos.md)
 
-* **📁 Registros Diários (Automático)**
