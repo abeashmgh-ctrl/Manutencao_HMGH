@@ -31,7 +31,8 @@
   * [4.28. Pintura](setores/4.28_pintura.md)
   * [4.29. Portas e portões](setores/4.29_portas_portoes.md)
 * [4.30. Projeto arquitetônico e regularização](setores/4.30_projeto_arquitetonico_regularizacao_sanitaria.md)
-  
+    * [4.31. Refeitório](setores/4.31_refeitorio.md)
+
 * **📋 Painel por Tópicos (33 Grupos)**
   * [🔴 Prioridade Crítica (12 Áreas)](questionarios/01_criticas.md)
   * [🟠 Prioridade Alta (13 Áreas)](questionarios/02_altas.md)
