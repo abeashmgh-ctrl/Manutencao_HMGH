@@ -28,15 +28,15 @@
 ---
 
 ## 4.04. Águas pluviais e infiltrações
-*Fonte: p. 1–2 do levantamento.*
+*Fonte: p. 1–2 do levantamento • Vistoria Técnica e Medição em Campo.*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **04.01** | Quais setores apresentam infiltrações, vazamentos ou alagamentos, incluindo sala de raio-X, laboratório, SCIH e áreas administrativas? | ⏳ Pendente | |
-| **04.02** | Quais causas foram identificadas nas redes pluviais, caixas de passagem, ralos, telhados, calhas e drenagem? | ⏳ Pendente | |
-| **04.03** | Há ligação cruzada entre água pluvial e esgoto sanitário? Quais medidas foram adotadas ou estão previstas para regularização? | ⏳ Pendente | |
-| **04.04** | Como estão as bombas de drenagem e seus sensores de nível? Existem testes e manutenção preventiva documentados? | ⏳ Pendente | |
-| **04.05** | Quais reparos foram concluídos ou estão em andamento? Informar prazos, custos, responsáveis e medidas de proteção aos equipamentos. | ⏳ Pendente | |
+| **04.01** | Quais setores apresentam infiltrações, vazamentos ou alagamentos, incluindo sala de raio-X, laboratório, SCIH e áreas administrativas? | 🔴 Não Conforme | Vistoria identificou **vários pontos ativos de infiltração** por falhas na instalação de calhas, causando danos físicos diretos em **forros, portas e janelas** (somados às ocorrências críticas no Raio-X, Laboratório, SCIH e áreas administrativas). [Ver Dossiê 4.04](../setores/4.04_aguas_pluviais_infiltracoes.md) |
+| **04.02** | Quais causas foram identificadas nas redes pluviais, caixas de passagem, ralos, telhados, calhas e drenagem? | 🔴 Não Conforme | **(1)** Falhas de instalação e vedação nas calhas; **(2)** **2 pontos críticos** de canalização pluvial interligados diretamente à rede de esgoto da fossa, provocando extravasamento a cada chuva. |
+| **04.03** | Há ligação cruzada entre água pluvial e esgoto sanitário? Quais medidas foram adotadas ou estão previstas para regularização? | 🔴 Não Conforme | **Sim — Comprovada em campo:** Após limpeza da fossa (**16.000 L** às 09h00), uma chuva de **12 minutos** encheu novamente a fossa (medição em haste). Além disso, **86 aparelhos de ar-condicionado** drenam condensado na rede de esgoto. Previsto desvio dos 2 ramais pluviais e dos 86 drenos de HVAC para a rede pluvial. |
+| **04.04** | Como estão as bombas de drenagem e seus sensores de nível? Existem testes e manutenção preventiva documentados? | ⏳ Pendente | Sem registros documentados de testes preventivos das bombas submersas e sensores de nível nos poços de rebaixamento. |
+| **04.05** | Quais reparos foram concluídos ou estão em andamento? Informar prazos, custos, responsáveis e medidas de proteção aos equipamentos. | 🔴 Pendente | Executada sucção emergencial de **16.000 L** na fossa. Pendentes: desconexão dos 2 pontos pluviais na fossa, redirecionamento dos 86 drenos de HVAC e reparo das calhas/forros/esquadrias. Resp.: Manutenção Predial. *Orçamento e prazo a levantar.* |
 
 ---
 
