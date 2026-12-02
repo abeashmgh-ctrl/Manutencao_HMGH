@@ -74,10 +74,6 @@
 
 | Cód. | Grupo de Manutenção | Quesitos | Vínculo VISA / Observação Principal | Status |
 | :---: | :--- | :---: | :--- | :---: |
-### 🟡 Prioridade Moderada (8 Grupos)
-
-| Cód. | Grupo de Manutenção | Quesitos | Vínculo VISA / Observação Principal | Status |
-| :---: | :--- | :---: | :--- | :---: |
 | **4.07** | [Bebedouros](setores/4.07_bebedouros.md) | 07.01–07.03 | Troca de filtros, sanitização e testes bacteriológicos | ⏳ Pendente |
 | **4.08** | [Cadeiras e Mobiliário Transporte](setores/4.08_cadeiras_mobiliario_transporte.md) | 08.01–08.03 | Freios, rodízios, estofamentos laváveis e prevenção de quedas | ⏳ Pendente |
 | **4.22** | [Forros](setores/4.22_forros.md) | 22.01–22.03 | Placas manchadas/mofadas por infiltração e revisão de tirantes | 🔴 Em Levantamento |
