@@ -56,8 +56,8 @@
 
 | Cód. | Grupo de Manutenção | Quesitos | Vínculo VISA / Observação Principal | Status |
 | :---: | :--- | :---: | :--- | :---: |
-| **4.01** | [Abrigo de Resíduos](setores/4.01_abrigo_residuos.md) | 01.01–01.04 | Ampliação 4 contêineres + **exigência VISA** (Grupos A/E e D, RDC 222) | 🔴 Não Conforme |
-| **4.02** | [Acessibilidade](setores/4.02_acessibilidade.md) | 02.01–02.03 | Rampas, corrimãos, sanitários PCD e vãos para macas (NBR 9050) | ⏳ Pendente |
+| **4.01** | [Abrigo de Resíduos](setores/4.01_abrigo_residuos.md) | 01.01–01.04 | Ampliação 4 contêineres + **VISA 20260226**; portas/elétrica/pintura (13/08) não realizadas | 🔴 Não Conforme |
+| **4.02** | [Acessibilidade](setores/4.02_acessibilidade.md) | 02.01–02.03 | Sem laudo NBR 9050; rampa c/ apoio e falta caimento piso nos banheiros das **36 enfermarias** | 🔴 Não Conforme |
 | **4.04** | [Águas Pluviais e Infiltrações](setores/4.04_aguas_pluviais_infiltracoes.md) | 04.01–04.05 | Infiltrações Raio-X/Lab/SCIH, ligação cruzada e bombas de dreno | 🔴 Não Conforme |
 | **4.10** | [Caixa de Gordura](setores/4.10_caixa_gordura.md) | 10.01–10.03 | Instalação/adequação cozinha + **exigência VISA** representar em projeto | 🔴 Não Conforme |
 | **4.11** | [Calhas](setores/4.11_calhas.md) | 11.01–11.03 | Falhas de caimento, vedação e corrosão causando infiltrações | 🔴 Não Conforme |
