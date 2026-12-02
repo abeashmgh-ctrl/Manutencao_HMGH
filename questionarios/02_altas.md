@@ -6,25 +6,25 @@
 # 🟠 Painel por Setores — Prioridade Alta (13 Grupos)
 
 ## 4.01. Abrigo de resíduos
-*Fonte: p. 1 do levantamento [0.1.4].*
+*Fonte: p. 1 do levantamento • Relatório Fiscal VISA nº 20260226 (02/10/2026) • Vistoria 13/08/2026.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **01.01** | Quais exigências foram formalizadas pela Vigilância Sanitária? Anexar notificações e indicar o que já foi atendido [0.1.4]. | ⏳ Pendente | |
-| **01.02** | Qual a capacidade atual e a justificativa para ampliação do abrigo para quatro contêineres? A produção de resíduos é compatível com a capacidade [0.1.4]? | ⏳ Pendente | |
-| **01.03** | Existe separação adequada dos resíduos comuns e infectantes, proteção, condições de higienização e PGRSS atualizado [0.1.4]? | ⏳ Pendente | |
-| **01.04** | Quais portões, ampliações ou adequações são necessários? Apresentar projeto, orçamento, prazo e responsáveis [0.1.4]. | ⏳ Pendente | |
+| **01.01** | Quais exigências foram formalizadas pela Vigilância Sanitária? Anexar notificações e indicar o que já foi atendido. | 🔴 Não Conforme (VISA) | Conforme **Relatório Fiscal VISA nº 20260226** (02/10/2026, p. 2), exige-se: **(1)** abrigo externo em alvenaria para Grupos **A e E** (corrigir divergência projeto "Grupo B" × memorial "Grupo A"); **(2)** local para Grupo **D**; **(3)** ponto de luz, água próxima, piso inclinado para ralo, ventilação telada e recipientes laváveis com tampa; **(4)** área coberta com grelha para lavagem de carrinhos. **Status (Vistoria 13/08/2026):** Fechamento de portas, elétrica e pintura permanecem **não realizados**; sinalização, revestimento cerâmico, estrado plástico e contêineres externos (`1,20 × 0,90 × 0,90 m`) já implantados. [Ver Setor 4.01](../setores/4.01_abrigo_residuos.md) |
+| **01.02** | Qual a capacidade atual e a justificativa para ampliação do abrigo para quatro contêineres? A produção de resíduos é compatível com a capacidade? | ⏳ Pendente (Ampliação) | **Dimensões Levantadas:** Sala Recicláveis `1,60 × 2,50 m` (`4,00 m²`); Baias Comum/Infectante `2,50 × 2,00 m` (`5,00 m²` cada); portas `1,00 m`; contêineres `1,20 × 0,90 × 0,90 m`. **Justificativa (RDC 222/2018):** Resíduos não podem ficar no piso. Cada baia comporta no máximo 2 contêineres com giro de porta; o volume diário atual excede a capacidade, exigindo ampliação para **4 contêineres**. |
+| **01.03** | Existe separação adequada dos resíduos comuns e infectantes, proteção, condições de higienização e PGRSS atualizado? | 🔴 Não Conforme | Baias sinalizadas (Branco, Laranja/Descarpack, Preto e Papelão), revestidas com cerâmica e ponto de água externo. **Não conformidades:** Grupo D (saco preto) e papelão depositados **diretamente no piso** (contrariando RDC 222/2018); Grupo A/E sobre estrado fora de contêiner fechado; elétrica/portas/pintura não concluídas; **PGRSS + ART** pendentes de anexação. |
+| **01.04** | Quais portões, ampliações ou adequações são necessários? Apresentar projeto, orçamento, prazo e responsáveis. | ⏳ Pendente | Necessário: **(1)** ampliação estrutural para 4 contêineres (`≥ 1,00 m` vão de porta); **(2)** área coberta de lavagem com grelha (Item 33.03 VISA); **(3)** conclusão das portas, elétrica e pintura (13/08/2026); **(4)** protocolo do projeto revisado na VISA (Proc. 20260226). Resp.: Sylvio / Higienização. *Orçamento e prazo a levantar.* |
 
 ---
 
 ## 4.02. Acessibilidade
-*Fonte: p. 1 do levantamento [0.1.4].*
+*Fonte: p. 1 do levantamento • Vistoria Técnica.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **02.01** | Existe laudo de acessibilidade atualizado? Quais rampas, corrimãos, barras de apoio e sanitários necessitam de intervenção [0.1.4]? | ⏳ Pendente | |
-| **02.02** | Existem inadequações de piso tátil, largura de portas e corredores ou dificuldades de circulação de macas, cadeiras de rodas e pacientes [0.1.4]? | ⏳ Pendente | |
-| **02.03** | Quais exigências de fiscalização permanecem pendentes? Apresentar medidas corretivas, custos, prazos e evidências [0.1.4]. | ⏳ Pendente | |
+| **02.01** | Existe laudo de acessibilidade atualizado? Quais rampas, corrimãos, barras de apoio e sanitários necessitam de intervenção? | 🔴 Não Conforme | **Não possui laudo técnico de acessibilidade (ART) vigente.** Vistoria identificou necessidade de: **(1)** implantação/adequação de rampa acessível com barra de apoio (NBR 9050); **(2)** correção de caimento/inclinação de piso para escoamento nos banheiros acessíveis de **todas as 36 enfermarias**. [Ver Setor 4.02](../setores/4.02_acessibilidade.md) |
+| **02.02** | Existem inadequações de piso tátil, largura de portas e corredores ou dificuldades de circulação de macas, cadeiras de rodas e pacientes? | ⏳ Pendente | Em levantamento dimensional de trechos de piso tátil (direcional e de alerta) e vãos livres de portas (`0,80 m` a `1,10 m` conforme RDC 50/2002) nas rotas de fluxo de macas e cadeiras de rodas. |
+| **02.03** | Quais exigências de fiscalização permanecem pendentes? Apresentar medidas corretivas, custos, prazos e responsáveis. | ⏳ Pendente | Medidas requeridas: emissão de Laudo Técnico de Acessibilidade (NBR 9050), execução de rampa com barra de apoio e refazimento do caimento de piso/ralo nos sanitários das 36 enfermarias. Resp.: Manutenção / Arquitetura Hospitalar. *Orçamento e prazo a levantar.* |
 
 ---
 
