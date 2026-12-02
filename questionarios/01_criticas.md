@@ -9,7 +9,7 @@
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **03.01** | Qual a origem da água, o consumo médio e a autonomia de abastecimento em caso de interrupção? | ⏳ Pendente | *Inserir resposta e link...* |
+| **03.01** | Qual a origem da água, o consumo médio e a autonomia de abastecimento em caso de interrupção? | 🟡 Parcial (Em Levantamento) | **Captação:** Concessionária **SANEAGO**. **Consumo (`m³/dia`):** Análise volumétrica ainda não realizada. **Autonomia:** Lastreada na reserva atual do **Corpo de Bombeiros**, pendente cálculo exato em horas/dias após medição de consumo (`m³/dia`) e verificação da separação da RTI ([Setor 4.03](../setores/4.03_agua.md)). |
 | **03.02** | Os testes diários de cloro residual livre e pH e as análises microbiológicas e físico-químicas mensais são realizados? Anexar registros dos últimos 12 meses. | ⏳ Pendente | [📄 Anexar Laudos](../anexos/) |
 | **03.03** | Houve resultados fora dos parâmetros aplicáveis? Quais foram as providências? | ⏳ Pendente | |
 | **03.04** | Como são monitoradas pressão, vazão, perdas, vazamentos e pontos de coleta? Há falhas em algum setor? | ⏳ Pendente | |
