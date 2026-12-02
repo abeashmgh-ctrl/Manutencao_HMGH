@@ -1,19 +1,18 @@
----
-
-#### Arquivo `questionarios/02_altas.md` (13 Áreas de Prioridade Alta)
-
-```markdown
 # 🟠 Painel por Setores — Prioridade Alta (13 Grupos)
+
+> **Instrução de Preenchimento:** Para cada código abaixo, preencha o **Status**, a **Resposta Técnica** e o **Link da Evidência** (laudo, foto, OS ou contrato). Se houver pendência constatada, vincule uma Ficha Individual (Anexo II).
+
+---
 
 ## 4.01. Abrigo de resíduos
 *Fonte: p. 1 do levantamento • Relatório Fiscal VISA nº 20260226 (02/10/2026) • Vistoria 13/08/2026.*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **01.01** | Quais exigências foram formalizadas pela Vigilância Sanitária? Anexar notificações e indicar o que já foi atendido. | 🔴 Não Conforme (VISA) | Conforme **Relatório Fiscal VISA nº 20260226** (02/10/2026, p. 2), exige-se: **(1)** abrigo externo em alvenaria para Grupos **A e E** (corrigir divergência projeto "Grupo B" × memorial "Grupo A"); **(2)** local para Grupo **D**; **(3)** ponto de luz, água próxima, piso inclinado para ralo, ventilação telada e recipientes laváveis com tampa; **(4)** área coberta com grelha para lavagem de carrinhos. **Status (Vistoria 13/08/2026):** Fechamento de portas, elétrica e pintura permanecem **não realizados**; sinalização, revestimento cerâmico, estrado plástico e contêineres externos (`1,20 × 0,90 × 0,90 m`) já implantados. [Ver Setor 4.01](../setores/4.01_abrigo_residuos.md) |
-| **01.02** | Qual a capacidade atual e a justificativa para ampliação do abrigo para quatro contêineres? A produção de resíduos é compatível com a capacidade? | ⏳ Pendente (Ampliação) | **Dimensões Levantadas:** Sala Recicláveis `1,60 × 2,50 m` (`4,00 m²`); Baias Comum/Infectante `2,50 × 2,00 m` (`5,00 m²` cada); portas `1,00 m`; contêineres `1,20 × 0,90 × 0,90 m`. **Justificativa (RDC 222/2018):** Resíduos não podem ficar no piso. Cada baia comporta no máximo 2 contêineres com giro de porta; o volume diário atual excede a capacidade, exigindo ampliação para **4 contêineres**. |
-| **01.03** | Existe separação adequada dos resíduos comuns e infectantes, proteção, condições de higienização e PGRSS atualizado? | 🔴 Não Conforme | Baias sinalizadas (Branco, Laranja/Descarpack, Preto e Papelão), revestidas com cerâmica e ponto de água externo. **Não conformidades:** Grupo D (saco preto) e papelão depositados **diretamente no piso** (contrariando RDC 222/2018); Grupo A/E sobre estrado fora de contêiner fechado; elétrica/portas/pintura não concluídas; **PGRSS + ART** pendentes de anexação. |
-| **01.04** | Quais portões, ampliações ou adequações são necessários? Apresentar projeto, orçamento, prazo e responsáveis. | ⏳ Pendente | Necessário: **(1)** ampliação estrutural para 4 contêineres (`≥ 1,00 m` vão de porta); **(2)** área coberta de lavagem com grelha (Item 33.03 VISA); **(3)** conclusão das portas, elétrica e pintura (13/08/2026); **(4)** protocolo do projeto revisado na VISA (Proc. 20260226). Resp.: Sylvio / Higienização. *Orçamento e prazo a levantar.* |
+| **01.01** | Quais exigências foram formalizadas pela Vigilância Sanitária? Anexar notificações e indicar o que já foi atendido. | 🔴 Não Conforme (VISA) | Conforme **Relatório Fiscal VISA nº 20260226** (02/10/2026, p. 2), exige-se: **(1)** abrigo externo em alvenaria para Grupos **A e E** (corrigir divergência entre projeto "Grupo B" e memorial "Grupo A"); **(2)** definir local específico para Grupo **D** (comum); **(3)** prever ponto de luz, água próxima, piso inclinado para ralo, aberturas de ventilação e recipientes laváveis com tampa; **(4)** área coberta com grelha para lavagem de carrinhos.<br><br>**Status Atual (Vistoria 13/08/2026):** Montagem das portas, fechamento elétrico de tomadas/iluminação e pintura das baias (comum e infectante) encontram-se **não realizados**. Há sinalização visual por grupo, revestimento cerâmico, estrado plástico na baia infectante e contêineres externos (`1,20 × 0,90 × 0,90 m`). [Ver Dossiê 4.01](../setores/4.01_abrigo_residuos.md) \| [Ver Relatório VISA](../anexos/relatorio_reprovacao_visa_20260226.pdf) |
+| **01.02** | Qual a capacidade atual e a justificativa para ampliação do abrigo para quatro contêineres? A produção de resíduos é compatível com a capacidade? | ⏳ Pendente (Ampliação) | **Levantamento Dimensional Atual:**<br>• **Sala de Recicláveis (Papelão):** `1,60 × 2,50 m` (`4,00 m²`), porta de `1,00 m`.<br>• **Salas de Resíduos (Comum / Infectante):** `2,50 × 2,00 m` (`5,00 m²` cada), porta de `1,00 m`.<br>• **Contêiner Padrão:** `1,20 × 0,90 × 0,90 m` (~1.000 L, com rodízios).<br><br>**Justificativa Técnica (RDC 222/2018):** Os sacos de resíduos **não podem ficar acondicionados diretamente no chão**. Cada baia de `2,50 × 2,00 m` comporta no máximo **2 contêineres** preservando área de manobra; a geração diária atual transborda as baias (acúmulo direto no piso), justificando a ampliação para **4 contêineres**. |
+| **01.03** | Existe separação adequada dos resíduos comuns e infectantes, proteção, condições de higienização e PGRSS atualizado? | 🔴 Não Conforme | Baias individualizadas com revestimento cerâmico lavável, ponto de água externo e placas padronizadas (**Infectante — Branco**, **Químico — Laranja / Descarpack**, **Comum — Preto** e **Papelão — Recicláveis**).<br>**Não conformidades:** Grupo D (saco preto) e papelão depositados **diretamente sobre o piso** (contrariando RDC 222/2018); Grupo A/E sobre estrado fora de contêiner fechado; elétrica, portas e pintura não realizadas; **PGRSS + ART** pendentes de anexação. |
+| **01.04** | Quais portões, ampliações ou adequações são necessários? Apresentar projeto, orçamento, prazo e responsáveis. | ⏳ Pendente | Necessário: **(1)** ampliação estrutural das baias para **4 contêineres** (`≥ 1,00 m` vão livre de porta); **(2)** construção da área coberta com grelha para lavagem de carrinhos (Item 33.03 VISA); **(3)** conclusão das portas, elétrica e pintura (vistoria 13/08/2026); **(4)** protocolo do projeto revisado na VISA (Proc. **20260226**).<br>**Responsáveis:** Engenharia de Infraestrutura (Sylvio) e Equipe de Higienização. *Orçamento e prazo em levantamento.* |
 
 ---
 
@@ -22,135 +21,141 @@
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **02.01** | Existe laudo de acessibilidade atualizado? Quais rampas, corrimãos, barras de apoio e sanitários necessitam de intervenção? | 🔴 Não Conforme | **Não possui laudo técnico de acessibilidade (ART) vigente.** Vistoria identificou necessidade de: **(1)** implantação/adequação de rampa acessível com barra de apoio (NBR 9050); **(2)** correção de caimento/inclinação de piso para escoamento nos banheiros acessíveis de **todas as 36 enfermarias**. [Ver Setor 4.02](../setores/4.02_acessibilidade.md) |
-| **02.02** | Existem inadequações de piso tátil, largura de portas e corredores ou dificuldades de circulação de macas, cadeiras de rodas e pacientes? | ⏳ Pendente | Em levantamento dimensional de trechos de piso tátil (direcional e de alerta) e vãos livres de portas (`0,80 m` a `1,10 m` conforme RDC 50/2002) nas rotas de fluxo de macas e cadeiras de rodas. |
-| **02.03** | Quais exigências de fiscalização permanecem pendentes? Apresentar medidas corretivas, custos, prazos e responsáveis. | ⏳ Pendente | Medidas requeridas: emissão de Laudo Técnico de Acessibilidade (NBR 9050), execução de rampa com barra de apoio e refazimento do caimento de piso/ralo nos sanitários das 36 enfermarias. Resp.: Manutenção / Arquitetura Hospitalar. *Orçamento e prazo a levantar.* |
+| **02.01** | Existe laudo de acessibilidade atualizado? Quais rampas, corrimãos, barras de apoio e sanitários necessitam de intervenção? | 🔴 Não Conforme | **Não possui laudo técnico de acessibilidade (ART) vigente.** Vistoria identificou necessidade de: **(1)** implantação/adequação de rampa acessível com barra de apoio (NBR 9050); **(2)** correção de caimento/inclinação de piso para escoamento adequado para o ralo nos banheiros acessíveis de **todas as 36 enfermarias**. [Ver Dossiê 4.02](../setores/4.02_acessibilidade.md) |
+| **02.02** | Existem inadequações de piso tátil, largura de portas e corredores ou dificuldades de circulação de macas, cadeiras de rodas e pacientes? | ⏳ Pendente | Em levantamento dimensional de trechos de piso tátil (direcional e de alerta) e conferência de vãos livres de portas (`0,80 m` a `1,10 m` conforme RDC 50/2002) nas rotas de circulação de macas e cadeiras de rodas. |
+| **02.03** | Quais exigências de fiscalização permanecem pendentes? Apresentar medidas corretivas, custos, prazos e responsáveis. | ⏳ Pendente | Medidas requeridas: elaboração de Laudo Técnico de Acessibilidade (NBR 9050), execução de rampa com barra de apoio e refazimento do caimento de piso/ralo nos sanitários das **36 enfermarias**.<br>**Responsáveis:** Equipe de Manutenção e Conservação / Arquitetura Hospitalar. *Orçamento e prazo em levantamento.* |
 
 ---
 
 ## 4.04. Águas pluviais e infiltrações
-*Fonte: p. 1–2 do levantamento [0.1.5].*
+*Fonte: p. 1–2 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **04.01** | Quais ligações entre tubulações pluviais e sanitárias precisam ser corrigidas? Há projeto hidráulico atualizado e diagnóstico das causas [0.1.5]? | ⏳ Pendente | |
-| **04.02** | Quais ambientes apresentam infiltrações: corredor de raio-X, laboratório, SCIH, setores administrativos, acessos e outros? Informar extensão e condição atual [0.1.5]. | ⏳ Pendente | |
-| **04.03** | Existem danos a instalações elétricas, materiais, equipamentos médicos ou restrições assistenciais decorrentes das infiltrações [0.1.5]? | ⏳ Pendente | |
-| **04.04** | Quais intervenções são necessárias nas calhas, platibandas, condutores e conexões? As bombas de dreno foram testadas, inclusive nos corredores e áreas citadas [0.1.5]? | ⏳ Pendente | |
-| **04.05** | Quais medidas provisórias foram adotadas? Existe laudo, registro fotográfico, orçamento definitivo e garantia de obra ou instalação a verificar [0.1.5]? | ⏳ Pendente | |
+| **04.01** | Quais setores apresentam infiltrações, vazamentos ou alagamentos, incluindo sala de raio-X, laboratório, SCIH e áreas administrativas? | ⏳ Pendente | |
+| **04.02** | Quais causas foram identificadas nas redes pluviais, caixas de passagem, ralos, telhados, calhas e drenagem? | ⏳ Pendente | |
+| **04.03** | Há ligação cruzada entre água pluvial e esgoto sanitário? Quais medidas foram adotadas ou estão previstas para regularização? | ⏳ Pendente | |
+| **04.04** | Como estão as bombas de drenagem e seus sensores de nível? Existem testes e manutenção preventiva documentados? | ⏳ Pendente | |
+| **04.05** | Quais reparos foram concluídos ou estão em andamento? Informar prazos, custos, responsáveis e medidas de proteção aos equipamentos. | ⏳ Pendente | |
 
 ---
 
 ## 4.10. Caixa de gordura
-*Fonte: p. 3 do levantamento [0.1.7].*
+*Fonte: p. 3 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **10.01** | A cozinha possui caixa de gordura instalada e operacional? Qual o motivo da instalação/adequação indicada no levantamento [0.1.7]? | ⏳ Pendente | |
-| **10.02** | Existem entupimentos, retorno de efluentes, odores ou falhas de vedação? Como é realizado o descarte dos resíduos [0.1.7]? | ⏳ Pendente | |
-| **10.03** | Existe projeto, cronograma de limpeza, orçamento e definição de responsabilidade pela intervenção [0.1.7]? | ⏳ Pendente | |
+| **10.01** | Quais caixas de gordura existem, onde estão localizadas e qual sua capacidade? Estão corretamente representadas no projeto? | 🔴 Não Conforme (VISA) | Exigido no Processo VISA nº 20260226 (Item 30/32): representar caixa de gordura na planta baixa da Cozinha/SND e compatibilizar com o projeto hidrossanitário. [Ver Dossiê 4.30](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md) |
+| **10.02** | Qual a periodicidade de limpeza, inspeção e destinação dos resíduos? Anexar comprovantes e certificados. | ⏳ Pendente | |
+| **10.03** | Há necessidade de instalação, ampliação ou adequação da caixa de gordura da cozinha? Informar projeto, orçamento e prazo. | ⏳ Pendente | |
 
 ---
 
 ## 4.11. Calhas
-*Fonte: p. 3 do levantamento [0.1.7].*
+*Fonte: p. 3 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **11.01** | Quais trechos apresentam falhas de caimento, vedação ou corrosão, e quais setores são afetados [0.1.7]? | ⏳ Pendente | |
-| **11.02** | As falhas decorrem da montagem original, desgaste ou manutenção insuficiente? Quais reparos provisórios já ocorreram [0.1.7]? | ⏳ Pendente | |
-| **11.03** | Apresentar solução definitiva, registros de limpeza, orçamento e garantias eventualmente aplicáveis [0.1.7]. | ⏳ Pendente | |
+| **11.01** | Qual a extensão das calhas e rufos que necessitam de limpeza, vedação, correção de caimento ou substituição? | ⏳ Pendente | |
+| **11.02** | Quais trechos ocasionam infiltrações em áreas assistenciais, diagnósticas ou administrativas? Apresentar mapa e fotos. | ⏳ Pendente | |
+| **11.03** | Existe cronograma preventivo de limpeza antes e durante o período chuvoso? Informar orçamento e prazo dos reparos. | ⏳ Pendente | |
 
 ---
 
 ## 4.12. Camas hospitalares e colchões
-*Fonte: p. 4 do levantamento [0.1.8].*
+*Fonte: p. 4 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **12.01** | Apresentar inventário de camas por setor, patrimônio, modelo e condição: disponível, restrita ou indisponível [0.1.8]. | ⏳ Pendente | |
-| **12.02** | Identificar as 11 fontes queimadas e o controle remoto danificado. Qual a causa da queima? Existe hipótese de falha na rede elétrica [0.1.8]? | ⏳ Pendente | |
-| **12.03** | Qual o quantitativo de camas afetadas, a repercussão na capacidade operacional e o custo de recuperação [0.1.8]? | ⏳ Pendente | |
-| **12.04** | Quantos colchões apresentam rasgos, deformações ou capas comprometidas? Quantas capas foram recebidas e por que aguardam substituição [0.1.8]? | ⏳ Pendente | |
-| **12.05** | Foram testadas grades, travas, rodízios, freios, mecanismos, baterias, cabos e aterramento das camas automatizadas [0.1.8]? | ⏳ Pendente | |
-| **12.06** | Existem garantias e contratos vigentes? Apresentar cronograma, compras pendentes e laudo funcional após intervenção [0.1.8]. | ⏳ Pendente | |
+| **12.01** | Quantas camas hospitalares existem por setor, separando manuais e elétricas, em operação, restritas e indisponíveis? | ⏳ Pendente | |
+| **12.02** | Qual o status das 11 fontes queimadas, do controle danificado e das demais falhas elétricas ou mecânicas? | 🔴 Não Conforme | Levantamento (p. 4) apontou **11 fontes queimadas** e **1 controle danificado**; pendente investigar causa elétrica nas tomadas/quadros das enfermarias. |
+| **12.03** | Foi investigada a causa da queima das fontes (oscilação elétrica, sobrecarga, aterramento ou falha do equipamento)? | ⏳ Pendente | |
+| **12.04** | Quantas capas de colchão estão disponíveis, quantas foram instaladas e quantas faltam? Os colchões são impermeáveis, íntegros e sem rasgos? | ⏳ Pendente | |
+| **12.05** | Existe contrato de manutenção ou cobertura de garantia? Informar custos, peças necessárias e prazo para recuperação total. | ⏳ Pendente | |
+| **12.06** | Qual a contingência assistencial para leitos com camas indisponíveis? | ⏳ Pendente | |
 
 ---
 
 ## 4.13. Câmara fria do necrotério
-*Fonte: p. 4 do levantamento [0.1.8].*
+*Fonte: p. 4 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **13.01** | Qual a capacidade total instalada, a capacidade disponível e a demanda atual do necrotério [0.1.8]? | ⏳ Pendente | |
-| **13.02** | Desde quando a câmara nº 2 está desativada e por que a montagem permanece incompleta [0.1.8]? | ⏳ Pendente | |
-| **13.03** | Quais componentes e serviços faltam? Existe garantia, contrato de instalação ou responsável pela conclusão [0.1.8]? | ⏳ Pendente | |
-| **13.04** | Qual o orçamento e o prazo de recuperação? Apresentar testes de temperatura, vedação e alarmes da câmara disponível [0.1.8]. | ⏳ Pendente | |
-| **13.05** | Qual a alternativa de contingência caso haja falha da câmara em funcionamento [0.1.8]? | ⏳ Pendente | |
+| **13.01** | Quantas câmaras ou gavetas refrigeradas existem e qual a capacidade total do necrotério? | ⏳ Pendente | |
+| **13.02** | Por que a câmara fria nº 2 está desativada? O que falta concluir na montagem e qual o prazo e responsável? | 🔴 Não Conforme | Conforme levantamento (p. 4), **câmara fria nº 2 desativada** aguardando conclusão de montagem. |
+| **13.03** | Como é monitorada a temperatura da câmara ativa? Existem registros diários, alarmes e calibração de sensores? | ⏳ Pendente | |
+| **13.04** | Como está o funcionamento de compressores, vedação das portas, drenagem, higienização e ventilação/exaustão do ambiente? | ⏳ Pendente | |
+| **13.05** | Qual a contingência em caso de indisponibilidade das câmaras refrigeradas e há garantia ou contrato de manutenção? | ⏳ Pendente | |
 
 ---
 
 ## 4.14. Chuveiros elétricos
-*Fonte: p. 4–5 do levantamento [0.1.9].*
+*Fonte: p. 4 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+## 4.14. Chuveiros elétricos
+*Fonte: p. 4 do levantamento.*
+
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **14.01** | Quantos chuveiros existem e quais apresentam inclinação, instalação ou funcionamento inadequado [0.1.9]? | ⏳ Pendente | |
-| **14.02** | Existem testes de aterramento, continuidade e proteção diferencial residual, quando aplicável? Anexar registros técnicos [0.1.9]. | ⏳ Pendente | |
-| **14.03** | Há ocorrência de choque, vazamento, aquecimento ou resistência danificada? Quais substituições, adequações e custos são necessários [0.1.9]? | ⏳ Pendente | |
+| **14.01** | Quantos chuveiros elétricos existem por setor e quantos estão operacionais? | ⏳ Pendente | |
+| **14.02** | Todos possuem aterramento adequado, conectores apropriados, disjuntor exclusivo e proteção por dispositivo DR? | ⏳ Pendente | |
+| **14.03** | Quais apresentaram mau contato, aquecimento, vazamento, falta de inclinação do box ou risco de choque elétrico? Informar correções realizadas. | ⏳ Pendente | |
 
 ---
 
-## 4.17. Cozinha hospitalar
-*Fonte: p. 6 do levantamento [0.1.10].*
+## 4.17. Cozinha hospitalar (SND)
+*Fonte: p. 6 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **17.01** | Apresentar laudos das instalações de GLP/gás e registros de testes de estanqueidade [0.1.10]. | ⏳ Pendente | |
-| **17.02** | Existem certificados de limpeza de coifas, dutos de exaustão e caixas de gordura? Informar pendências [0.1.10]. | ⏳ Pendente | |
-| **17.03** | Quais fogões, fornos, cozedores e demais equipamentos estão operacionais, restritos ou necessitam de substituição [0.1.10]? | ⏳ Pendente | |
-| **17.04** | Existem exigências sanitárias ou problemas no esgotamento? Como se garante a produção de refeições durante intervenções [0.1.10]? | ⏳ Pendente | |
+| **17.01** | Qual o inventário dos equipamentos da cozinha (fogões, fornos, caldeirões, câmaras, refrigeradores, coifas, exaustores, lavadoras e balcões térmicos) e sua condição operacional? | ⏳ Pendente | |
+| **17.02** | Existem registros de manutenção preventiva, limpeza de coifas e dutos, estanqueidade da rede de gás e calibração de termômetros? | ⏳ Pendente | |
+| **17.03** | Os fluxos de recebimento, armazenamento, pré-preparo, cocção, porcionamento, distribuição e higienização atendem às exigências sanitárias? | 🔴 Não Conforme (VISA) | Processo VISA nº 20260226 (p. 3–4) aponta **8 exigências** na Nutrição/SND: compatibilizar nomes de ambientes nas pranchas, prever sala de nutrição enteral (RDC 503/21), ajustar fluxo sujo/limpo e bancadas. [Ver Dossiê 4.30](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md) |
+| **17.04** | Quais reparos estruturais, hidráulicos, elétricos ou de climatização/exaustão estão pendentes? Informar custos e prazos. | ⏳ Pendente | |
 
 ---
 
 ## 4.18. Dedetização e controle de pragas
-*Fonte: p. 6 do levantamento [0.1.11].*
+*Fonte: p. 6 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **18.01** | Qual a empresa responsável e a vigência contratual? Apresentar certificados, relatórios de aplicação e fichas de segurança [0.1.11]. | ⏳ Pendente | |
-| **18.02** | Quais locais apresentam maior incidência ou reincidência? Como são inspecionadas armadilhas e portas-iscas [0.1.11]. | ⏳ Pendente | |
-| **18.03** | A frequência é cumprida? Existe acompanhamento do SCIH e plano de correção para os pontos críticos [0.1.11]. | ⏳ Pendente | |
+| **18.01** | Apresentar contrato vigente, licença sanitária da empresa executora, certificados de execução, mapas de portas-iscas e fichas de segurança dos produtos. | ⏳ Pendente | |
+| **18.02** | Qual a periodicidade do controle integrado de vetores e pragas e quando ocorreu a última aplicação? | ⏳ Pendente | |
+| **18.03** | Existem focos ativos, falhas de vedação, ralos sem proteção ou necessidades de reforço? Anexar parecer do SCIH. | ⏳ Pendente | |
 
 ---
 
 ## 4.29. Portas e portões
-*Fonte: p. 9 do levantamento [0.1.15].*
+*Fonte: p. 9 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **29.01** | Quais portas, fechaduras, dobradiças, portões e sistemas automatizados apresentam defeitos [0.1.15]? | ⏳ Pendente | |
-| **29.02** | As portas corta-fogo possuem fechamento automático comprovado? Existem riscos em rotas de fuga [0.1.15]? | ⏳ Pendente | |
-| **29.03** | Quais portas de enfermarias necessitam de troca de dobradiças vai e vem, alinhamento ou proteção contra impacto de macas [0.1.15]? | ⏳ Pendente | |
-| **29.04** | Existem vãos, vedações ou fechaduras inadequados às áreas críticas e à circulação de pacientes e equipamentos [0.1.15]? | ⏳ Pendente | |
-| **29.05** | Os sistemas de segurança de portões, fotossensores e dispositivos antiesmagamento funcionam? Apresentar testes, custos e cronograma [0.1.15]. | ⏳ Pendente | |
+| **29.01** | Quais portas, fechaduras, molas aéreas, dobradiças vai e vem, visores e portões necessitam de reparo ou substituição? | 🔴 Não Conforme (VISA) | Processo VISA nº 20260226 exige vedação de porta comunicante entre CME e Raio-X, adequação de portas nas enfermarias e instalação de porta/guichê na Cozinha/SND. [Ver Dossiê 4.30](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md) |
+| **29.02** | As portas corta-fogo estão íntegras, desobstruídas e com barras antipânico e fechamento automático funcionais? | ⏳ Pendente | |
+| **29.03** | Como está o funcionamento dos portões de acesso de ambulâncias, carga, resíduos e estacionamento? Há automação e plano manual em falha de energia? | ⏳ Pendente | |
+| **29.04** | Existem pontos de controle de acesso restrito (UTI, CME, farmácia, subestação, necrotério) e como são gerenciadas as chaves e acessos? | ⏳ Pendente | |
+| **29.05** | Qual o orçamento, prazo e prioridade dos reparos identificados? | ⏳ Pendente | |
 
 ---
 
 ## 4.31. Refeitório
-*Fonte: p. 10 do levantamento [0.1.17].*
+*Fonte: p. 10 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **31.01** | Os equipamentos aquecidos e refrigerados foram inspecionados e calibrados? Há registros de temperatura [0.1.17]? | ⏳ Pendente | |
-| **31.02** | Qual a situação da iluminação, climatização, vedação e controle de pragas [0.1.17]? | ⏳ Pendente | |
-| **31.03** | Quais reparos de parede e infiltração são necessários? Informar custos, responsáveis e prazos [0.1.17]. | ⏳ Pendente | |
+| **31.01** | Qual a condição dos balcões térmicos, refrigeradores, bebedouros, mesas, cadeiras, iluminação, ventilação e climatização do refeitório? | 🔴 Não Conforme (VISA) | Processo VISA nº 20260226 (p. 3) exige adequação do espaço e equipamentos para acondicionamento/aquecimento de refeições próprias dos colaboradores. [Ver Dossiê 4.30](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md) |
+| **31.02** | Existem registros de calibração de temperatura, higienização e manutenção preventiva dos equipamentos de conservação de alimentos? | ⏳ Pendente | |
+| **31.03** | Quais adequações são necessárias para atendimento sanitário e conforto dos trabalhadores? Informar prazo e custo. | ⏳ Pendente | |
 
 ---
 
 ## 4.33. Telhado e cobertura
-*Fonte: p. 10 do levantamento [0.1.17].*
+*Fonte: p. 11 do levantamento.*
 
-| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências |
+| Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **33.01** | Existe laudo de condição da cobertura? Quais telhas, rufos, pingadeiras e elementos de fixação apresentam falhas [0.1.17]? | ⏳ Pendente | |
+| **33.01** | Quando foi realizada a última revisão geral do telhado, estrutura, telhas, cumeeiras, rufos e fixações? | ⏳ Pendente | |
+| **33.02** | Quais pontos apresentam goteiras, telhas quebradas ou deslocadas e risco de infiltração em áreas assistenciais e técnicas? | ⏳ Pendente | |
+| **33.03** | Existe necessidade de cobertura complementar para área de lavagem de carrinhos de resíduos ou outras áreas externas? | 🔴 Não Conforme (VISA) | Processo VISA nº 20260226 (p. 2) exige construção de **área externa coberta com grelha** para lavagem de carrinhos coletores no Abrigo de Resíduos. [Ver Setor 4.01](../setores/4.01_abrigo_residuos.md) |
+| **33.04** | Qual o orçamento, cronograma e responsável pelos serviços de recuperação da cobertura? | ⏳ Pendente | |
