@@ -46,14 +46,14 @@
 ---
 
 ## 4.09. Caixas-d’água e reservatórios
-*Fonte: p. 3 do levantamento.*
+*Fonte: p. 3 do levantamento • Relatórios Técnicos Dedetizadora Dourados (Jan e Ago/2026) • Vistoria Hidráulica.*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **09.01** | Quantos reservatórios existem, qual a capacidade individual e qual a autonomia efetiva do abastecimento? | ⏳ Pendente | |
-| **09.02** | Anexar certificados de limpeza e desinfecção; informar a situação das tampas, respiros, telas, boias, sensores e bombas. | ⏳ Pendente | |
-| **09.03** | Existem fissuras, infiltrações, descascamentos ou necessidade de impermeabilização? | ⏳ Pendente | |
-| **09.04** | Como se garante fornecimento durante limpeza, manutenção ou falha do sistema? Há reserva de capacidade? | ⏳ Pendente | |
+| **09.01** | Quantos reservatórios existem, qual a capacidade individual e qual a autonomia efetiva do abastecimento? | 🟡 Parcial (`36 m³` / `8 m³` RTI) | **1 reservatório metálico elevado tipo taça coluna seca** (`10 m` de altura), capacidade total **`36 m³`** (**`28 m³`** consumo + **`8 m³`** Reserva Técnica de Incêndio). Autonomia em horas/dias pendente cálculo de consumo `m³/dia` ([Setor 4.03](../setores/4.03_agua.md)). [Ver Dossiê 4.09](../setores/4.09_caixas_dagua_reservatorios.md) |
+| **09.02** | Anexar certificados de limpeza e desinfecção; informar a situação das tampas, respiros, telas, boias, sensores e bombas. | 🟢 Comprovado (Val. 06/02/2027) | **Certificados semestrais anexados** (Dedetizadora Dourados — CRQ XII 122002659): **26/01/2026** (NFS-e 6396) e **06/08/2026** (**vigente até 06/02/2027**, NFS-e 7071, `R$ 1.200,00`). Boias/registros reparados; **2 bombas jockey removidas** por risco de curto-circuito (pendente reinstalação — [Setor 4.16](../setores/4.16_prevencao_combate_incendio.md)). |
+| **09.03** | Existem fissuras, infiltrações, descascamentos ou necessidade de impermeabilização? | 🟢 Operacional | Estrutura metálica (`10 m`) sem fissuras ou vazamentos após reparo de registros e boia de nível. |
+| **09.04** | Como se garante fornecimento durante limpeza, manutenção ou falha do sistema? Há reserva de capacidade? | 🟡 Parcial | Eliminada ligação irregular que abastecia a **UPA Leblon** e instalado hidrante/medição individual. Por ser reservatório único, contingência depende de caminhão-pipa. |
 
 ---
 
