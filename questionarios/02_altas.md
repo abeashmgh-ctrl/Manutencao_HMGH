@@ -63,16 +63,16 @@
 ---
 
 ## 4.12. Camas hospitalares e colchões
-*Fonte: p. 4 do levantamento.*
+*Fonte: p. 4 do levantamento • Vistoria Técnica 14/08/2026 (Igor).*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **12.01** | Quantas camas hospitalares existem por setor, separando manuais e elétricas, em operação, restritas e indisponíveis? | ⏳ Pendente | |
-| **12.02** | Qual o status das 11 fontes queimadas, do controle danificado e das demais falhas elétricas ou mecânicas? | 🔴 Não Conforme | Levantamento (p. 4) apontou **11 fontes queimadas** e **1 controle danificado**; pendente investigar causa elétrica nas tomadas/quadros das enfermarias. |
-| **12.03** | Foi investigada a causa da queima das fontes (oscilação elétrica, sobrecarga, aterramento ou falha do equipamento)? | ⏳ Pendente | |
-| **12.04** | Quantas capas de colchão estão disponíveis, quantas foram instaladas e quantas faltam? Os colchões são impermeáveis, íntegros e sem rasgos? | ⏳ Pendente | |
-| **12.05** | Existe contrato de manutenção ou cobertura de garantia? Informar custos, peças necessárias e prazo para recuperação total. | ⏳ Pendente | |
-| **12.06** | Qual a contingência assistencial para leitos com camas indisponíveis? | ⏳ Pendente | |
+| **12.01** | Quantas camas hospitalares existem por setor, separando manuais e elétricas, em operação, restritas e indisponíveis? | 🔴 Não Conforme (`12` Elétricas Paradas) | Vistoria de **14/08/2026** (Resp.: Igor) confirmou **12 camas eletrônicas com fonte queimada** (travadas, sem movimento de elevação, cabeceira ou membros inferiores). Inventário geral manual × elétrica por setor em consolidação. [Ver Dossiê 4.12](../setores/4.12_camas_hospitalares_colchoes.md) |
+| **12.02** | Qual o status das fontes queimadas, do controle danificado e das demais falhas elétricas ou mecânicas? | 🔴 Não Conforme | As **12 camas eletrônicas** aguardam processo de compra das fontes de alimentação e controle danificado (Foto 08). |
+| **12.03** | Foi investigada a causa da queima das fontes (oscilação elétrica, sobrecarga, aterramento ou falha do equipamento)? | ⏳ Pendente | Pendente investigação conjunta Engenharia Clínica × Manutenção Elétrica sobre oscilações de rede/aterramento nas tomadas das enfermarias. |
+| **12.04** | Quantas capas de colchão estão disponíveis, quantas foram instaladas e quantas faltam? Os colchões são impermeáveis, íntegros e sem rasgos? | ⏳ Pendente | Levantamento quantitativo em andamento junto à Hotelaria / Governança e Higiene. |
+| **12.05** | Existe contrato de manutenção ou cobertura de garantia? Informar custos, peças necessárias e prazo para recuperação total. | 🔴 Pendente | Necessária aquisição de **12 fontes eletrônicas** + **1 controle**; sem garantia vigente. Orçamento e prazo em levantamento. |
+| **12.06** | Qual a contingência assistencial para leitos com camas indisponíveis? | 🟡 Contingência Manual | Camas mantidas em posição horizontal fixa com reposicionamento manual por coxins ou remanejamento de pacientes críticos. |
 
 ---
 
