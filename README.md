@@ -63,7 +63,7 @@
 | **4.11** | [Calhas](setores/4.11_calhas.md) | 11.01–11.03 | **Leito CP3 (Enf. J) bloqueado** por goteira/curto; falhas conexão calha (UCI, USG, Raio-X, Higiene) + **227,5 m pingadeiras** orçadas (`R$ 5.586,00` calhas/rufos) | 🔴 Não Conforme (Leito Bloqueado) |
 | **4.12** | [Camas Hospitalares e Colchões](setores/4.12_camas_hospitalares_colchoes.md) | 12.01–12.06 | **12 camas eletrônicas com fontes queimadas** (travadas sem movimento — vistoria 14/08/2026); aguardando compra | 🔴 Não Conforme |
 | **4.13** | [Câmara Fria e Necrotério](setores/4.13_camara_fria_necroterio.md) | 13.01–13.05 | **Falta instalação/montagem de 1 câmara fria (Câmara nº 2)**; pendente registros térmicos e contingência | 🔴 Não Conforme |
-| **4.14** | [Chuveiros Elétricos](setores/4.14_chuveiros_eletricos.md) | 14.01–14.03 | Inclinação, aterramento, proteção DR (30 mA) e risco de choque | ⏳ Pendente |
+| **4.14** | [Chuveiros Elétricos](setores/4.14_chuveiros_eletricos.md) | 14.01–14.03 | **Leitos 211 e 221** desalinhados/sem aquecer (`FLUIG 1433306`/`1433309`); vazamento embutido **Leito 219**; fiação aparente e falta caimento box (36 enf.) | 🔴 Não Conforme |
 | **4.17** | [Cozinha Hospitalar (SND)](setores/4.17_cozinha_hospitalar.md) | 17.01–17.04 | Laudo GLP/coifas + **8 exigências VISA** (fluxos, bancadas, RDC 503) | 🔴 Não Conforme |
 | **4.18** | [Dedetização e Controle de Pragas](setores/4.18_dedetizacao_controle_pragas.md) | 18.01–18.03 | Licença sanitária, certificados, FDS, portas-iscas e parecer SCIH | ⏳ Pendente |
 | **4.29** | [Portas e Portões](setores/4.29_portas_portoes.md) | 29.01–29.05 | PCF, dobradiças vai e vem + **VISA** (vedar porta CME, enfermarias, cozinha) | 🔴 Não Conforme |
