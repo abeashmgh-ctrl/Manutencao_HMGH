@@ -42,7 +42,7 @@
 | **4.03** | [Água (Abastecimento e Potabilidade)](setores/4.03_agua.md) | 03.01–03.05 | Captação **SANEAGO**; reserva atual via **Corpo de Bombeiros**; pendente medição `m³/dia` e laudos | 🟡 Parcial |
 | **4.05** | [Ar Comprimido](setores/4.05_ar_comprimido.md) | 05.01–05.05 | **7 OS preventivas Out/2026 anexadas** (`OS-498`, `502`–`507`); pendente prontuário NR-13, contrato e laudo qualidade do ar | 🟡 Parcial (OS Anexadas) |
 | **4.06** | [Ar-Condicionado e Climatização](setores/4.06_ar_condicionado_climatizacao.md) | 06.01–06.07 | **PMOC + ART + 8 Relatórios 2026 anexados**; **9 aparelhos parados** (incl. UCI Leito 2); drenos no esgoto; **2 bombas dreno** (`R$ 682,10/un.`); **HEPA/exaustão 2 isolamentos (VISA)** | 🔴 Não Conforme |
-| **4.09** | [Caixas-d’Água e Reservatórios](setores/4.09_caixas_dagua_reservatorios.md) | 09.01–09.04 | Certificados limpeza/desinfecção e autonomia hídrica | ⏳ Pendente |
+| **4.09** | [Caixas-d’Água e Reservatórios](setores/4.09_caixas_dagua_reservatorios.md) | 09.01–09.04 | Taça metálica **`36 m³`** (`8 m³` RTI); **limpeza vigente até 06/02/2027** anexada; UPA Leblon separada; **2 bombas jockey removidas** | 🟢 Limpeza Vigente / 🔴 Bombas Jockey |
 | **4.15** | [Central de Material Esterilizado – CME](setores/4.15_cme.md) | 15.01–15.07 | **7 exigências VISA** (fluxo, parede autoclave, porta Raio-X, guichê) | 🔴 Não Conforme |
 | **4.16** | [Prevenção e Combate a Incêndio](setores/4.16_prevencao_combate_incendio.md) | 16.01–16.06 | Fechamento elétrico bomba, automação, bomba jockey e CERCON | 🔴 Não Conforme |
 | **4.19** | [Gerador de Energia (GMG)](setores/4.19_gerador_energia.md) | 19.01–19.07 | Sem laudos de testes com carga; confirmar QTA, diesel e contrato | ⚠️ Sem Laudos |
