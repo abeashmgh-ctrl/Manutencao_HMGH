@@ -59,7 +59,7 @@
 | **4.01** | [Abrigo de Resíduos](setores/4.01_abrigo_residuos.md) | 01.01–01.04 | Ampliação 4 contêineres + **VISA 20260226**; portas/elétrica/pintura (13/08) não realizadas | 🔴 Não Conforme |
 | **4.02** | [Acessibilidade](setores/4.02_acessibilidade.md) | 02.01–02.03 | Sem laudo NBR 9050; rampa c/ apoio e falta caimento piso nos banheiros das **36 enfermarias** | 🔴 Não Conforme |
 | **4.04** | [Águas Pluviais e Infiltrações](setores/4.04_aguas_pluviais_infiltracoes.md) | 04.01–04.05 | **2 pontos pluviais + 86 drenos HVAC na fossa** (encheu em 12 min após sucção 16.000 L); calhas danificando forros/portas | 🔴 Não Conforme |
-| **4.10** | [Caixa de Gordura](setores/4.10_caixa_gordura.md) | 10.01–10.03 | Instalação/adequação cozinha + **exigência VISA** representar em projeto | 🔴 Não Conforme |
+| **4.10** | [Caixa de Gordura](setores/4.10_caixa_gordura.md) | 10.01–10.03 | **Inexistente**; **Intimação VISA 119634** (`12/02/2026`) + Fluig `1272366`; caixa `23 L` bloqueada por piso espesso (requer **martelete 30 kg**) | 🔴 Não Conforme (VISA) |
 | **4.11** | [Calhas](setores/4.11_calhas.md) | 11.01–11.03 | Falhas de caimento, vedação e corrosão causando infiltrações | 🔴 Não Conforme |
 | **4.12** | [Camas Hospitalares e Colchões](setores/4.12_camas_hospitalares_colchoes.md) | 12.01–12.06 | **11 fontes queimadas**, 1 controle danificado e capas pendentes | 🔴 Não Conforme |
 | **4.13** | [Câmara Fria do Necrotério](setores/4.13_camara_fria_necroterio.md) | 13.01–13.05 | **Câmara nº 2 desativada** aguardando conclusão da montagem | 🔴 Não Conforme |
