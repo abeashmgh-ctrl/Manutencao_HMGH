@@ -93,5 +93,5 @@
 | **Bloco 6** | [Contratos, Custos e Orçamento](gestao/06_contratos_custos_orcamento.md) | Vigência contratos (HVAC/Gerador), série despesas 12m e orçamento 30/60/90d (C.01–F.05) | ⏳ Pendente |
 | **Bloco 7** | [Áreas Complementares (9 Áreas)](gestao/07_areas_complementares.md) | Eng. Clínica, Imagem/Lab, TI, Segurança, Farmácia/Frio, Lavanderia, Patrimônio, SESMT | ⏳ Pendente |
 | **Blocos 8–10** | [Tratativas SEMUSA e Reunião Liderança](gestao/08_questionamentos_semusa_e_reuniao.md) | 10 quesitos SEMUSA (S.01–S.10), Matriz de Responsabilidades e Ata (R.01–R.05) | 🟡 Em Andamento |
-| **Anexo I** | [Checklist Geral de Documentos (18 Itens)](gestao/anexo_01_checklist_documentos.md) | Controle mestre de recebimento de licenças, laudos, projetos, contratos e atas | 🟡 4/18 Parcial |
+| **Anexo I** | [Checklist Geral de Documentos (18 Itens)](gestao/anexo_01_checklist_documentos.md) | Controle mestre de recebimento de licenças, laudos, projetos, contratos e atas | 🟡 5/18 Parciais / Recebidos |
 
