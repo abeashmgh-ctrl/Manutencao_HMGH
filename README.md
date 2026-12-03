@@ -75,7 +75,7 @@
 | Cód. | Grupo de Manutenção | Quesitos | Vínculo VISA / Observação Principal | Status |
 | :---: | :--- | :---: | :--- | :---: |
 | **4.07** | [Bebedouros](setores/4.07_bebedouros.md) | 07.01–07.03 | **6 bebedouros operacionais**; **28 checklists (Mai–Out/2026)** com troca de filtros/etiquetas anexados; pendente laudo bacteriológico | 🟢 Comprovado (Checklists) |
-| **4.08** | [Cadeiras e Mobiliário Transporte](setores/4.08_cadeiras_mobiliario_transporte.md) | 08.01–08.03 | Freios, rodízios, estofamentos laváveis e prevenção de quedas | ⏳ Pendente |
+| **4.08** | [Cadeiras e Mobiliário Transporte](setores/4.08_cadeiras_mobiliario_transporte.md) | 08.01–08.03 | **4 cadeiras de rodas sem apoio de pés** (interferência portas enfermarias); **bate-macas soltando/empenados**; 3 fotos anexadas | 🔴 Não Conforme |
 | **4.22** | [Forros](setores/4.22_forros.md) | 22.01–22.03 | Placas manchadas/mofadas por infiltração e revisão de tirantes | 🔴 Em Levantamento |
 | **4.24** | [Iluminação](setores/4.24_iluminacao.md) | 24.01–24.03 | Medições SESMT, iluminação de emergência e **postes derrubados** | 🔴 Não Conforme |
 | **4.25** | [Janelas](setores/4.25_janelas.md) | 25.01–25.03 | Vedação, limitadores andares superiores e **telamento cozinha (VISA)** | 🔴 Não Conforme |
