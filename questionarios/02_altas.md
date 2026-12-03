@@ -101,14 +101,14 @@
 ---
 
 ## 4.17. Cozinha hospitalar (SND)
-*Fonte: p. 6 do levantamento.*
+*Fonte: p. 6 do levantamento • Laudo Técnico Refrigeração (28/09/2026) • Manutenção Monte Sião (06/10/2026) • VISA 20260226 e 119634.*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **17.01** | Qual o inventário dos equipamentos da cozinha (fogões, fornos, caldeirões, câmaras, refrigeradores, coifas, exaustores, lavadoras e balcões térmicos) e sua condição operacional? | ⏳ Pendente | |
-| **17.02** | Existem registros de manutenção preventiva, limpeza de coifas e dutos, estanqueidade da rede de gás e calibração de termômetros? | ⏳ Pendente | |
-| **17.03** | Os fluxos de recebimento, armazenamento, pré-preparo, cocção, porcionamento, distribuição e higienização atendem às exigências sanitárias? | 🔴 Não Conforme (VISA) | Processo VISA nº 20260226 (p. 3–4) aponta **8 exigências** na Nutrição/SND: compatibilizar nomes de ambientes nas pranchas, prever sala de nutrição enteral (RDC 503/21), ajustar fluxo sujo/limpo e bancadas. [Ver Dossiê 4.30](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md) |
-| **17.04** | Quais reparos estruturais, hidráulicos, elétricos ou de climatização/exaustão estão pendentes? Informar custos e prazos. | ⏳ Pendente | |
+| **17.01** | Qual o inventário dos equipamentos da cozinha (fogões, fornos, caldeirões, câmaras, refrigeradores, coifas, exaustores, lavadoras e balcões térmicos) e sua condição operacional? | 🟡 Revisado (Refrigeração) | Inspecionados **Pass-through KOFISA (`1.200 L`)**, **Conservador FRICON (`569 L`, gás R290)**, **Freezers 01/02/03**, **Geladeira Inox 6 portas** (manutenção executada em `06/10/2026` pela Monte Sião Refrigeração) e **Balcão Quente Seco (`2 × 2.000 W`)** (pendente resistência e disjuntor). [Ver Dossiê 4.17](../setores/4.17_cozinha_hospitalar.md) |
+| **17.02** | Existem registros de manutenção preventiva, limpeza de coifas e dutos, estanqueidade da rede de gás e calibração de termômetros? | 🟡 Parcial | Executada revisão geral de refrigeração em `06/10/2026` (Elias — Monte Sião Refrigeração). Pendente anexar limpeza de coifas/dutos, estanqueidade GLP, calibração de termômetros e CERCON CBMGO da cozinha. |
+| **17.03** | Os fluxos de recebimento, armazenamento, pré-preparo, cocção, porcionamento, distribuição e higienização atendem às exigências sanitárias? | 🔴 Não Conforme (VISA) | **VISA `20260226`:** 8 exigências na Nutrição/SND (sala nutrição enteral RDC 503/21, fluxo sujo/limpo, bancadas, caixa de gordura). **VISA `119634` (`12/02/2026`):** Vedação de portas, luminárias, caixa de gordura, CERCON e controle de pragas. |
+| **17.04** | Quais reparos estruturais, hidráulicos, elétricos ou de climatização/exaustão estão pendentes? Informar custos e prazos. | 🔴 Não Conforme | Adequar **disjuntor do balcão térmico** (`2 × 2.000 W` ligado em disjuntor `10 A` — vistoria `06/10/2026`), balanceamento de fases, vedação portas (`R$ 607,00`), rufos/pintura janelas (`R$ 1.128,00`) e caixa de gordura (`R$ 329,90` + martelete 30 kg). |
 
 ---
 
