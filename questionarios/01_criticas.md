@@ -18,15 +18,15 @@
 ---
 
 ## 4.05. Ar comprimido
-*Fonte: p. 2 do levantamento.*
+*Fonte: p. 2 do levantamento • Pacote de OS Preventivas Outubro/2026 (14/10/2026).*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **05.01** | Qual a capacidade instalada da central e dos reservatórios? Há redundância e capacidade de atendimento em contingência? | ⏳ Pendente | |
-| **05.02** | Existem registros de pressão, ponto de orvalho, drenagem de condensado e qualidade do ar? Informar resultados e desvios. | ⏳ Pendente | |
-| **05.03** | Quando foram inspecionados os filtros coalescentes e de carvão ativado, válvulas de segurança, correias e rolamentos? | ⏳ Pendente | |
-| **05.04** | Quando ocorreram as últimas manutenções e trocas de óleo e filtros? Há vazamentos, falhas ou equipamentos com capacidade reduzida? | ⏳ Pendente | |
-| **05.05** | Quem responde pela manutenção e pelo atendimento emergencial? Anexar contrato, laudos e plano de contingência. | ⏳ Pendente | |
+| **05.01** | Qual a capacidade instalada da central e dos reservatórios? Há redundância e capacidade de atendimento em contingência? | 🟡 Parcial | Central em operação com preventiva comprovada em **14/10/2026** (7 OS: `OS-498`, `OS-502` a `OS-507`). Pendente anexar prontuário NR-13 com capacidade nominal (`m³/h` / litros) e redundância. [Ver Dossiê 4.05](../setores/4.05_ar_comprimido.md) |
+| **05.02** | Existem registros de pressão, ponto de orvalho, drenagem de condensado e qualidade do ar? Informar resultados e desvios. | 🟡 Parcial | Inspeção operacional registrada nas OS de **14/10/2026**; pendente anexar **laudo laboratorial de qualidade do ar medicinal** (ponto de orvalho, óleo e gases conforme NBR 12188). |
+| **05.03** | Quando foram inspecionados os filtros coalescentes e de carvão ativado, válvulas de segurança, correias e rolamentos? | 🟢 Comprovado (Out/2026) | Inspeção preventiva executada em **14/10/2026** conforme checklists anexos (`OS-498`, `OS-502` a `OS-507`). Pendente certificado de calibração das válvulas de segurança (NR-13). |
+| **05.04** | Quando ocorreram as últimas manutenções e trocas de óleo e filtros? Há vazamentos, falhas ou equipamentos com capacidade reduzida? | 🟢 Comprovado (Out/2026) | Última bateria preventiva realizada em **14/10/2026** (7 OS da Central de Ar Comprimido anexadas). |
+| **05.05** | Quem responde pela manutenção e pelo atendimento emergencial? Anexar contrato, laudos e plano de contingência. | 🟡 Parcial | Preventivas executadas em Out/2026 comprovadas via OS; **pendente anexar contrato vigente**, prontuário NR-13 e laudo de qualidade do ar. |
 
 ---
 
