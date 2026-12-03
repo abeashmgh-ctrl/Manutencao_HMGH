@@ -90,16 +90,13 @@
 ---
 
 ## 4.14. Chuveiros elétricos
-*Fonte: p. 4 do levantamento.*
-
-## 4.14. Chuveiros elétricos
-*Fonte: p. 4 do levantamento.*
+*Fonte: p. 4 do levantamento • Vistoria Técnica 14/08/2026 (Sylvio) • Planilha Tarefa 11 (14/01/2026).*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **14.01** | Quantos chuveiros elétricos existem por setor e quantos estão operacionais? | ⏳ Pendente | |
-| **14.02** | Todos possuem aterramento adequado, conectores apropriados, disjuntor exclusivo e proteção por dispositivo DR? | ⏳ Pendente | |
-| **14.03** | Quais apresentaram mau contato, aquecimento, vazamento, falta de inclinação do box ou risco de choque elétrico? Informar correções realizadas. | ⏳ Pendente | |
+| **14.01** | Quantos chuveiros elétricos existem por setor e quantos estão operacionais? | 🟡 Parcial | Inventário global em consolidação. Levantadas **3 ocorrências ativas**: chuveiros desalinhados/inoperantes nos **Leitos 211** (`FLUIG 1433306`) e **221** (`FLUIG 1433309`) e vazamento embutido no **Leito 219**. [Ver Dossiê 4.14](../setores/4.14_chuveiros_eletricos.md) |
+| **14.02** | Todos possuem aterramento adequado, conectores apropriados, disjuntor exclusivo e proteção por dispositivo DR? | 🔴 Não Conforme | Registro fotográfico evidencia **fiação aparente com emendas em fita isolante** saindo da caixa de parede e **desarme recorrente de disjuntor** nos Leitos 211 e 221 por superaquecimento da câmara vazia. Teste de DR/aterramento pendente. |
+| **14.03** | Quais apresentaram mau contato, aquecimento, vazamento, falta de inclinação do box ou risco de choque elétrico? Informar correções realizadas. | 🔴 Não Conforme | **(1) Leitos 211 e 221 (`14/08/2026`):** Chuveiros inclinados para a parede (não esquentam e desarmam disjuntor); **(2) Leito 219 (`14/01/2026`):** Vazamento no cano `25 mm` embutido infiltrando nos Leitos 213 e 214; **(3) 36 Enfermarias:** Falta de inclinação/caimento do piso do box para o ralo ([Setor 4.02](../setores/4.02_acessibilidade.md)). |
 
 ---
 
