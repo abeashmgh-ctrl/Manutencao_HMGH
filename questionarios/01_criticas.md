@@ -70,16 +70,14 @@
 ---
 
 ## 4.16. Prevenção e combate a incêndio
-*Fonte: p. 5 do levantamento.*
+*Fonte: p. 5 do levantamento • Nota Técnica CBMGO Prot. 101766/25 (27/01/2026) • Solicitação Urgente Bomba Incêndio (10/04/2026).*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **16.01** | O AVCB está válido? Apresentar projeto aprovado, documento vigente, vencimento e notificações ou exigências pendentes. | ⏳ Pendente | |
-| **16.02** | Quais intervenções são necessárias nas tubulações, fechamento elétrico da bomba, quadro de automação e central de alarme? | ⏳ Pendente | |
-| **16.03** | A bomba principal está operacional? A bomba jockey foi adquirida e instalada? Apresentar testes e registros de pressão. | ⏳ Pendente | |
-| **16.04** | Os detectores, alarmes, extintores, hidrantes, mangueiras e portas corta-fogo estão operacionais? Anexar inspeções e ensaios. | ⏳ Pendente | |
-| **16.05** | As rotas de fuga, sinalização e iluminação de emergência estão adequadas? Existe brigada constituída, treinada e com simulado documentado? | ⏳ Pendente | |
-| **16.06** | Qual o custo, prazo e responsável pelas adequações? Há medidas de contingência enquanto os serviços não forem concluídos? | ⏳ Pendente | |
+| **16.01** | O AVCB/CERCON está vigente? Anexar documento, projeto aprovado e última vistoria do Corpo de Bombeiros. | 🔴 Não Conforme (37 Exigências) | **Sem CERCON vigente.** Vistoria CBMGO em `07/01/2026` (`Prot. 2242/26`) e Nota Técnica de `27/01/2026` (**`Prot. 101766/25`** — Subtenente Cesar) com **37 exigências pendentes**, incluindo atualização do projeto arquitetônico `192020/23` (`2.694,1 m²`). [Ver Dossiê 4.16](../setores/4.16_prevencao_combate_incendio.md) |
+| **16.02** | Qual a condição de extintores, hidrantes, mangueiras, bombas principal e jockey, alarme, detecção e iluminação de emergência? | 🔴 Não Conforme (Hidrantes Inoperantes) | **Crítico (`10/04/2026`):** Bomba principal operando com **fluxo invertido** (devolve água para o reservatório), sem hélice de refrigeração, fiação precária e superaquecimento + **2 bombas jockey removidas** ([Setor 4.09](../setores/4.09_caixas_dagua_reservatorios.md)). Pendente ainda registro de recalque, teste mangueiras, iluminação de emergência, extintor casa de máquinas e pintura rede/gás. |
+| **16.03** | A brigada de incêndio está constituída e treinada, e as rotas de fuga, sinalização e portas corta-fogo estão desobstruídas? | 🔴 Não Conforme | Pendente **Certificado de Brigada (Anexo P)**, **Anexo M**, placa **M5**, sinalização de saídas, tarjas em vidros, corrimãos de escadas/rampas e **8 ARTs/RRTs conclusivas** (SPDA NBR 5419, elétrica, estrutural, TRRF, CMAR, detecção/alarme, hidrantes, central de gás e gerador). |
+| **16.04** | Quais exigências do Corpo de Bombeiros permanecem pendentes? Informar plano de ação, orçamento e responsáveis. | 🔴 Não Conforme (Orçamento Parcial) | Cotada aquisição de **Bomba de Incêndio Somar SSCI5 15 CV** por **R$ 7.325,00** (Tarefa 14) ou rebobinamento/revisão urgente. Demais adequações das 37 exigências CBMGO em orçamento. Resp.: SESMT, Sylvio (Manutenção) e Amanda (Arquitetura). |
 
 ---
 
