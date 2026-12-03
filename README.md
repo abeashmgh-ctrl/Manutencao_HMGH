@@ -40,7 +40,7 @@
 | Cód. | Grupo de Manutenção | Quesitos | Vínculo VISA / Observação Crítica | Status |
 | :---: | :--- | :---: | :--- | :---: |
 | **4.03** | [Água (Abastecimento e Potabilidade)](setores/4.03_agua.md) | 03.01–03.05 | Captação **SANEAGO**; reserva atual via **Corpo de Bombeiros**; pendente medição `m³/dia` e laudos | 🟡 Parcial |
-| **4.05** | [Ar Comprimido](setores/4.05_ar_comprimido.md) | 05.01–05.05 | Sem laudos anexos no levantamento; validar NR-13/ponto de orvalho | ⚠️ Sem Laudos |
+| **4.05** | [Ar Comprimido](setores/4.05_ar_comprimido.md) | 05.01–05.05 | **7 OS preventivas Out/2026 anexadas** (`OS-498`, `502`–`507`); pendente prontuário NR-13, contrato e laudo qualidade do ar | 🟡 Parcial (OS Anexadas) |
 | **4.06** | [Ar-Condicionado e Climatização](setores/4.06_ar_condicionado_climatizacao.md) | 06.01–06.07 | **82 aparelhos**; drenos no esgoto; isolamentos/estabilização (VISA) | 🔴 Não Conforme |
 | **4.09** | [Caixas-d’Água e Reservatórios](setores/4.09_caixas_dagua_reservatorios.md) | 09.01–09.04 | Certificados limpeza/desinfecção e autonomia hídrica | ⏳ Pendente |
 | **4.15** | [Central de Material Esterilizado – CME](setores/4.15_cme.md) | 15.01–15.07 | **7 exigências VISA** (fluxo, parede autoclave, porta Raio-X, guichê) | 🔴 Não Conforme |
