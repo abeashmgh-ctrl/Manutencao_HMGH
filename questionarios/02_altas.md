@@ -77,15 +77,15 @@
 ---
 
 ## 4.13. Câmara fria do necrotério
-*Fonte: p. 4 do levantamento.*
+*Fonte: p. 4 do levantamento • Vistoria Técnica (Engenharia Clínica / Refrigeração).*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **13.01** | Quantas câmaras ou gavetas refrigeradas existem e qual a capacidade total do necrotério? | ⏳ Pendente | |
-| **13.02** | Por que a câmara fria nº 2 está desativada? O que falta concluir na montagem e qual o prazo e responsável? | 🔴 Não Conforme | Conforme levantamento (p. 4), **câmara fria nº 2 desativada** aguardando conclusão de montagem. |
-| **13.03** | Como é monitorada a temperatura da câmara ativa? Existem registros diários, alarmes e calibração de sensores? | ⏳ Pendente | |
-| **13.04** | Como está o funcionamento de compressores, vedação das portas, drenagem, higienização e ventilação/exaustão do ambiente? | ⏳ Pendente | |
-| **13.05** | Qual a contingência em caso de indisponibilidade das câmaras refrigeradas e há garantia ou contrato de manutenção? | ⏳ Pendente | |
+| **13.01** | Quantas câmaras ou gavetas refrigeradas existem e qual a capacidade total do necrotério? | 🟡 Parcial (1 Ativa / 1 Pendente) | Ambiente projetado para **2 câmaras frias**, porém **falta concluir a instalação de uma câmara fria (Câmara nº 2)**. Capacidade detalhada em consolidação. [Ver Dossiê 4.13](../setores/4.13_camara_fria_necroterio.md) |
+| **13.02** | Por que a câmara fria nº 2 está desativada? O que falta concluir na montagem e qual o prazo e responsável? | 🔴 Não Conforme | Vistoria confirmou que **falta a instalação/conclusão da montagem da câmara fria nº 2**. Pendente levantamento técnico de peças/instalações faltantes, custo e prazo (Resp.: Engenharia Clínica e Refrigeração). |
+| **13.03** | Como é monitorada a temperatura da câmara ativa? Existem registros diários, alarmes e calibração de sensores? | ⏳ Pendente | Pendente anexar planilhas diárias de temperatura, teste de alarme e calibração de sensores. |
+| **13.04** | Como está o funcionamento de compressores, vedação das portas, drenagem, higienização e ventilação/exaustão do ambiente? | ⏳ Pendente | Em inspeção técnica pela Engenharia Clínica e Refrigeração. |
+| **13.05** | Qual a contingência em caso de indisponibilidade das câmaras refrigeradas e há garantia ou contrato de manutenção? | ⏳ Pendente | Pendente protocolo formal de contingência e verificação contratual (Bloco 6). |
 
 ---
 
