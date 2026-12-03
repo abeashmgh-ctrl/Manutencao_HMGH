@@ -57,18 +57,15 @@
 
 ---
 
-## 4.15. Central de Material Esterilizado – CME
-*Fonte: p. 5 do levantamento.*
+## 4.15. CME
+*Fonte: p. 5 do levantamento • Vistorias 13/08, 29/09 e 25/11/2026 • Relatório Fiscal VISA nº 20260226.*
 
 | Código | Questionamento ABEAS | Status | Resposta Técnica / Evidências / Anexos |
 | :--- | :--- | :--- | :--- |
-| **15.01** | Inventariar autoclaves e termodesinfectoras: capacidade, condição, disponibilidade, manutenção e equipamentos aguardando instalação. | ⏳ Pendente | |
-| **15.02** | O que falta concluir na montagem/acabamento da área de instalação da autoclave? Há cronograma e garantia? | ⏳ Pendente | |
-| **15.03** | Apresentar laudos de calibração, qualificação térmica e operacional e registros de testes Bowie & Dick, controles biológicos e químicos. | ⏳ Pendente | |
-| **15.04** | Como é monitorada a qualidade da água e a condição de filtros, vapor, drenagem, exaustão, renovação e pressão do ar? | ⏳ Pendente | |
-| **15.05** | Por que os fluxos de entrada de carrinhos na área limpa e saída/recebimento no arsenal precisam ser revistos? Há cruzamento de fluxos? Anexar parecer do SCIH. | 🔴 Não Conforme (VISA) | Exigido no Processo VISA nº 20260226 (Itens G-02 a G-07): retirar parede entre autoclave e guarda, vedar acesso ao Raio-X, mover guichê para o arsenal e corrigir memorial para fluxo unidirecional. [Ver Dossiê 4.30](../diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md) |
-| **15.06** | Qual a capacidade diária de processamento, disponibilidade em contingência e necessidade de manutenção, peças ou contratação emergencial? | ⏳ Pendente | |
-| **15.07** | Qual o custo e prazo para as intervenções? Quem valida o retorno seguro ao funcionamento? | ⏳ Pendente | |
+| **15.01** | Qual o inventário de autoclaves, lavadoras, seladoras e osmose reversa, sua condição operacional e registros de manutenção? | 🟡 Operacional c/ Alerta | **Autoclave CISA Globo Slim** comissionada em `29/09/2026` (**39 A**, **3,5 kPa**, **150 °C**, **300 L**, **50 min**), porém exibindo alerta de **bloqueio automático em 90 dias a partir de `25/11/2026`**. Bomba atual da osmose insuficiente (recomendada **bomba APL20**). [Ver Dossiê 4.15](../setores/4.15_cme.md) |
+| **15.02** | Os certificados de qualificação térmica, calibração e validação estão vigentes? Anexar documentos e prazos de vencimento. | 🔴 Não Conforme (Prazo 90 Dias) | **Sem qualificação térmica vigente.** A instaladora (**Vanguarda** — técnico Max, detentor da senha) não realiza qualificação; urgente contratar empresa acreditada (**SEOH** — Marcos Roberto `(62) 98418-5995` ou similar) para qualificar autoclave e seladora antes do bloqueio em **23/02/2027**. |
+| **15.03** | Como estão vapor, água purificada, exaustão, climatização, energia e drenagem térmica do CME? Há falhas ou instabilidades? | 🔴 Não Conforme | **(1)** Descarte de vapor quente da autoclave deságua direto em caixa de inspeção com **tubulação PVC** (risco de derretimento); **(2)** bomba de osmose insuficiente (trocar por **APL20**); **(3)** bomba de dreno do split Hitachi queimada (`R$ 682,10` orçada no Setor 4.06); **(4)** infiltração no teto da área suja. |
+| **15.04** | Quais exigências da Vigilância Sanitária, acabamentos, barreiras sanitárias e adequações físicas estão pendentes? | 🔴 Não Conforme (VISA + Civil) | **VISA 20260226:** Fechar porta comunicante CME × Raio-X e criar vestiário de barreira na área suja (RDC 15/2012). **Acabamentos pendentes:** Frestas na moldura da autoclave lado do Arsenal, furo no forro e drywall inacabado na Autoclave 2. |
 
 ---
 
