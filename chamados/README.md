@@ -1,6 +1,6 @@
 # Central de Chamados de Manutenção — HMGH
 
-> **Abrir Novo Chamado:** [Acessar Formulário Oficial de Solicitação](#) *(inserir link do Google Forms / Tally)*
+> **Abrir ou Baixar Chamado (App Oficial):** [Acessar Aplicativo Central de Chamados — ABEAS / SEMUSA](https://google.com ':target=_blank')
 
 ---
 
@@ -8,12 +8,12 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CH-001** | 02/12/2026 | `4.05` - Clínica Médica | Enf. Mariana Silva | Vazamento no sifão da pia do posto de enfermagem | [Ver Foto](assets/chamados/CH-001_antes.jpg) | **Em Andamento** — Troca de vedação agendada para 14h |
-| **CH-002** | 02/12/2026 | `4.12` - Centro Cirúrgico | Téc. Carlos Eduardo | Lâmpada LED do corredor interno piscando | [Ver Foto](assets/chamados/CH-002_antes.jpg) | **Aberto** — Aguardando triagem |
+| *Aguardando* | — | — | — | *Nenhum chamado pendente sincronizado manualmente nesta tabela (utilize o App oficial acima).* | — | — |
 
 ---
 
-## Regras de Baixa
-1. Concluiu o serviço? Salve a foto do serviço pronto em `chamados/assets/` (opcional, mas recomendado para auditoria VISA/ABEAS).
-2. Execute o script `Gerenciar_Chamados.ps1` e selecione a opção **[2] Concluir e Mover para Setor**.
-3. O item será removido desta tabela e inserido automaticamente no topo do histórico do setor correspondente, ordenado por **Data de Evolução**.
+## Fluxo Operacional (Abertura e Baixa de Serviço)
+
+1. **Abertura de Solicitação:** O solicitante acessa o [Aplicativo Central de Chamados](https://google.com ':target=_blank'), preenche **Data**, **Solicitante (Nome/Cargo/Setor)**, **Área / Sistema de Infraestrutura (`4.01` a `4.34`)**, **Descrição do Problema** e anexa a **Foto da Ocorrência**.
+2. **Baixa de Serviço (Equipe de Manutenção):** Após concluir o reparo, a equipe acessa a aba **Baixar Serviço (Equipe)** no mesmo aplicativo para registrar a solução e a foto do serviço concluído.
+3. **Sincronização com os Dossiês (`4.01` – `4.34`):** Caso utilize o script local `Gerenciar_Chamados.ps1`, execute a opção **[2] Concluir e Mover para Setor** para arquivar automaticamente o registro no histórico do respectivo setor.
