@@ -19,3 +19,10 @@
 | **7. Lavanderia e Rouparia (Roupa Limpa / Suja)** | Salas de **Roupa Suja (`20,05 m²`)** e **Roupa Limpa (`11,40 m²`)** operam com serviço terceirizado de higienização (Memorial SEMOSU); VISA exigiu lavatórios de mãos nas análises anteriores (`29/05/2025`). | Confirmar existência/funcionamento dos lavatórios nas salas de guarda e manter segregação de horários de transporte. | [4.30](../setores/4.30_projeto_arquitetonico_regularizacao_sanitaria.md) |
 | **8. Patrimônio e Comunicação Visual** | Levantamento concluído da necessidade de **`89` placas de identificação `20×30 cm`** (`Tarefa 21` — orçada em **`R$ 3.560,00`**) abrangendo enfermarias (`Leitos 101–130`, `201–224`, `CP01–CP04`, `Isolamentos 1–2`), setores assistenciais, higienização e vagas externas. | Liberar compra das `89` placas de comunicação visual (`R$ 3.560,00`) e concluir inventário de bens inservíveis para baixa patrimonial. | [4.26](../setores/4.26_moveis_armazenamento.md) • [Bloco 6](06_contratos_custos_orcamento.md) |
 | **9. SESMT, SCIH e Núcleo de Segurança (NSP)** | Atuação integrada nos laudos de bloqueio/liberação (`LTC-Nº 001/2026` na UCI), controle de pragas (`Alvará até 22/12/2026`), intimações VISA e prevenção de quedas (caimento de banheiros e bate-macas). | Validar isolamentos de obra (forros/pintura), certificados NR-10/NR-35, medições de lux (`4.24`) e plano de emergência/CERCON (`4.16`). | [4.16](../setores/4.16_prevencao_combate_incendio.md) • [4.18](../setores/4.18_dedetizacao_controle_pragas.md) • [4.34](../setores/4.34_pisos_revestimentos.md) |
+
+---
+
+## Histórico de Chamados Concluídos (Evolução Cronológica)
+
+| Data Evolução | ID | Área / Setor | Data Abertura | Solicitante | Solicitação | Serviço Executado | Evidências |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
