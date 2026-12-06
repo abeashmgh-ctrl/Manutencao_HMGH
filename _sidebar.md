@@ -1,7 +1,7 @@
 * [Painel Geral](README.md)
 
 * **Central de Chamados**
-  * [Abrir / Baixar Chamado (App)](https://google.com ':target=_blank')
+  * [Abrir / Baixar Chamado (App)](https://script.google.com/macros/s/AKfycby-yfYjK1fd7-TWKwK2nBEv8bywDQz5yIgqQiPpzW8m5hkizKhUNe0rCpzO6J_dXTRFcQ/exec)
   * [Fila Única — Chamados Abertos](chamados/README.md)
   * [POP-MAN-010 — Fluxo de Chamados](rotinas/POP-MAN-010.md)
 
