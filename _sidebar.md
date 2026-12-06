@@ -3,9 +3,10 @@
 * **Central de Chamados**
   * [Abrir / Baixar Chamado (App)](https://script.google.com/macros/s/AKfycby-yfYjK1fd7-TWKwK2nBEv8bywDQz5yIgqQiPpzW8m5hkizKhUNe0rCpzO6J_dXTRFcQ/exec)
   * [Fila Única — Chamados Abertos](chamados/README.md)
+  * [Chamados Concluídos — Áreas Gerais](gestao/07_areas_complementares.md#histórico-de-chamados-concluídos-evolução-cronológica)
   * [POP-MAN-010 — Fluxo de Chamados](rotinas/POP-MAN-010.md)
 
-* **Setores Individualizados (4.01 – 4.34)**
+* **Setores Individualizados (4.01 – 4.35)**
   * [4.01 — Abrigo de Resíduos](setores/4.01_abrigo_residuos.md)
   * [4.02 — Acessibilidade](setores/4.02_acessibilidade.md)
   * [4.03 — Água](setores/4.03_agua.md)
@@ -40,6 +41,7 @@
   * [4.32 — Roçagem e Áreas Externas](setores/4.32_rocagem_areas_externas.md)
   * [4.33 — Telhado e Cobertura](setores/4.33_telhado_cobertura.md)
   * [4.34 — Pisos, Rodapés e Revestimentos](setores/4.34_pisos_revestimentos.md)
+  * [4.35 — Áreas Complementares (Chamados)](gestao/07_areas_complementares.md)
 
 * **Gestão, Contratos e SEMUSA**
   * [Bloco 5 — Gestão da Manutenção e Equipe](gestao/05_gestao_manutencao_equipe.md)
