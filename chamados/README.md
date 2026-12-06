@@ -1,7 +1,6 @@
 # Central de Chamados de Manutenção — HMGH
 
-> **Abrir ou Baixar Chamado (App Oficial):** [Acessar Aplicativo Central de Chamados — ABEAS / SEMUSA](https://google.com ':target=_blank')
-
+> **Abrir ou Baixar Chamado (App Oficial):** [Acessar Aplicativo Central de Chamados — ABEAS / SEMUSA](https://script.google.com/macros/s/AKfycby-yfYjK1fd7-TWKwK2nBEv8bywDQz5yIgqQiPpzW8m5hkizKhUNe0rCpzO6J_dXTRFcQ/exec).
 ---
 
 ## Fila Única — Chamados Abertos e em Execução
