@@ -7,7 +7,6 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CH-261206-0201** | 06/12/2026 | `A classificar` | Marcos | estacionamento portão quebrado | Sem foto | **Aberto** |
 | **CH-261206-0142** | 06/12/2026 | `A classificar` | Diego | cadeira da sala de alta | Sem foto | **Aberto** |
 | *Aguardando* | — | — | — | *Nenhum chamado pendente sincronizado manualmente nesta tabela (utilize o App oficial acima).* | — | — |
 
