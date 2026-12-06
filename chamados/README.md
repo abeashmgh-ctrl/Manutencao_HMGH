@@ -8,6 +8,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261206-0103** | 06/12/2026 | `4.01` - Abrigo de Resíduos | Sylvio (Teste Sistema) | Teste de integracao API GitHub - Abrigo de Residuos | Sem foto | **Aberto** |
 | *Aguardando* | — | — | — | *Nenhum chamado pendente sincronizado manualmente nesta tabela (utilize o App oficial acima).* | — | — |
 
 ---
