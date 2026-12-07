@@ -53,18 +53,6 @@
 | **Conjunto Segregado (3 Unidades)** | Vista geral dos **03 respiradores danificados montados em pedestais** no corredor em frente à sala de Engenharia Clínica | Aguardando caixa de madeira, NF de remessa e transporte. |
 | **Demais Unidades (`HMGH 038`, `068`, `087`, `223`)** | Fotos frontais, etiquetas patrimoniais (`001025`, `001284`, `001815`, `001816`) e placas de série | Unidades testadas e identificadas no parque da unidade. |
 
-## 4. Índice de Evidências Fotográficas (Pasta Google Drive: `respiradores_pulmonar`)
-
-> 📁 **Acervo Fotográfico Completo:** [Abrir Pasta `respiradores_pulmonar` no Google Drive](COLE_AQUI_O_LINK_DA_PASTA ':target=_blank')
-
-| Equipamento | Arquivos na Pasta (`respiradores_pulmonar`) | Observações de Inspeção |
-| :--- | :--- | :--- |
-| **Respirador 1 (`HMGH 007` / Pat. `001283`)** | `Respirador 1 HMGH007 Patrimonio 001283` *(frente, data, etiqueta e lacre)* | Filtro de entrada de ar (`Air intake`) com acúmulo de poeira; revisão vencida em `20/08/2026`; separado para envio à Fleximed. |
-| **Respirador 2 (`HMGH 015` / Pat. `001023`)** | `respirador2_HMGH015_patrimonio001023` *(frente, data, ANVISA e lacre)* | Revisão vencida em `20/08/2026`; separado para envio à Fleximed. |
-| **Respirador 3 (`HMGH 006` / Pat. `001024`)** | `respirador3_HMGH006_patrimonio001024` *(frente, DATA, ANVISA e lacre)* | Revisão vencida em `21/08/2026`; separado para envio à Fleximed. |
-| **Conjunto Segregado (3 Unidades)** | `respiradores_danificados_em_pedestal` | Vista geral dos **03 respiradores danificados montados em pedestais** no corredor da Engenharia Clínica. |
-| **Demais Unidades (`HMGH 038`, `068`, `087`, `223`)** | `respirador4_HMGH038...`, `respirador5_HMGH068...`, `respirador6_HMGH087...`, `respirador7_HMGH223...` | Unidades testadas e identificadas no parque da unidade. |
-
 ---
 
 ## Histórico de Chamados Concluídos (Evolução Cronológica)
