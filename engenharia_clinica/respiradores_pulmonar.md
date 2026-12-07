@@ -35,7 +35,7 @@
 > *Unidades adicionais mapeadas na inspeção fotográfica do parque da UCI / Estabilização (para rastreabilidade patrimonial e controle de calibração preventiva).*
 
 | Item | Tag Interna | Patrimônio Prefeitura | Marca / Modelo | REF / Nº Série (`SN`) | Fabricação / ANVISA | Revisão / Observação de Campo | Status Operacional |
-| :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
+| :--- | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
 | **04** | **`HMGH 038`** | **`001025`** | Hamilton Medical **Hamilton-C1** | `REF 161001`<br>`SN 47031` | `06/09/2024` (Suíça)<br>`ANVISA 10338760051` | Revisão Fleximed **21/08/2025** (`OS 5550`, Téc. Emídio); pedestal Lanco com tabela de peso predito | 🟢 **Em Uso / Operacional** |
 | **05** | **`HMGH 068`** | **`001284`** | Hamilton Medical **Hamilton-C1** | `REF 161001`<br>`SN 47036` | `06/09/2024` (Suíça)<br>`ANVISA 10338760051` | Revisão Fleximed **20/08/2025** (`OS 5552`, Téc. Emídio); etiqueta frontal: *"Montado e Testado"* | 🟢 **Montado e Testado** |
 | **06** | **`HMGH 087`** | **`001815`** | Shenzhen Prunus **Boaray 5000D** | `Boaray 5000D`<br>`SN 0204241127002` | `27/11/2024` (China)<br>`ANVISA 80117580913` | Ventilador Mecânico Pneumático (`100-240V`); etiqueta frontal: *"Montado e Testado"* | 🟢 **Montado e Testado** |
@@ -43,15 +43,20 @@
 
 ---
 
-## 4. Índice de Evidências Fotográficas (Levantamento Patrimonial)
+## 4. Índice de Evidências Fotográficas (Levantamento Patrimonial — Google Drive)
 
-| Equipamento | Registros Fotográficos Levantados | Observações de Inspeção |
+> *Clique sobre qualquer link abaixo para abrir a foto original em alta resolução no Google Drive.*
+
+| Equipamento | Registros Fotográficos Levantados (Links Diretos) | Observações de Inspeção |
 | :--- | :--- | :--- |
-| **Respirador 1 (`HMGH 007` / Pat. `001283`)** | Frente (`Hamilton-C1`), Plaqueta Suíça (`SN 47030`), Etiqueta Patrimônio Prefeitura, Lacre Fleximed e Etiqueta Revisão (`OS 5549` — `20/08/2025`) | Filtro de entrada de ar (`Air intake`) com acúmulo de poeira; revisão vencida em `20/08/2026`; separado para envio à Fleximed. |
-| **Respirador 2 (`HMGH 015` / Pat. `001023`)** | Frente (`Hamilton-C1`), Plaqueta Suíça (`SN 47208`), Etiqueta ANVISA (`10338760051`), Lacre Fleximed e Etiqueta Revisão (`OS 5553` — `20/08/2025`) | Revisão vencida em `20/08/2026`; separado para envio à Fleximed. |
-| **Respirador 3 (`HMGH 006` / Pat. `001024`)** | Frente (`Hamilton-C1`), Plaqueta Suíça (`SN 47034`), Etiqueta ANVISA (`10338760051`), Lacre Fleximed e Etiqueta Revisão (`OS 5551` — `21/08/2025`) | Revisão vencida em `21/08/2026`; separado para envio à Fleximed. |
-| **Conjunto Segregado (3 Unidades)** | Vista geral dos **03 respiradores danificados montados em pedestais** no corredor em frente à sala de Engenharia Clínica | Aguardando caixa de madeira, NF de remessa e transporte. |
-| **Demais Unidades (`HMGH 038`, `068`, `087`, `223`)** | Fotos frontais, etiquetas patrimoniais (`001025`, `001284`, `001815`, `001816`) e placas de série | Unidades testadas e identificadas no parque da unidade. |
+| **Respirador 1 (Conserto)**<br>`HMGH 007` • Pat. `001283` | • [🖼️ Frente (`Hamilton-C1`)](https://google.com ':target=_blank')<br>• [🖼️ Plaqueta Suíça (`SN 47030`)](https://google.com ':target=_blank')<br>• [🖼️ Patrimônio e Lacre Fleximed](https://google.com ':target=_blank')<br>• [🖼️ Etiqueta Revisão (`OS 5549`)](https://google.com ':target=_blank') | Filtro de entrada de ar (`Air intake`) com acúmulo de poeira; revisão vencida em `20/08/2026`; separado para envio à Fleximed. |
+| **Respirador 2 (Conserto)**<br>`HMGH 015` • Pat. `001023` | • [🖼️ Frente (`Hamilton-C1`)](https://google.com ':target=_blank')<br>• [🖼️ Patrimônio e Plaqueta (`SN 47208`)](https://google.com ':target=_blank')<br>• [🖼️ Registro ANVISA (`10338760051`)](https://google.com ':target=_blank')<br>• [🖼️ Lacre de Garantia Fleximed](https://google.com ':target=_blank')<br>• [🖼️ Etiqueta Revisão (`OS 5553`)](https://google.com ':target=_blank') | Revisão vencida em `20/08/2026`; separado para envio à Fleximed. |
+| **Respirador 3 (Conserto)**<br>`HMGH 006` • Pat. `001024` | • [🖼️ Frente (`Hamilton-C1`)](https://google.com ':target=_blank')<br>• [🖼️ Patrimônio e Plaqueta (`SN 47034`)](https://google.com ':target=_blank')<br>• [🖼️ Registro ANVISA (`10338760051`)](https://google.com ':target=_blank')<br>• [🖼️ Lacre de Garantia Fleximed](https://google.com ':target=_blank')<br>• [🖼️ Etiqueta Revisão (`OS 5551`)](https://google.com ':target=_blank') | Revisão vencida em `21/08/2026`; separado para envio à Fleximed. |
+| **Conjunto Segregado (3 Unidades)** | • [🖼️ Vista Geral dos 03 Respiradores Danificados em Pedestal](https://google.com ':target=_blank') | Posicionados no corredor em frente à sala de Engenharia Clínica aguardando caixa de madeira, NF de remessa e transporte. |
+| **Respirador 4 (Operacional)**<br>`HMGH 038` • Pat. `001025` | • [🖼️ Frente (`Hamilton-C1`)](https://google.com ':target=_blank')<br>• [🖼️ Patrimônio e Plaqueta (`SN 47031`)](https://google.com ':target=_blank')<br>• [🖼️ Etiqueta Revisão (`OS 5550`)](https://google.com ':target=_blank') | Unidade operacional em pedestal Lanco com tabela de peso predito. |
+| **Respirador 5 (Testado)**<br>`HMGH 068` • Pat. `001284` | • [🖼️ Frente (`Hamilton-C1`)](https://google.com ':target=_blank')<br>• [🖼️ Patrimônio (`001284`)](https://google.com ':target=_blank')<br>• [🖼️ Plaqueta Suíça (`SN 47036`)](https://google.com ':target=_blank')<br>• [🖼️ Etiqueta Revisão (`OS 5552`)](https://google.com ':target=_blank') | Unidade montada e testada na UCI. |
+| **Respirador 6 (Testado)**<br>`HMGH 087` • Pat. `001815` | • [🖼️ Frente (`Prunus Boaray 5000D`)](https://google.com ':target=_blank')<br>• [🖼️ Patrimônio (`001815`)](https://google.com ':target=_blank')<br>• [🖼️ Plaqueta Modelo (`SN 0204241127002`)](https://google.com ':target=_blank') | Ventilador pneumático montado e testado. |
+| **Respirador 7 (Testado)**<br>`HMGH 223` • Pat. `001816` | • [🖼️ Frente (`Prunus Boaray 5000D`)](https://google.com ':target=_blank')<br>• [🖼️ Patrimônio (`001816`)](https://google.com ':target=_blank')<br>• [🖼️ Plaqueta Modelo (`SN 0204241126003`)](https://google.com ':target=_blank') | Ventilador pneumático montado e testado. |
 
 ---
 
