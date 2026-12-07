@@ -66,3 +66,7 @@
   * [Dossiê Regularização Sanitária (VISA 20260226)](diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md)
   * [30/11/2026 — Vistoria Isolamento Climatização](diario/2026-11-30_Vistoria-Isolamento-Climatizacao.md)
   * [30/11/2026 — Isolamento Lâmpada Queimada](diario/2026-11-30_isolamento_lampada-queimada.md)
+
+* **Engenharia Clínica**
+  * [Controle de Equipamentos Médicos](engenharia_clinica/respiradores_pulmonares.md)
+    * [Respirador Mecânico Pulmonar](engenharia_clinica/respiradores_pulmonares.md)
