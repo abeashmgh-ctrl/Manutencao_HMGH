@@ -1,12 +1,16 @@
 * [Painel Geral](README.md)
 
 * **Central de Chamados**
-  * [Abrir / Baixar Chamado (App)](https://script.google.com/macros/s/AKfycby-yfYjK1fd7-TWKwK2nBEv8bywDQz5yIgqQiPpzW8m5hkizKhUNe0rCpzO6J_dXTRFcQ/exec)
+  * [Abrir / Baixar Chamado (App)](https://google.com ':target=_blank')
   * [Fila Única — Chamados Abertos](chamados/README.md)
   * [Chamados Concluídos — Áreas Gerais](gestao/07_areas_complementares.md#histórico-de-chamados-concluídos-evolução-cronológica)
   * [POP-MAN-010 — Fluxo de Chamados](rotinas/POP-MAN-010.md)
 
-* **Setores Individualizados (4.01 – 4.35)**
+* **Engenharia Clínica**
+  * **Controle de Equipamentos Médicos**
+    * [Respirador Mecânico Pulmonar](engenharia_clinica/respiradores_pulmonares.md)
+
+* **Setor**
   * [4.01 — Abrigo de Resíduos](setores/4.01_abrigo_residuos.md)
   * [4.02 — Acessibilidade](setores/4.02_acessibilidade.md)
   * [4.03 — Água](setores/4.03_agua.md)
@@ -66,7 +70,3 @@
   * [Dossiê Regularização Sanitária (VISA 20260226)](diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md)
   * [30/11/2026 — Vistoria Isolamento Climatização](diario/2026-11-30_Vistoria-Isolamento-Climatizacao.md)
   * [30/11/2026 — Isolamento Lâmpada Queimada](diario/2026-11-30_isolamento_lampada-queimada.md)
-
-* **Engenharia Clínica**
-  * [Controle de Equipamentos Médicos](engenharia_clinica/respiradores_pulmonares.md)
-    * [Respirador Mecânico Pulmonar](engenharia_clinica/respiradores_pulmonares.md)
