@@ -7,7 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CH-261207-0836** | 07/12/2026 | `A classificar` | Guilherme/Enfermeiro/UCI | Precisa de uma pera do aparelho de eletrocardiograma | [Ver Foto](assets/CH-261207-0836_antes.jpeg':ignore') | **Aberto** |
+| **CH-261207-0836** | 07/12/2026 | `A classificar` | Guilherme/Enfermeiro/UCI | Precisa de uma pera do aparelho de eletrocardiograma | [Ver Foto](chamados/assets/CH-261207-0836_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261207-0820** | 07/12/2026 | `A classificar` | Luciana/Cozinha | Duas pias entupida, e o ralo | Sem foto | **Aberto** |
 | **CH-261206-0753** | 06/12/2026 | `A classificar` | Wesley | Reparar forro no teto enfrente a entrada da UCI | Sem foto | **Aberto** |
 | **CH-261206-0142** | 06/12/2026 | `A classificar` | Diego | cadeira da sala de alta | Sem foto | **Aberto** |
