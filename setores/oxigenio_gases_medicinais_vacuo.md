@@ -1,4 +1,4 @@
-# [4.27] Oxigênio, Gases Medicinais e Vácuo Clínico
+# Oxigênio, Gases Medicinais e Vácuo Clínico
 
 > **Prioridade:** 🔴 Crítica *(Suporte à Vida / Abastecimento Ininterrupto — Painel Central de Alarmes White Martins na UCI queimado por surto elétrico, pendência de prontuário NR-13 do tanque criogênico W578F, laudo da Central de Vácuo e regularização as built da rede lateral das enfermarias — Meta 24–48h)* | **Fonte Levantamento:** p. 8 | **Base Normativa:** ABNT NBR 12188:2016 (Sistemas Centralizados de Gases Medicinais e Vácuo), ABNT NBR 13587, ANVISA RDC nº 50/2002, RDC nº 70/2008 / RDC nº 658/2022, RDC nº 222/2018, NFPA 55 e MTE NR-13 (Tanque Criogênico)
 
