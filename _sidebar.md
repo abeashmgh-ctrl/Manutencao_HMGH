@@ -35,7 +35,7 @@
   * [Iluminação](setores/4.24_iluminacao.md)
   * [Janelas](setores/4.25_janelas.md)
   * [Móveis e Armazenamento](setores/4.26_moveis_armazenamento.md)
-  * [Oxigênio, Gases Medicinais e Vácuo](setores/4.27_oxigenio_gases_medicinais_vacuo.md)
+  * [Oxigênio, Gases Medicinais e Vácuo](setores/oxigenio_gases_medicinais_vacuo.md)
   * [Pintura](setores/4.28_pintura.md)
   * [Pisos, Rodapés e Revestimentos](setores/4.34_pisos_revestimentos.md)
   * [Portas e Portões](setores/4.29_portas_portoes.md)
