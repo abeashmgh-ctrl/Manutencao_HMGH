@@ -7,7 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CH-261209-1622** | 09/12/2026 | **Oxigênio, Gases Medicinais e Vácuo** | Sylvio/Manutenção | Devolução do cilindro de oxigênio emprestado da UPA, comprovante em anexo 10 | [Ver Foto](https://raw.githubusercontent.com/abeashmgh-ctrl/Manutencao_HMGH/main/chamados/assets/CH-261209-1622_antes.jpg ':target=_blank') | **Aberto** |
+| **CH-261209-1622** | 09/12/2026 | **Oxigênio, Gases Medicinais e Vácuo** | Sylvio/Manutenção | Devolução do cilindro de oxigênio emprestado da UPA, comprovante em anexo 10 | [Ver Foto](https://githubusercontent.com/abeashmgh-ctrl/Manutencao_HMGH/main/chamados/assets/CH-261209-1622_antes.jpg ':target=_blank') | **Aberto** |
 | **CH-261209-1506** | 09/12/2026 | `A classificar` | Sylvio/manutenção | Controlador da cama (fornecedor não comercializa a placa)   • Modelo / Código: DUOMAT 10 IPS — SD1-87-69-025 • Tensão e frequência: 100V–240V ~ 50/60 Hz (bivolt), máx. 3,15 A • Ciclo de trabalho: 2 min ligado / 18 min desligado • Força e curso: máx. 4500 N / 87 mm (H) e 4500 N / 69 mm (F) • Data de fabricação / Série: 26/24 — Q240605926 00927 • Proteção: IP20 | [Ver Foto](chamados/assets/CH-261209-1506_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261209-1204** | 08/12/2026 | `A classificar` | Sylvio/manutenção | aferição de hidrometro Saneago registrando média de consumo 1,34m³/dia | [Ver Foto](chamados/assets/CH-261209-1204_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261209-1200** | 03/12/2026 | `A classificar` | Sylvio/manutenção | Aferição do hidrômetro de água | [Ver Foto](chamados/assets/CH-261209-1200_antes.jpeg ':ignore') | **Aberto** |
