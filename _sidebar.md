@@ -13,7 +13,7 @@
 * **Setor**
   * [Abrigo de Resíduos](setores/4.01_abrigo_residuos.md)
   * [Acessibilidade](setores/4.02_acessibilidade.md)
-  * [Água](setores/4.03_agua.md)
+  * [Água Potável](setores/agua_potavel.md)
   * [Águas Pluviais e Infiltrações](setores/4.04_aguas_pluviais_infiltracoes.md)
   * [Ar Comprimido](setores/4.05_ar_comprimido.md)
   * [Ar-Condicionado e Climatização](setores/4.06_ar_condicionado_climatizacao.md)
