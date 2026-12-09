@@ -70,7 +70,8 @@
 
 | Data Evolução | ID | Área / Setor | Data Abertura | Solicitante | Solicitação | Serviço Executado | Evidências |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **09/12/2026** | CH-261209-1622 | **Oxigênio, Gases Medicinais e Vácuo** | 09/12/2026 | Sylvio/Manutenção | Devolução do cilindro de oxigênio emprestado da UPA, comprovante em anexo 10 | retirada do cilindro pela White Martins | [Ver Foto](https://githubusercontent.com/abeashmgh-ctrl/Manutencao_HMGH/main/chamados/assets/CH-261209-1622_antes.jpg ':target=_blank') \| [Depois](https://githubusercontent.comabeashmgh-ctrl/Manutencao_HMGH/main/chamados/assets/CH-261209-1622_depois.jpeg ':target=_blank') |
+
+| **09/12/2026** | CH-261209-1622 | **Oxigênio, Gases Medicinais e Vácuo** | 09/12/2026 | Sylvio/Manutenção | Devolução do cilindro de oxigênio emprestado da UPA, comprovante em anexo 10 | retirada do cilindro pela White Martins | [Ver Foto](https://githubusercontent.com ':target=_blank') \| [Depois](https://githubusercontent.com ':target=_blank') |
 
 ---
 
