@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261209-1200** | 03/12/2026 | `A classificar` | Sylvio/manutenção | Aferição do hidrômetro de água | [Ver Foto](chamados/assets/CH-261209-1200_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261207-1802** | 07/12/2026 | `A classificar` | Michele/assistências social | Luminária queimada enfrente a sala da assistência social | [Ver Foto](chamados/assets/CH-261207-1802_antes.jpg ':ignore') | **Aberto** |
 | **CH-261207-1633** | 07/12/2026 | `A classificar` | Mônica/ouvidoria | Infiltração da viga no corredor enfrente a sala de ouvidoria | [Ver Foto](chamados/assets/CH-261207-1633_antes.jpg ':ignore') | **Aberto** |
 | **CH-261207-1607** | 07/12/2026 | `A classificar` | Marcela/diretoria | Infiltração da parede | [Ver Foto](chamados/assets/CH-261207-1607_antes.jpg ':ignore') | **Aberto** |
