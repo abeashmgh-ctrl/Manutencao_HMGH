@@ -64,6 +64,7 @@
 
 | Data Evolução | ID | Área / Setor | Data Abertura | Solicitante | Solicitação | Serviço Executado | Evidências |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **10/12/2026** | CH-261210-1640 | **Respirador Pulmonar Mecânico** | 10/12/2026 | Sylvio/Manutenção | Solicitamos a emissão da Nota Fiscal de Remessa pra conserto do Respirador pulmonar com defeito e com necessidade de manutenção preventiva e corretiva | Comunicado interno a direção | [Ver Foto](chamados/assets/CH-261210-1640_antes.jpg ':ignore') \| [Depois](chamados/assets/CH-261210-1640_depois.jpg ':ignore') |
 
 ---
 
