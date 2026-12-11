@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261211-1637** | 11/12/2026 | **Bomba de Infusão (Manutenção / Calibração)** | Sylvio/Engenharia Clínica | Registro de saída para manutenção, enviadas para manutenção na Vanguarda | [Ver Foto](chamados/assets/CH-261211-1637_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-1628** | 11/12/2026 | **Monitor Multiparamétrico (Manutenção / Acessórios)** | Sylvio/Engenharia Clínica | Registro de enviou para manutenção pela Vanguarda | [Ver Foto](chamados/assets/CH-261211-1628_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-1517** | 11/12/2026 | **Oxigênio, Gases Medicinais e Vácuo** | Sylvio/Manutenção | Comunicação interna 002-2026 solicitando aditivo de contrato de 2 cilindros de oxigenio que serve a ambulancia | [Ver Foto](chamados/assets/CH-261211-1517_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-0936** | 11/12/2026 | **Respirador Pulmonar Mecânico** | Sylvio/Manutenção | e-mail formalizando enviou de respirador para fleximed tecnica@fleximed.com.br e Roberto Rabaça 11-98106-9654 | [Ver Foto](chamados/assets/CH-261211-0936_antes.jpg ':ignore') | **Aberto** |
