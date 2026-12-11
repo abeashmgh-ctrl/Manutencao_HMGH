@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261211-1517** | 11/12/2026 | **Oxigênio, Gases Medicinais e Vácuo** | Sylvio/Manutenção | Comunicação interna 002-2026 solicitando aditivo de contrato de 2 cilindros de oxigenio que serve a ambulancia | [Ver Foto](chamados/assets/CH-261211-1517_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-0936** | 11/12/2026 | **Respirador Pulmonar Mecânico** | Sylvio/Manutenção | e-mail formalizando enviou de respirador para fleximed tecnica@fleximed.com.br e Roberto Rabaça 11-98106-9654 | [Ver Foto](chamados/assets/CH-261211-0936_antes.jpg ':ignore') | **Aberto** |
 | **CH-261209-1506** | 09/12/2026 | `A classificar` | Sylvio/manutenção | Controlador da cama (fornecedor não comercializa a placa)   • Modelo / Código: DUOMAT 10 IPS — SD1-87-69-025 • Tensão e frequência: 100V–240V ~ 50/60 Hz (bivolt), máx. 3,15 A • Ciclo de trabalho: 2 min ligado / 18 min desligado • Força e curso: máx. 4500 N / 87 mm (H) e 4500 N / 69 mm (F) • Data de fabricação / Série: 26/24 — Q240605926 00927 • Proteção: IP20 | [Ver Foto](chamados/assets/CH-261209-1506_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261209-1204** | 08/12/2026 | `A classificar` | Sylvio/manutenção | aferição de hidrometro Saneago registrando média de consumo 1,34m³/dia | [Ver Foto](chamados/assets/CH-261209-1204_antes.jpeg ':ignore') | **Aberto** |
