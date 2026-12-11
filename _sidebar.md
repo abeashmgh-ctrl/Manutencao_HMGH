@@ -8,6 +8,7 @@
 
 * **Engenharia Clínica**
   * **Controle de Equipamentos Médicos**
+    * [Monitor Multiparamétrico](engenharia_clinica/monitor_multiparametrico.md)
     * [Respirador Mecânico Pulmonar](engenharia_clinica/respiradores_pulmonares.md)
 
 * **Setor**
