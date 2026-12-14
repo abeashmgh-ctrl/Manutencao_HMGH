@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261214-1513** | 14/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Sylvio/Engenharia Clínica | Contratar serviço de qualificação e calibração, programas acertados para realizar em:  CICLO ABERTO VAZIO COM CARGA 121 MATERIAIS SENSÍVEIS COMO LUVA, LATEX, BORRACHAS 134 INSTRUMENTAL BOWIER DICK VÁLVULAS, MANOMETROS SUBSTITUIÇÃO DE FILTROS | [Ver Foto](chamados/assets/CH-261214-1513_antes.jpg ':ignore') | **Aberto** |
 | **CH-261214-0832** | 11/12/2026 | **Bomba de Infusão (Manutenção / Calibração)** | Sylvio/Engenharia Clínica | Saída de bomba de infusão para manutenção, 5 aparelho levado pela Vanguarda, 00212BI/00, 00247BI/00, 05169BH/00, 05097BH/00, 05169BH/00 | [Ver Foto](chamados/assets/CH-261214-0832_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-1637** | 11/12/2026 | **Bomba de Infusão (Manutenção / Calibração)** | Sylvio/Engenharia Clínica | Registro de saída para manutenção, enviadas para manutenção na Vanguarda | [Ver Foto](chamados/assets/CH-261211-1637_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-1628** | 11/12/2026 | **Monitor Multiparamétrico (Manutenção / Acessórios)** | Sylvio/Engenharia Clínica | Registro de enviou para manutenção pela Vanguarda | [Ver Foto](chamados/assets/CH-261211-1628_antes.jpg ':ignore') | **Aberto** |
