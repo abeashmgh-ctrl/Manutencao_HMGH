@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261214-0832** | 11/12/2026 | **Bomba de Infusão (Manutenção / Calibração)** | Sylvio/Engenharia Clínica | Saída de bomba de infusão para manutenção, 5 aparelho levado pela Vanguarda, 00212BI/00, 00247BI/00, 05169BH/00, 05097BH/00, 05169BH/00 | [Ver Foto](chamados/assets/CH-261214-0832_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-1637** | 11/12/2026 | **Bomba de Infusão (Manutenção / Calibração)** | Sylvio/Engenharia Clínica | Registro de saída para manutenção, enviadas para manutenção na Vanguarda | [Ver Foto](chamados/assets/CH-261211-1637_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-1628** | 11/12/2026 | **Monitor Multiparamétrico (Manutenção / Acessórios)** | Sylvio/Engenharia Clínica | Registro de enviou para manutenção pela Vanguarda | [Ver Foto](chamados/assets/CH-261211-1628_antes.jpg ':ignore') | **Aberto** |
 | **CH-261211-1517** | 11/12/2026 | **Oxigênio, Gases Medicinais e Vácuo** | Sylvio/Manutenção | Comunicação interna 002-2026 solicitando aditivo de contrato de 2 cilindros de oxigenio que serve a ambulancia | [Ver Foto](chamados/assets/CH-261211-1517_antes.jpg ':ignore') | **Aberto** |
