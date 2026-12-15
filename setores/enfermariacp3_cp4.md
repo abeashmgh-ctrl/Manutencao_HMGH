@@ -1,4 +1,4 @@
-# Enfermaria 101/102 (1º Pavimento — Internação)
+# Enfermaria CP-03/CP-04 (1º Pavimento — Internação)
 
 > **Prioridade:** 🟡 Moderada *(Elevada imediatamente a **Alta/Crítica** caso haja indisponibilidade de leito, falha em gases medicinais, chuveiro elétrico ou vazamento hidráulico)* | **Unidade:** Hospital Municipal Georges Hajjar (HMGH) — Anápolis/GO | **Base Normativa:** ANVISA RDC nº 50/2002 • RDC nº 36/2013 • ABNT NBR 12188 • POP MAN 013
 
