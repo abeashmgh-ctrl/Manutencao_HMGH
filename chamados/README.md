@@ -7,6 +7,15 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261215-1402-09** | 02/12/2026 | **UCI** | Sylvio (Checklist POP-013) | Trocar luminária queimada | Sem foto | **Aberto** |
+| **CH-261215-1402-08** | 02/12/2026 | **Morgue** | Sylvio (Checklist POP-013) | Ligação da segunda câmara fria | Sem foto | **Aberto** |
+| **CH-261215-1402-07** | 02/12/2026 | **Enfermaria CP3/CP4** | Sylvio (Checklist POP-013) | Trocar maçaneta da porta quebrada | Sem foto | **Aberto** |
+| **CH-261215-1402-06** | 02/12/2026 | **Enfermaria 223/224** | Sylvio (Checklist POP-013) | Sanitário entupido, papel jogado no esgoto | Sem foto | **Aberto** |
+| **CH-261215-1402-05** | 02/12/2026 | **Bebedouros** | Sylvio (Checklist POP-013) | Conserto do bebedor do refeitório | Sem foto | **Aberto** |
+| **CH-261215-1402-04** | 02/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Sylvio (Checklist POP-013) | Fechamento de parede e pintura envolta da autoclave | Sem foto | **Aberto** |
+| **CH-261215-1402-03** | 02/12/2026 | **Assistência Social** | Sylvio (Checklist POP-013) | Luminária queimada | Sem foto | **Aberto** |
+| **CH-261215-1402-02** | 02/12/2026 | **Água** | Sylvio (Checklist POP-013) | Solicitar coleta para análise da qualidade da água | Sem foto | **Aberto** |
+| **CH-261215-1402-01** | 02/12/2026 | **Administrativo** | Sylvio (Checklist POP-013) | Trocar tampa do assento sanitário quebrado do banheiro masculino | Sem foto | **Aberto** |
 | **CH-261215-0841-11** | 01/12/2026 | **Ultrassonografia** | Sylvio (Checklist POP-013) | Infiltração na janela e ar condicionado | Sem foto | **Aberto** |
 | **CH-261215-0841-10** | 01/12/2026 | **UCI** | Sylvio (Checklist POP-013) | Infiltração na sala de preparo | Sem foto | **Aberto** |
 | **CH-261215-0841-09** | 01/12/2026 | **SCIH** | Sylvio (Checklist POP-013) | Infiltração de agua pela janela | Sem foto | **Aberto** |
