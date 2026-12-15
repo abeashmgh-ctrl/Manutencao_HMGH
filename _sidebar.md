@@ -61,6 +61,8 @@
   * [Enfermaria 223/224](setores/enfermaria223_224.md)
   * [Enfermaria CP1/CP2](setores/enfermariacp1_cp2.md)
   * [Enfermaria CP3/CP4](setores/enfermariacp3_cp4.md)
+  * [Enfermaria de Isolamento 1](setores/enfermaria_de_isolamento1.md)
+  * [Enfermaria de Isolamento 2](setores/enfermaria_de_isolamento2.md)
   * [Forros](setores/4.22_forros.md)
   * [Fossa e Esgotamento Sanitário](setores/4.23_fossa_esgotamento_sanitario.md)
   * [Gerador de Energia](setores/4.19_gerador_energia.md)
