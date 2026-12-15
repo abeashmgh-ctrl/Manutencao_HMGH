@@ -7,6 +7,14 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261215-1729-08** | 04/12/2026 | **Tomografia** | Sylvio (Checklist POP-013) | Infiltração na parede | Sem foto | **Aberto** |
+| **CH-261215-1729-07** | 04/12/2026 | **Subestação, Transformador e Nobreaks** | Sylvio (Checklist POP-013) | Solda e fixação do portao | Sem foto | **Aberto** |
+| **CH-261215-1729-06** | 04/12/2026 | **SAME** | Sylvio (Checklist POP-013) | Infiltração na parede de divisa | Sem foto | **Aberto** |
+| **CH-261215-1729-05** | 04/12/2026 | **Roçagem e Áreas Externas** | Sylvio (Checklist POP-013) | Necessário roçagem de vegetação da área externa | Sem foto | **Aberto** |
+| **CH-261215-1729-04** | 04/12/2026 | **Recepção** | Sylvio (Checklist POP-013) | Pintura retoques | Sem foto | **Aberto** |
+| **CH-261215-1729-03** | 04/12/2026 | **Prevenção e Combate a Incêndio** | Sylvio (Checklist POP-013) | Instalação das bombas jokey | Sem foto | **Aberto** |
+| **CH-261215-1729-02** | 04/12/2026 | **Enfermaria CP3/CP4** | Sylvio (Checklist POP-013) | Forro reparo de pintura | Sem foto | **Aberto** |
+| **CH-261215-1729-01** | 04/12/2026 | **DML 1** | Sylvio (Checklist POP-013) | Retoque de pintura em baixo do tanque | Sem foto | **Aberto** |
 | **CH-261215-1409-09** | 03/12/2026 | **Raio-X** | Sylvio (Checklist POP-013) | Repara forro danificado com a chuva, pintura e acabamento | Sem foto | **Aberto** |
 | **CH-261215-1409-08** | 03/12/2026 | **Laboratório** | Sylvio (Checklist POP-013) | Infiltração da janela, providenciar pingadeira | Sem foto | **Aberto** |
 | **CH-261215-1409-07** | 03/12/2026 | **Hemodiálise** | Sylvio (Checklist POP-013) | Fazer teste de vazão na tubulação hidráulica e de esgoto do sistema entre a UCI, CP1, CP2, CP3 E CP4, aparentemente comprometido e sem escoamento, entupido ou desconectado | Sem foto | **Aberto** |
