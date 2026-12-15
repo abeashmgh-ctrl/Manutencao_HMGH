@@ -7,6 +7,17 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261215-0841-11** | 01/12/2026 | **Ultrassonografia** | Sylvio (Checklist POP-013) | Infiltração na janela e ar condicionado | Sem foto | **Aberto** |
+| **CH-261215-0841-10** | 01/12/2026 | **UCI** | Sylvio (Checklist POP-013) | Infiltração na sala de preparo | Sem foto | **Aberto** |
+| **CH-261215-0841-09** | 01/12/2026 | **SCIH** | Sylvio (Checklist POP-013) | Infiltração de agua pela janela | Sem foto | **Aberto** |
+| **CH-261215-0841-08** | 01/12/2026 | **Fossa e Esgotamento Sanitário** | Sylvio (Checklist POP-013) | Transbordamento de fossa | Sem foto | **Aberto** |
+| **CH-261215-0841-07** | 01/12/2026 | **Forros** | Sylvio (Checklist POP-013) | Fechar aberturas em forro no corredor do CAF | Sem foto | **Aberto** |
+| **CH-261215-0841-06** | 01/12/2026 | **Camas Hospitalares e Colchões** | Sylvio (Checklist POP-013) | Trocar capa de colchões | Sem foto | **Aberto** |
+| **CH-261215-0841-05** | 01/12/2026 | **Caixa de Gordura** | Sylvio (Checklist POP-013) | Necessário pintura de acabamento | Sem foto | **Aberto** |
+| **CH-261215-0841-04** | 01/12/2026 | **CAF** | Sylvio (Checklist POP-013) | Repara prateleiras com peso | Sem foto | **Aberto** |
+| **CH-261215-0841-03** | 01/12/2026 | **Águas Pluviais e Infiltrações** | Sylvio (Checklist POP-013) | Infiltração na janela da sala SCIH | Sem foto | **Aberto** |
+| **CH-261215-0841-02** | 01/12/2026 | **Acessibilidade** | Sylvio (Checklist POP-013) | não existe corrimão na rampa de entrada | Sem foto | **Aberto** |
+| **CH-261215-0841-01** | 01/12/2026 | **Abrigo de Resíduo** | Sylvio (Checklist POP-013) | Falta fechamento das portas do abrigo resíduo comum | Sem foto | **Aberto** |
 | **CH-261214-1536** | 14/12/2026 | **Camas Hospitalares e Colchões** | Sylvio/Manutenção | Relação de camas Aguardando substituição de componentes eletroeletrônicos (Atuadores, Fonte/Caixa de Comando e Controladora) danificadas, mecanismo eletrônico, permite controlar  movimentação da cabeceira, perna, dorso, altura de subida, descida. (130, 121, 115, 116, 201, 210, 211, 216, 114, 113, CP-02) | [Ver Foto](chamados/assets/CH-261214-1536_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261214-1513** | 14/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Sylvio/Engenharia Clínica | Contratar serviço de qualificação e calibração, programas acertados para realizar em:  CICLO ABERTO VAZIO COM CARGA 121 MATERIAIS SENSÍVEIS COMO LUVA, LATEX, BORRACHAS 134 INSTRUMENTAL BOWIER DICK VÁLVULAS, MANOMETROS SUBSTITUIÇÃO DE FILTROS | [Ver Foto](chamados/assets/CH-261214-1513_antes.jpg ':ignore') | **Aberto** |
 | **CH-261214-0832** | 11/12/2026 | **Bomba de Infusão (Manutenção / Calibração)** | Sylvio/Engenharia Clínica | Saída de bomba de infusão para manutenção, 5 aparelho levado pela Vanguarda, 00212BI/00, 00247BI/00, 05169BH/00, 05097BH/00, 05169BH/00 | [Ver Foto](chamados/assets/CH-261214-0832_antes.jpg ':ignore') | **Aberto** |
