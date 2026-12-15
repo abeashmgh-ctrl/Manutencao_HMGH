@@ -297,3 +297,135 @@
 | Tomografia | 🟢 **OK** | — |
 | UCI | 🔴 **NC** | Trocar luminária queimada (**CH-261215-1402-09**) |
 | Ultrassonografia | 🟢 **OK** | — |
+
+---
+
+### Ronda de Inspeção — 03/12/2026 (09:52 às 12:28 • Inspetor: Sylvio)
+
+> **Resumo:** `98` setores **OK** • `9` **Não Conformidades (NC)** • `9` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 03 — POP MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 03/12/2026 | **Ar Comprimido** | Verificar vazamento de cilindros backup | **CH-261215-1409-01** |
+| 03/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Comprar boba de dreno do ar condicionado da sala limpa | **CH-261215-1409-02** |
+| 03/12/2026 | **Cadeiras, Mobiliário e Transporte** | Conserto de cadeira para acompanhante | **CH-261215-1409-03** |
+| 03/12/2026 | **Enfermaria 127/128** | Trocar dobradiça de porta quebrado | **CH-261215-1409-04** |
+| 03/12/2026 | **Estacionamento** | Reparação da tampa de concreto da caixa de inspeção elétrica de iluminação | **CH-261215-1409-05** |
+| 03/12/2026 | **Guarita** | Infiltração do forro, calha danificada, necessário substituição | **CH-261215-1409-06** |
+| 03/12/2026 | **Hemodiálise** | Fazer teste de vazão na tubulação hidráulica e de esgoto do sistema entre a UCI, CP1, CP2, CP3 E CP4, aparentemente comprometido e sem escoamento, entupido ou desconectado | **CH-261215-1409-07** |
+| 03/12/2026 | **Laboratório** | Infiltração da janela, providenciar pingadeira | **CH-261215-1409-08** |
+| 03/12/2026 | **Raio-X** | Repara forro danificado com a chuva, pintura e acabamento | **CH-261215-1409-09** |
+
+#### Matriz de Verificação por Setor (Págs. 01–02 — POP MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🟢 **OK** | — |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🟢 **OK** | — |
+| Água | 🟢 **OK** | — |
+| Águas Pluviais e Infiltrações | 🟢 **OK** | — |
+| Ar Comprimido | 🔴 **NC** | Verificar vazamento de cilindros backup (**CH-261215-1409-01**) |
+| Ar Condicionado e Climatização | 🟢 **OK** | — |
+| Assistência Social | 🟢 **OK** | — |
+| Autoclave — CME (Manutenção / Qualificação) | 🔴 **NC** | Comprar boba de dreno do ar condicionado da sala limpa (**CH-261215-1409-02**) |
+| Bebedouros | 🟢 **OK** | — |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🔴 **NC** | Conserto de cadeira para acompanhante (**CH-261215-1409-03**) |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🟢 **OK** | — |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🟢 **OK** | — |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🟢 **OK** | — |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🟢 **OK** | — |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🟢 **OK** | — |
+| DML 1 | 🟢 **OK** | — |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria | 🟢 **OK** | — |
+| Enfermaria 101/102 | 🟢 **OK** | — |
+| Enfermaria 103/104 | 🟢 **OK** | — |
+| Enfermaria 105/106 | 🟢 **OK** | — |
+| Enfermaria 107/108 | 🟢 **OK** | — |
+| Enfermaria 109/110 | 🟢 **OK** | — |
+| Enfermaria 111/112 | 🟢 **OK** | — |
+| Enfermaria 113/114 | 🟢 **OK** | — |
+| Enfermaria 115/116 | 🟢 **OK** | — |
+| Enfermaria 117/118 | 🟢 **OK** | — |
+| Enfermaria 119/120 | 🟢 **OK** | — |
+| Enfermaria 121/122 | 🟢 **OK** | — |
+| Enfermaria 123/124 | 🟢 **OK** | — |
+| Enfermaria 125/126 | 🟢 **OK** | — |
+| Enfermaria 127/128 | 🔴 **NC** | Trocar dobradiça de porta quebrado (**CH-261215-1409-04**) |
+| Enfermaria 129/130 | 🟢 **OK** | — |
+| Enfermaria 201/202 | 🟢 **OK** | — |
+| Enfermaria 203/204 | 🟢 **OK** | — |
+| Enfermaria 205/206 | 🟢 **OK** | — |
+| Enfermaria 207/208 | 🟢 **OK** | — |
+| Enfermaria 209/210 | 🟢 **OK** | — |
+| Enfermaria 211/212 | 🟢 **OK** | — |
+| Enfermaria 213/214 | 🟢 **OK** | — |
+| Enfermaria 215/216 | 🟢 **OK** | — |
+| Enfermaria 217/218 | 🟢 **OK** | — |
+| Enfermaria 219/220 | 🟢 **OK** | — |
+| Enfermaria 221/222 | 🟢 **OK** | — |
+| Enfermaria 223/224 | 🟢 **OK** | — |
+| Enfermaria CP1/CP2 | 🟢 **OK** | — |
+| Enfermaria CP3/CP4 | 🟢 **OK** | — |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🔴 **NC** | Reparação da tampa de concreto da caixa de inspeção elétrica de iluminação (**CH-261215-1409-05**) |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🟢 **OK** | — |
+| Fossa e Esgotamento Sanitário | 🟢 **OK** | — |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🔴 **NC** | Infiltração do forro, calha danificada, necessário substituição (**CH-261215-1409-06**) |
+| Hemodiálise | 🔴 **NC** | Fazer teste de vazão na tubulação hidráulica e de esgoto do sistema entre a UCI, CP1, CP2, CP3 E CP4, aparentemente comprometido e sem escoamento, entupido ou desconectado (**CH-261215-1409-07**) |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🟢 **OK** | — |
+| Isolamento | 🟢 **OK** | — |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🔴 **NC** | Infiltração da janela, providenciar pingadeira (**CH-261215-1409-08**) |
+| Morgue | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🟢 **OK** | — |
+| Pintura | 🟢 **OK** | — |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🟢 **OK** | — |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🟢 **OK** | — |
+| Quadros de Distribuição Elétrica | 🟢 **OK** | — |
+| Raio-X | 🔴 **NC** | Repara forro danificado com a chuva, pintura e acabamento (**CH-261215-1409-09**) |
+| Recepção | 🟢 **OK** | — |
+| Refeitório | 🟢 **OK** | — |
+| Repouso | 🟢 **OK** | — |
+| Respirador Pulmonar Mecânico | 🟢 **OK** | — |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🟢 **OK** | — |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🟢 **OK** | — |
+| SCIH | 🟢 **OK** | — |
+| Subestação, Transformador e Nobreaks | 🟢 **OK** | — |
+| Telhado e Cobertura | 🟢 **OK** | — |
+| Tomografia | 🟢 **OK** | — |
+| UCI | 🟢 **OK** | — |
+| Ultrassonografia | 🟢 **OK** | — |
