@@ -165,3 +165,135 @@
 | Tomografia | 🟢 **OK** | — |
 | UCI | 🔴 **NC** | Infiltração na sala de preparo (**CH-261215-0841-10**) |
 | Ultrassonografia | 🔴 **NC** | Infiltração na janela e ar condicionado (**CH-261215-0841-11**) |
+
+---
+
+### Ronda de Inspeção — 02/12/2026 (13:57 às 16:00 • Inspetor: Sylvio)
+
+> **Resumo:** `98` setores **OK** • `9` **Não Conformidades (NC)** • `9` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 03 — POP MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 02/12/2026 | **Administrativo** | Trocar tampa do assento sanitário quebrado do banheiro masculino | **CH-261215-1402-01** |
+| 02/12/2026 | **Água** | Solicitar coleta para análise da qualidade da água | **CH-261215-1402-02** |
+| 02/12/2026 | **Assistência Social** | Luminária queimada | **CH-261215-1402-03** |
+| 02/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Fechamento de parede e pintura envolta da autoclave | **CH-261215-1402-04** |
+| 02/12/2026 | **Bebedouros** | Conserto do bebedor do refeitório | **CH-261215-1402-05** |
+| 02/12/2026 | **Enfermaria 223/224** | Sanitário entupido, papel jogado no esgoto | **CH-261215-1402-06** |
+| 02/12/2026 | **Enfermaria CP3/CP4** | Trocar maçaneta da porta quebrada | **CH-261215-1402-07** |
+| 02/12/2026 | **Morgue** | Ligação da segunda câmara fria | **CH-261215-1402-08** |
+| 02/12/2026 | **UCI** | Trocar luminária queimada | **CH-261215-1402-09** |
+
+#### Matriz de Verificação por Setor (Págs. 01–02 — POP MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🟢 **OK** | — |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🔴 **NC** | Trocar tampa do assento sanitário quebrado do banheiro masculino (**CH-261215-1402-01**) |
+| Água | 🔴 **NC** | Solicitar coleta para análise da qualidade da água (**CH-261215-1402-02**) |
+| Águas Pluviais e Infiltrações | 🟢 **OK** | — |
+| Ar Comprimido | 🟢 **OK** | — |
+| Ar Condicionado e Climatização | 🟢 **OK** | — |
+| Assistência Social | 🔴 **NC** | Luminária queimada (**CH-261215-1402-03**) |
+| Autoclave — CME (Manutenção / Qualificação) | 🔴 **NC** | Fechamento de parede e pintura envolta da autoclave (**CH-261215-1402-04**) |
+| Bebedouros | 🔴 **NC** | Conserto do bebedor do refeitório (**CH-261215-1402-05**) |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🟢 **OK** | — |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🟢 **OK** | — |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🟢 **OK** | — |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🟢 **OK** | — |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🟢 **OK** | — |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🟢 **OK** | — |
+| DML 1 | 🟢 **OK** | — |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria | 🟢 **OK** | — |
+| Enfermaria 101/102 | 🟢 **OK** | — |
+| Enfermaria 103/104 | 🟢 **OK** | — |
+| Enfermaria 105/106 | 🟢 **OK** | — |
+| Enfermaria 107/108 | 🟢 **OK** | — |
+| Enfermaria 109/110 | 🟢 **OK** | — |
+| Enfermaria 111/112 | 🟢 **OK** | — |
+| Enfermaria 113/114 | 🟢 **OK** | — |
+| Enfermaria 115/116 | 🟢 **OK** | — |
+| Enfermaria 117/118 | 🟢 **OK** | — |
+| Enfermaria 119/120 | 🟢 **OK** | — |
+| Enfermaria 121/122 | 🟢 **OK** | — |
+| Enfermaria 123/124 | 🟢 **OK** | — |
+| Enfermaria 125/126 | 🟢 **OK** | — |
+| Enfermaria 127/128 | 🟢 **OK** | — |
+| Enfermaria 129/130 | 🟢 **OK** | — |
+| Enfermaria 201/202 | 🟢 **OK** | — |
+| Enfermaria 203/204 | 🟢 **OK** | — |
+| Enfermaria 205/206 | 🟢 **OK** | — |
+| Enfermaria 207/208 | 🟢 **OK** | — |
+| Enfermaria 209/210 | 🟢 **OK** | — |
+| Enfermaria 211/212 | 🟢 **OK** | — |
+| Enfermaria 213/214 | 🟢 **OK** | — |
+| Enfermaria 215/216 | 🟢 **OK** | — |
+| Enfermaria 217/218 | 🟢 **OK** | — |
+| Enfermaria 219/220 | 🟢 **OK** | — |
+| Enfermaria 221/222 | 🟢 **OK** | — |
+| Enfermaria 223/224 | 🔴 **NC** | Sanitário entupido, papel jogado no esgoto (**CH-261215-1402-06**) |
+| Enfermaria CP1/CP2 | 🟢 **OK** | — |
+| Enfermaria CP3/CP4 | 🔴 **NC** | Trocar maçaneta da porta quebrada (**CH-261215-1402-07**) |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🟢 **OK** | — |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🟢 **OK** | — |
+| Fossa e Esgotamento Sanitário | 🟢 **OK** | — |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🟢 **OK** | — |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🟢 **OK** | — |
+| Isolamento | 🟢 **OK** | — |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🟢 **OK** | — |
+| Morgue | 🔴 **NC** | Ligação da segunda câmara fria (**CH-261215-1402-08**) |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🟢 **OK** | — |
+| Pintura | 🟢 **OK** | — |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🟢 **OK** | — |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🟢 **OK** | — |
+| Quadros de Distribuição Elétrica | 🟢 **OK** | — |
+| Raio-X | 🟢 **OK** | — |
+| Recepção | 🟢 **OK** | — |
+| Refeitório | 🟢 **OK** | — |
+| Repouso | 🟢 **OK** | — |
+| Respirador Pulmonar Mecânico | 🟢 **OK** | — |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🟢 **OK** | — |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🟢 **OK** | — |
+| SCIH | 🟢 **OK** | — |
+| Subestação, Transformador e Nobreaks | 🟢 **OK** | — |
+| Telhado e Cobertura | 🟢 **OK** | — |
+| Tomografia | 🟢 **OK** | — |
+| UCI | 🔴 **NC** | Trocar luminária queimada (**CH-261215-1402-09**) |
+| Ultrassonografia | 🟢 **OK** | — |
