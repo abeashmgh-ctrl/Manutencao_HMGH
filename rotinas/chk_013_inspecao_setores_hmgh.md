@@ -429,3 +429,134 @@
 | Tomografia | 🟢 **OK** | — |
 | UCI | 🟢 **OK** | — |
 | Ultrassonografia | 🟢 **OK** | — |
+
+---
+
+### Ronda de Inspeção — 04/12/2026 (10:23 às 12:00 • Inspetor: Sylvio)
+
+> **Resumo:** `99` setores **OK** • `8` **Não Conformidades (NC)** • `8` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 03 — POP MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 04/12/2026 | **DML 1** | Retoque de pintura em baixo do tanque | **CH-261215-1729-01** |
+| 04/12/2026 | **Enfermaria CP3/CP4** | Forro reparo de pintura | **CH-261215-1729-02** |
+| 04/12/2026 | **Prevenção e Combate a Incêndio** | Instalação das bombas jokey | **CH-261215-1729-03** |
+| 04/12/2026 | **Recepção** | Pintura retoques | **CH-261215-1729-04** |
+| 04/12/2026 | **Roçagem e Áreas Externas** | Necessário roçagem de vegetação da área externa | **CH-261215-1729-05** |
+| 04/12/2026 | **SAME** | Infiltração na parede de divisa | **CH-261215-1729-06** |
+| 04/12/2026 | **Subestação, Transformador e Nobreaks** | Solda e fixação do portao | **CH-261215-1729-07** |
+| 04/12/2026 | **Tomografia** | Infiltração na parede | **CH-261215-1729-08** |
+
+#### Matriz de Verificação por Setor (Págs. 01–02 — POP MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🟢 **OK** | — |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🟢 **OK** | — |
+| Água | 🟢 **OK** | — |
+| Águas Pluviais e Infiltrações | 🟢 **OK** | — |
+| Ar Comprimido | 🟢 **OK** | — |
+| Ar Condicionado e Climatização | 🟢 **OK** | — |
+| Assistência Social | 🟢 **OK** | — |
+| Autoclave — CME (Manutenção / Qualificação) | 🟢 **OK** | — |
+| Bebedouros | 🟢 **OK** | — |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🟢 **OK** | — |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🟢 **OK** | — |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🟢 **OK** | — |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🟢 **OK** | — |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🟢 **OK** | — |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🟢 **OK** | — |
+| DML 1 | 🔴 **NC** | Retoque de pintura em baixo do tanque (**CH-261215-1729-01**) |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria | 🟢 **OK** | — |
+| Enfermaria 101/102 | 🟢 **OK** | — |
+| Enfermaria 103/104 | 🟢 **OK** | — |
+| Enfermaria 105/106 | 🟢 **OK** | — |
+| Enfermaria 107/108 | 🟢 **OK** | — |
+| Enfermaria 109/110 | 🟢 **OK** | — |
+| Enfermaria 111/112 | 🟢 **OK** | — |
+| Enfermaria 113/114 | 🟢 **OK** | — |
+| Enfermaria 115/116 | 🟢 **OK** | — |
+| Enfermaria 117/118 | 🟢 **OK** | — |
+| Enfermaria 119/120 | 🟢 **OK** | — |
+| Enfermaria 121/122 | 🟢 **OK** | — |
+| Enfermaria 123/124 | 🟢 **OK** | — |
+| Enfermaria 125/126 | 🟢 **OK** | — |
+| Enfermaria 127/128 | 🟢 **OK** | — |
+| Enfermaria 129/130 | 🟢 **OK** | — |
+| Enfermaria 201/202 | 🟢 **OK** | — |
+| Enfermaria 203/204 | 🟢 **OK** | — |
+| Enfermaria 205/206 | 🟢 **OK** | — |
+| Enfermaria 207/208 | 🟢 **OK** | — |
+| Enfermaria 209/210 | 🟢 **OK** | — |
+| Enfermaria 211/212 | 🟢 **OK** | — |
+| Enfermaria 213/214 | 🟢 **OK** | — |
+| Enfermaria 215/216 | 🟢 **OK** | — |
+| Enfermaria 217/218 | 🟢 **OK** | — |
+| Enfermaria 219/220 | 🟢 **OK** | — |
+| Enfermaria 221/222 | 🟢 **OK** | — |
+| Enfermaria 223/224 | 🟢 **OK** | — |
+| Enfermaria CP1/CP2 | 🟢 **OK** | — |
+| Enfermaria CP3/CP4 | 🔴 **NC** | Forro reparo de pintura (**CH-261215-1729-02**) |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🟢 **OK** | — |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🟢 **OK** | — |
+| Fossa e Esgotamento Sanitário | 🟢 **OK** | — |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🟢 **OK** | — |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🟢 **OK** | — |
+| Isolamento | 🟢 **OK** | — |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🟢 **OK** | — |
+| Morgue | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🟢 **OK** | — |
+| Pintura | 🟢 **OK** | — |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🔴 **NC** | Instalação das bombas jokey (**CH-261215-1729-03**) |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🟢 **OK** | — |
+| Quadros de Distribuição Elétrica | 🟢 **OK** | — |
+| Raio-X | 🟢 **OK** | — |
+| Recepção | 🔴 **NC** | Pintura retoques (**CH-261215-1729-04**) |
+| Refeitório | 🟢 **OK** | — |
+| Repouso | 🟢 **OK** | — |
+| Respirador Pulmonar Mecânico | 🟢 **OK** | — |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🔴 **NC** | Necessário roçagem de vegetação da área externa (**CH-261215-1729-05**) |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🔴 **NC** | Infiltração na parede de divisa (**CH-261215-1729-06**) |
+| SCIH | 🟢 **OK** | — |
+| Subestação, Transformador e Nobreaks | 🔴 **NC** | Solda e fixação do portao (**CH-261215-1729-07**) |
+| Telhado e Cobertura | 🟢 **OK** | — |
+| Tomografia | 🔴 **NC** | Infiltração na parede (**CH-261215-1729-08**) |
+| UCI | 🟢 **OK** | — |
+| Ultrassonografia | 🟢 **OK** | — |
