@@ -14,7 +14,7 @@
 | **Camas Hospitalares e Mobiliário** | Conferir acionamento elétrico das camas ([Setor 4.12](4.12_camas_hospitalares_colchoes.md)), poltronas de acompanhante e mesas de refeição. | 🟡 Monitorar |
 | **Banheiro (Chuveiro, Piso e Louças)** | Atenção à falha construtiva de caimento do piso nos banheiros das 36 enfermarias ([Setor 4.34](4.34_pisos_revestimentos.md)) e alinhamento do chuveiro ([Setor 4.14](4.14_chuveiros_eletricos.md)). | 🔴 Atenção Piso |
 | **Climatização (`Split`) e Iluminação** | Drenagem de condensado integrada ao mapeamento geral ([Setor 4.06](4.06_ar_condicionado_climatizacao.md)); verificar plafons LED ([Setor 4.24](4.24_iluminacao.md)). | 🟡 Monitorar |
-| **Esquadrias, Pintura e Forro** | Verificar dobradiças "vai e vem" da porta ([Setor 4.29](4.29_portas_portoes.md)), vedação da janela ([Setor 4.25](4.25_janelas.md)) e integridade da pintura/forro. | 🟡 Monitorar |
+| **Esquadrias, Pintura e Forro** | **Pendência Mapeada (`Tarefas 17 e 18`):** Parede com pintura bolhada/descascada por infiltração de chuva pela janela sem rufo pingadeira ([Setores 4.25](4.25_janelas.md) e [4.28](4.28_pintura.md) — orçado em `R$ 120,80/quarto`). | 🔴 Orçado / Pendente |
 
 ---
 
