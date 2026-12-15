@@ -59,3 +59,109 @@
 * **Inspetor / Técnico de Manutenção:** __________________________________ Data: ___/___/2026
 * **Supervisor de Manutenção (HMGH):** __________________________________ Data: ___/___/2026
 * **Ciência Coordenação Assistencial / SCIH:** ___________________________ Data: ___/___/2026
+
+
+---
+
+### Ronda de Inspeção — 01/12/2026 (08:34 às 11:34 • Inspetor: Sylvio)
+
+> **Resumo:** `67` setores **OK** • `11` **Não Conformidades (NC)** • `11` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 03 — POP MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 01/12/2026 | **Abrigo de Resíduo** | Falta fechamento das portas do abrigo resíduo comum | **CH-261215-0841-01** |
+| 01/12/2026 | **Acessibilidade** | não existe corrimão na rampa de entrada | **CH-261215-0841-02** |
+| 01/12/2026 | **Águas Pluviais e Infiltrações** | Infiltração na janela da sala SCIH | **CH-261215-0841-03** |
+| 01/12/2026 | **CAF** | Repara prateleiras com peso | **CH-261215-0841-04** |
+| 01/12/2026 | **Caixa de Gordura** | Necessário pintura de acabamento | **CH-261215-0841-05** |
+| 01/12/2026 | **Camas Hospitalares e Colchões** | Trocar capa de colchões | **CH-261215-0841-06** |
+| 01/12/2026 | **Forros** | Fechar aberturas em forro no corredor do CAF | **CH-261215-0841-07** |
+| 01/12/2026 | **Fossa e Esgotamento Sanitário** | Transbordamento de fossa | **CH-261215-0841-08** |
+| 01/12/2026 | **SCIH** | Infiltração de agua pela janela | **CH-261215-0841-09** |
+| 01/12/2026 | **UCI** | Infiltração na sala de preparo | **CH-261215-0841-10** |
+| 01/12/2026 | **Ultrassonografia** | Infiltração na janela e ar condicionado | **CH-261215-0841-11** |
+
+#### Matriz de Verificação por Setor (Págs. 01–02 — POP MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🔴 **NC** | Falta fechamento das portas do abrigo resíduo comum (**CH-261215-0841-01**) |
+| Acessibilidade | 🔴 **NC** | não existe corrimão na rampa de entrada (**CH-261215-0841-02**) |
+| Administrativo | 🟢 **OK** | — |
+| Água | 🟢 **OK** | — |
+| Águas Pluviais e Infiltrações | 🔴 **NC** | Infiltração na janela da sala SCIH (**CH-261215-0841-03**) |
+| Ar Comprimido | 🟢 **OK** | — |
+| Ar Condicionado e Climatização | 🟢 **OK** | — |
+| Assistência Social | 🟢 **OK** | — |
+| Autoclave — CME (Manutenção / Qualificação) | 🟢 **OK** | — |
+| Bebedouros | 🟢 **OK** | — |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🟢 **OK** | — |
+| CAF | 🔴 **NC** | Repara prateleiras com peso (**CH-261215-0841-04**) |
+| Caixa de Gordura | 🔴 **NC** | Necessário pintura de acabamento (**CH-261215-0841-05**) |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🟢 **OK** | — |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🔴 **NC** | Trocar capa de colchões (**CH-261215-0841-06**) |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🟢 **OK** | — |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🟢 **OK** | — |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🟢 **OK** | — |
+| DML 1 | 🟢 **OK** | — |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria | 🟢 **OK** | — |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🟢 **OK** | — |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🔴 **NC** | Fechar aberturas em forro no corredor do CAF (**CH-261215-0841-07**) |
+| Fossa e Esgotamento Sanitário | 🔴 **NC** | Transbordamento de fossa (**CH-261215-0841-08**) |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🟢 **OK** | — |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🟢 **OK** | — |
+| Isolamento | 🟢 **OK** | — |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🟢 **OK** | — |
+| Morgue | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🟢 **OK** | — |
+| Pintura | 🟢 **OK** | — |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🟢 **OK** | — |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🟢 **OK** | — |
+| Quadros de Distribuição Elétrica | 🟢 **OK** | — |
+| Raio-X | 🟢 **OK** | — |
+| Recepção | 🟢 **OK** | — |
+| Refeitório | 🟢 **OK** | — |
+| Repouso | 🟢 **OK** | — |
+| Respirador Pulmonar Mecânico | 🟢 **OK** | — |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🟢 **OK** | — |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🟢 **OK** | — |
+| SCIH | 🔴 **NC** | Infiltração de agua pela janela (**CH-261215-0841-09**) |
+| Subestação, Transformador e Nobreaks | 🟢 **OK** | — |
+| Telhado e Cobertura | 🟢 **OK** | — |
+| Tomografia | 🟢 **OK** | — |
+| UCI | 🔴 **NC** | Infiltração na sala de preparo (**CH-261215-0841-10**) |
+| Ultrassonografia | 🔴 **NC** | Infiltração na janela e ar condicionado (**CH-261215-0841-11**) |
