@@ -11,7 +11,6 @@
 | **CH-261215-0841-10** | 01/12/2026 | **UCI** | Sylvio (Checklist POP-013) | Infiltração na sala de preparo | Sem foto | **Aberto** |
 | **CH-261215-0841-09** | 01/12/2026 | **SCIH** | Sylvio (Checklist POP-013) | Infiltração de agua pela janela | Sem foto | **Aberto** |
 | **CH-261215-0841-08** | 01/12/2026 | **Fossa e Esgotamento Sanitário** | Sylvio (Checklist POP-013) | Transbordamento de fossa | Sem foto | **Aberto** |
-| **CH-261215-0841-07** | 01/12/2026 | **Forros** | Sylvio (Checklist POP-013) | Fechar aberturas em forro no corredor do CAF | Sem foto | **Aberto** |
 | **CH-261215-0841-06** | 01/12/2026 | **Camas Hospitalares e Colchões** | Sylvio (Checklist POP-013) | Trocar capa de colchões | Sem foto | **Aberto** |
 | **CH-261215-0841-05** | 01/12/2026 | **Caixa de Gordura** | Sylvio (Checklist POP-013) | Necessário pintura de acabamento | Sem foto | **Aberto** |
 | **CH-261215-0841-04** | 01/12/2026 | **CAF** | Sylvio (Checklist POP-013) | Repara prateleiras com peso | Sem foto | **Aberto** |
