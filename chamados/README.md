@@ -7,6 +7,15 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261215-1409-09** | 03/12/2026 | **Raio-X** | Sylvio (Checklist POP-013) | Repara forro danificado com a chuva, pintura e acabamento | Sem foto | **Aberto** |
+| **CH-261215-1409-08** | 03/12/2026 | **Laboratório** | Sylvio (Checklist POP-013) | Infiltração da janela, providenciar pingadeira | Sem foto | **Aberto** |
+| **CH-261215-1409-07** | 03/12/2026 | **Hemodiálise** | Sylvio (Checklist POP-013) | Fazer teste de vazão na tubulação hidráulica e de esgoto do sistema entre a UCI, CP1, CP2, CP3 E CP4, aparentemente comprometido e sem escoamento, entupido ou desconectado | Sem foto | **Aberto** |
+| **CH-261215-1409-06** | 03/12/2026 | **Guarita** | Sylvio (Checklist POP-013) | Infiltração do forro, calha danificada, necessário substituição | Sem foto | **Aberto** |
+| **CH-261215-1409-05** | 03/12/2026 | **Estacionamento** | Sylvio (Checklist POP-013) | Reparação da tampa de concreto da caixa de inspeção elétrica de iluminação | Sem foto | **Aberto** |
+| **CH-261215-1409-04** | 03/12/2026 | **Enfermaria 127/128** | Sylvio (Checklist POP-013) | Trocar dobradiça de porta quebrado | Sem foto | **Aberto** |
+| **CH-261215-1409-03** | 03/12/2026 | **Cadeiras, Mobiliário e Transporte** | Sylvio (Checklist POP-013) | Conserto de cadeira para acompanhante | Sem foto | **Aberto** |
+| **CH-261215-1409-02** | 03/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Sylvio (Checklist POP-013) | Comprar boba de dreno do ar condicionado da sala limpa | Sem foto | **Aberto** |
+| **CH-261215-1409-01** | 03/12/2026 | **Ar Comprimido** | Sylvio (Checklist POP-013) | Verificar vazamento de cilindros backup | Sem foto | **Aberto** |
 | **CH-261215-1402-09** | 02/12/2026 | **UCI** | Sylvio (Checklist POP-013) | Trocar luminária queimada | Sem foto | **Aberto** |
 | **CH-261215-1402-08** | 02/12/2026 | **Morgue** | Sylvio (Checklist POP-013) | Ligação da segunda câmara fria | Sem foto | **Aberto** |
 | **CH-261215-1402-07** | 02/12/2026 | **Enfermaria CP3/CP4** | Sylvio (Checklist POP-013) | Trocar maçaneta da porta quebrada | Sem foto | **Aberto** |
