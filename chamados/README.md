@@ -7,6 +7,12 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261216-1007-06** | 07/12/2026 | **Fossa e Esgotamento Sanitário** | Eduardo (Checklist POP-013) | Dreno fluvial conectada na fossa causando transbordo em chuvas | Sem foto | **Aberto** |
+| **CH-261216-1007-05** | 07/12/2026 | **Cozinha Hospitalar** | Eduardo (Checklist POP-013) | Ralo aberto | Sem foto | **Aberto** |
+| **CH-261216-1007-04** | 07/12/2026 | **Camas Hospitalares e Colchões** | Eduardo (Checklist POP-013) | Camas danificadas sem fonte | Sem foto | **Aberto** |
+| **CH-261216-1007-03** | 07/12/2026 | **Calhas** | Eduardo (Checklist POP-013) | Calhas com ferrugem | Sem foto | **Aberto** |
+| **CH-261216-1007-02** | 07/12/2026 | **Ar Condicionado e Climatização** | Eduardo (Checklist POP-013) | Comprar bomba de dreno do ar-condicionado da sala de prescrição médica | Sem foto | **Aberto** |
+| **CH-261216-1007-01** | 07/12/2026 | **Águas Pluviais e Infiltrações** | Eduardo (Checklist POP-013) | Forro danificado no posto de enfermagem 1 | Sem foto | **Aberto** |
 | **CH-261215-1729-08** | 04/12/2026 | **Tomografia** | Sylvio (Checklist POP-013) | Infiltração na parede | Sem foto | **Aberto** |
 | **CH-261215-1729-07** | 04/12/2026 | **Subestação, Transformador e Nobreaks** | Sylvio (Checklist POP-013) | Solda e fixação do portao | Sem foto | **Aberto** |
 | **CH-261215-1729-06** | 04/12/2026 | **SAME** | Sylvio (Checklist POP-013) | Infiltração na parede de divisa | Sem foto | **Aberto** |
