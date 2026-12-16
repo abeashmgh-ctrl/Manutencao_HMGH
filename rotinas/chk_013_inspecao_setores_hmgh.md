@@ -560,3 +560,132 @@
 | Tomografia | 🔴 **NC** | Infiltração na parede (**CH-261215-1729-08**) |
 | UCI | 🟢 **OK** | — |
 | Ultrassonografia | 🟢 **OK** | — |
+
+---
+
+### Ronda de Inspeção — 07/12/2026 (09:00 às 12:00 • Inspetor: Eduardo)
+
+> **Resumo:** `101` setores **OK** • `6` **Não Conformidades (NC)** • `6` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 03 — POP MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 07/12/2026 | **Águas Pluviais e Infiltrações** | Forro danificado no posto de enfermagem 1 | **CH-261216-1007-01** |
+| 07/12/2026 | **Ar Condicionado e Climatização** | Comprar bomba de dreno do ar-condicionado da sala de prescrição médica | **CH-261216-1007-02** |
+| 07/12/2026 | **Calhas** | Calhas com ferrugem | **CH-261216-1007-03** |
+| 07/12/2026 | **Camas Hospitalares e Colchões** | Camas danificadas sem fonte | **CH-261216-1007-04** |
+| 07/12/2026 | **Cozinha Hospitalar** | Ralo aberto | **CH-261216-1007-05** |
+| 07/12/2026 | **Fossa e Esgotamento Sanitário** | Dreno fluvial conectada na fossa causando transbordo em chuvas | **CH-261216-1007-06** |
+
+#### Matriz de Verificação por Setor (Págs. 01–02 — POP MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🟢 **OK** | — |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🟢 **OK** | — |
+| Água | 🟢 **OK** | — |
+| Águas Pluviais e Infiltrações | 🔴 **NC** | Forro danificado no posto de enfermagem 1 (**CH-261216-1007-01**) |
+| Ar Comprimido | 🟢 **OK** | — |
+| Ar Condicionado e Climatização | 🔴 **NC** | Comprar bomba de dreno do ar-condicionado da sala de prescrição médica (**CH-261216-1007-02**) |
+| Assistência Social | 🟢 **OK** | — |
+| Autoclave — CME (Manutenção / Qualificação) | 🟢 **OK** | — |
+| Bebedouros | 🟢 **OK** | — |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🟢 **OK** | — |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🔴 **NC** | Calhas com ferrugem (**CH-261216-1007-03**) |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🔴 **NC** | Camas danificadas sem fonte (**CH-261216-1007-04**) |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🟢 **OK** | — |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🔴 **NC** | Ralo aberto (**CH-261216-1007-05**) |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🟢 **OK** | — |
+| DML 1 | 🟢 **OK** | — |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria 101/102 | 🟢 **OK** | — |
+| Enfermaria 103/104 | 🟢 **OK** | — |
+| Enfermaria 105/106 | 🟢 **OK** | — |
+| Enfermaria 107/108 | 🟢 **OK** | — |
+| Enfermaria 109/110 | 🟢 **OK** | — |
+| Enfermaria 111/112 | 🟢 **OK** | — |
+| Enfermaria 113/114 | 🟢 **OK** | — |
+| Enfermaria 115/116 | 🟢 **OK** | — |
+| Enfermaria 117/118 | 🟢 **OK** | — |
+| Enfermaria 119/120 | 🟢 **OK** | — |
+| Enfermaria 121/122 | 🟢 **OK** | — |
+| Enfermaria 123/124 | 🟢 **OK** | — |
+| Enfermaria 125/126 | 🟢 **OK** | — |
+| Enfermaria 127/128 | 🟢 **OK** | — |
+| Enfermaria 129/130 | 🟢 **OK** | — |
+| Enfermaria 201/202 | 🟢 **OK** | — |
+| Enfermaria 203/204 | 🟢 **OK** | — |
+| Enfermaria 205/206 | 🟢 **OK** | — |
+| Enfermaria 207/208 | 🟢 **OK** | — |
+| Enfermaria 209/210 | 🟢 **OK** | — |
+| Enfermaria 211/212 | 🟢 **OK** | — |
+| Enfermaria 213/214 | 🟢 **OK** | — |
+| Enfermaria 215/216 | 🟢 **OK** | — |
+| Enfermaria 217/218 | 🟢 **OK** | — |
+| Enfermaria 219/220 | 🟢 **OK** | — |
+| Enfermaria 221/222 | 🟢 **OK** | — |
+| Enfermaria 223/224 | 🟢 **OK** | — |
+| Enfermaria CP1/CP2 | 🟢 **OK** | — |
+| Enfermaria CP3/CP4 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 1 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 2 | 🟢 **OK** | — |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🟢 **OK** | — |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🟢 **OK** | — |
+| Fossa e Esgotamento Sanitário | 🔴 **NC** | Dreno fluvial conectada na fossa causando transbordo em chuvas (**CH-261216-1007-06**) |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🟢 **OK** | — |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🟢 **OK** | — |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🟢 **OK** | — |
+| Morgue | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🟢 **OK** | — |
+| Pintura | 🟢 **OK** | — |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🟢 **OK** | — |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🟢 **OK** | — |
+| Quadros de Distribuição Elétrica | 🟢 **OK** | — |
+| Raio-X | 🟢 **OK** | — |
+| Recepção | 🟢 **OK** | — |
+| Refeitório | 🟢 **OK** | — |
+| Repouso | 🟢 **OK** | — |
+| Respirador Pulmonar Mecânico | 🟢 **OK** | — |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🟢 **OK** | — |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🟢 **OK** | — |
+| SCIH | 🟢 **OK** | — |
+| Subestação, Transformador e Nobreaks | 🟢 **OK** | — |
+| Telhado e Cobertura | 🟢 **OK** | — |
+| Tomografia | 🟢 **OK** | — |
+| UCI | 🟢 **OK** | — |
+| Ultrassonografia | 🟢 **OK** | — |
