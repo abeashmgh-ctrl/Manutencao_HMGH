@@ -7,6 +7,12 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261217-1403-06** | 17/12/2026 | **Refeitório** | Sylvio (Checklist POP-013) | Infiltração nas janelas | Sem foto | **Aberto** |
+| **CH-261217-1403-05** | 17/12/2026 | **Recepção** | Sylvio (Checklist POP-013) | Infiltração no forro | Sem foto | **Aberto** |
+| **CH-261217-1403-04** | 17/12/2026 | **Janelas** | Sylvio (Checklist POP-013) | Infiltração em diversos locais vestiário, laboratório, SAME, faturamento, cozinha, enfermarias, | Sem foto | **Aberto** |
+| **CH-261217-1403-03** | 17/12/2026 | **Cozinha Hospitalar** | Sylvio (Checklist POP-013) | Infiltração na sala da nutricionista forro e janela | Sem foto | **Aberto** |
+| **CH-261217-1403-02** | 17/12/2026 | **Central Tecnologia da Informação** | Sylvio (Checklist POP-013) | Infiltração pelo dreno de ar condicionado e janela | Sem foto | **Aberto** |
+| **CH-261217-1403-01** | 17/12/2026 | **Assistência Social** | Sylvio (Checklist POP-013) | Infiltração em cima da porta no forro | Sem foto | **Aberto** |
 | **CH-261216-1007-06** | 07/12/2026 | **Fossa e Esgotamento Sanitário** | Eduardo (Checklist POP-013) | Dreno fluvial conectada na fossa causando transbordo em chuvas | Sem foto | **Aberto** |
 | **CH-261216-1007-05** | 07/12/2026 | **Cozinha Hospitalar** | Eduardo (Checklist POP-013) | Ralo aberto | Sem foto | **Aberto** |
 | **CH-261216-1007-04** | 07/12/2026 | **Camas Hospitalares e Colchões** | Eduardo (Checklist POP-013) | Camas danificadas sem fonte | Sem foto | **Aberto** |
