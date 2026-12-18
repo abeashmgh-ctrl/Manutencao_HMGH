@@ -1,5 +1,5 @@
 
-| **abeas**<br>Associação Brasileira de Entidades<br>de Assistência Social | **HOSPITAL MUNICIPAL GEORGES HAJJAR**<br>**Checklist de Inspeção Geral dos Setores (Ronda Diária / Mensal)**<br>**Código:** `CHK-013` / `POP MAN 013` • **Versão:** `01` • **Data:** `18/12/2026` | **PREFEITURA DE ANÁPOLIS**<br>SEMPRE DO SEU LADO<br>Hospital Municipal Georges Hajjar |
+| **abeas**<br>Associação Brasileira de Entidades<br>de Assistência Social | **HOSPITAL MUNICIPAL GEORGES HAJJAR**<br>**Checklist de Inspeção dos Setores**<br>**Código:** `FOR MAN 013` • **Versão:** `00` • **Ref.:** `POP MAN 013` | **PREFEITURA DE ANÁPOLIS**<br>SEMPRE DO SEU LADO<br>Hospital Municipal Georges Hajjar |
 | :---: | :---: | :---: |
 
 > **Vinculação:** [Painel Geral HMGH](../README.md) & [Bloco 5 - Gestão/OS](../gestao/05_gestao_manutencao_equipe.md)  
