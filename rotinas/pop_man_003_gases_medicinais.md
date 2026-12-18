@@ -48,3 +48,12 @@ Estabelecer a rotina padronizada de inspeção diária, leitura de parâmetros e
 ## 4. Aprovação e Validação
 * **Elaboração / Supervisão Manutenção:** _________________________________ Data: ___/___/2026
 * **Validação Técnica (Engenharia / Farmácia CRF):** ______________________ Data: ___/___/2026
+
+
+---
+
+## Registros Diários Executados (POP MAN 003)
+
+| Data | Horário | Tanque Carga / Pressão / Rede | O₂ Esq (Cil/Rede) | O₂ Dir (Cil/Rede) | Comp. Ar (Alm/Res/Rede/Dreno) | Portáteis (UCI Prep/UCI Car/P1/Car P1/P2/Car P2/USG) | Depósito Cheios (P/M/G) | Depósito Vazios (P/M/G) | Alarmes (O₂/Ar) | Água (Abast/Nível) | Funcionário |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **24/11/2026** | 08:31–08:31 | 64 Pol / 8.2 / 6 Kgf | 100 / 6 Bar | 100 / 6 Bar | N / 8 / 6 / NA | UCI:1(100) Car:1(70) P1:1(90) CP1:1(140) P2:1(90) CP2:1(150) USG:1(130) | P:5 M:0 G:6 | P:1 M:0 G:12 | O₂:N Ar:N | Ab:S Nv:S | Sylvio |
