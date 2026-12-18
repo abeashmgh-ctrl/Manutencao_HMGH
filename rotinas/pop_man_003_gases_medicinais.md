@@ -36,7 +36,8 @@ Estabelecer a rotina padronizada de inspeção diária, leitura de parâmetros, 
    * Contabilizar cilindros **Cheios (`19`)** e **Vazios (`20`)** segregados por tamanho (`P`, `M`, `G`).
 7. **Painéis de Alarme de Gases e Caixa d'Água (`Itens 21 a 24`):**
    * **Itens 21 e 22:** Verificar alarmes de **Oxigênio (`S / N`)** e **Ar Medicinal (`S / N`)**. *(Caso `S`, abrir chamado imediato).*
-   * **Itens 23 e 24:** Verificar **Abastecimento normal (`S / N`)** e **Nível de água normal (`S / N`)** no reservatório elevado.
+   * **Item 23:** Registrar a **Leitura atual do Hidrômetro (`m³`)** para acompanhamento do consumo médio diário (`[Setor Água Potável](../setores/agua_potavel.md)`).
+   * **Item 24:** Conferir e registrar a **Data da última limpeza da caixa d'água** (validade semestral vigente: `06/08/2026` a `06/02/2027` — `[Setor 4.09](../setores/4.09_caixas_dagua_reservatorios.md)`).
 
 ---
 
