@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261218-154400** | 18/12/2026 | **Cozinha Hospitalar** | Medolin/Nutricionista LG | Como combater a propagação de barata 🪳 que chegaram do Ceasa nestas caixas junto com as hortaliças, a cozinha não tem câmara fria. | [Ver Foto](chamados/assets/CH-261218-154400_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-154227** | 18/12/2026 | **Cozinha Hospitalar** | Medolin/Nutricionista LG | Fechar forro no teto da área onde é feito a lavagem de panelas | [Ver Foto](chamados/assets/CH-261218-154227_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-144415** | 18/12/2026 | **Enfermaria de Isolamento 2** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-144415_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-144354** | 18/12/2026 | **Enfermaria de Isolamento 1** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-144354_antes.jpeg ':ignore') | **Aberto** |
