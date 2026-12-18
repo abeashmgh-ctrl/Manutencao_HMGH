@@ -1,54 +1,48 @@
-# [POP-MAN-003] Procedimento Operacional Padrão — Verificação dos Gases Medicinais
 
-> **Código do Documento:** `POP-MAN-003` | **Setores Vinculados:** [4.27. Oxigênio, Gases e Vácuo](../setores/4.27_oxigenio_gases_medicinais_vacuo.md) & [4.05. Ar Comprimido](../setores/4.05_ar_comprimido.md)  
-> **Periodicidade de Execução:** Diária (Ronda de Turno) • Apresentação Mensal Consolidada  
-> **Base Normativa:** ABNT NBR 12188:2016, ANVISA RDC nº 50/2002, RDC nº 70/2008 e MTE NR-13
+| **abeas**<br>Associação Brasileira de Entidades<br>de Assistência Social | **HOSPITAL MUNICIPAL GEORGES HAJJAR**<br>**Procedimento Operacional Padrão — Verificação dos Gases Medicinais e Água**<br>**Código:** `POP MAN 003` • **Versão:** `01` • **Data:** `18/12/2026` | **PREFEITURA DE ANÁPOLIS**<br>SEMPRE DO SEU LADO<br>Hospital Municipal Georges Hajjar |
+| :---: | :---: | :---: |
+
+> **Setores Vinculados:** [Oxigênio, Gases Medicinais e Vácuo](../setores/oxigenio_gases_medicinais_vacuo.md) & [Ar Comprimido](../setores/4.05_ar_comprimido.md) & [Água Potável](../setores/agua_potavel.md)  
+> **Periodicidade de Execução:** Diária (Ronda de Turno via App `Gases (POP-003)`) • Apresentação Mensal Consolidada  
+> **Base Normativa:** ABNT NBR 12188:2016 • ANVISA RDC nº 50/2002 • RDC nº 70/2008 • Portaria GM/MS nº 888/2021 • MTE NR-13
 
 ---
 
 ## 1. Objetivo e Campo de Aplicação
-Estabelecer a rotina padronizada de inspeção diária, leitura de parâmetros e detecção precoce de anomalias nas centrais de **Oxigênio Líquido ($O_2$)**, **Manifold de Reserva**, **Ar Comprimido Medicinal**, **Vácuo Clínico** e **Painéis de Alarme** do HMGH.
+Estabelecer a rotina padronizada de inspeção diária, leitura de parâmetros, conferência de cilindros portáteis/depósito, monitoramento de abastecimento de água e detecção precoce de anomalias nas centrais de **Oxigênio Líquido ($O_2$)**, **Manifold de Reserva**, **Ar Comprimido Medicinal**, **Vácuo Clínico**, **Painéis de Alarme** e **Reservatório de Água** do HMGH.
 
 ---
 
-## 2. Passo a Passo Operacional (Execução Diária)
+## 2. Passo a Passo Operacional (Execução Diária — 24 Itens)
 
 1. **Segurança e Higiene Prévia:**
    * Realizar higienização das mãos e utilizar EPIs básicos.
    * **Proibição Absoluta:** Nunca manusear válvulas, manômetros ou cilindros de oxigênio com mãos, luvas ou ferramentas sujas de óleo, graxa ou álcool gel (risco de combustão espontânea/explosão).
-2. **Central de Oxigênio Líquido ($O_2$) e Manifold de Reserva:**
-   * Verificar o nível do tanque criogênico no manômetro diferencial (anotar em % ou m³). **Alerta de Pedido:** Acionar reabastecimento imediatamente se o nível atingir **40%**; nível crítico abaixo de **30%**.
-   * Conferir a pressão da linha principal de distribuição (faixa nominal: **4,0 a 5,0 kgf/cm²**).
-   * Verificar se as válvulas do manifold de reserva (bateria de cilindros) estão abertas e com pressão cheia (> 150 kgf/cm²), prontas para comutação automática.
-   * Inspecionar visualmente o vaporizador atmosférico (ausência de bloqueio excessivo de gelo que impeça a vaporização) e ausência de vazamentos audíveis.
-3. **Central de Ar Comprimido Medicinal:**
-   * Verificar pressão do reservatório pulmão e da linha (faixa nominal: **4,0 a 5,0 kgf/cm²**).
-   * Confirmar alternância automática entre os compressores (Principal/Reserva), ausência de ruídos anormais ou superaquecimento e funcionamento dos purgadores de condensado.
-   * Conferir leitura do secador de ar / higrômetro (ponto de orvalho conforme NBR 12188).
-4. **Central de Vácuo Clínico:**
-   * Conferir pressão negativa no vacuômetro da central (faixa nominal: **-350 a -500 mmHg**).
-   * Verificar nível de óleo/água de selagem das bombas, alternância automática e dreno do filtro bacteriológico.
-5. **Painéis de Alarme Audiovisual (UTI, Centro Cirúrgico, Estabilização):**
-   * Verificar se os visores digitais indicam pressão normal (LED verde) e ausência de alarmes sonoros silenciados.
+2. **Tanque Criogênico (`Itens 1 a 3`):**
+   * **Item 1:** Carga do tanque (`[40 a 125] Pol.`). **Alerta de Pedido:** Acionar reabastecimento White Martins imediatamente se o nível atingir **40%** (`~50 Pol.`); nível crítico abaixo de **30%**.
+   * **Item 2:** Pressão no tanque (`[8 a 12] Kgf/cm²`).
+   * **Item 3:** Pressão da rede (`[6,0] Kgf/cm²`).
+3. **Central de Oxigênio — Manifolds Esquerdo e Direito (`Itens 4 a 7`):**
+   * **Itens 4 e 6:** Pressão dos cilindros Esquerdo e Direito (`[100 a 200] Kgf/cm²`), mantendo reserva cheia pronta para comutação automática.
+   * **Itens 5 e 7:** Pressão da rede Esquerda e Direita (`[4,5 a 6,0] Bar`).
+4. **Compressor de Ar Medicinal (`Itens 8 a 11`):**
+   * **Item 8:** Verificar se está alarmando (`S / N`).
+   * **Item 9:** Pressão do reservatório (`[8,0] Kgf`).
+   * **Item 10:** Pressão da rede (`[6,0] Kgf/cm²`).
+   * **Item 11:** Dreno do reservatório (`S / N / NA`).
+5. **Cilindros de Oxigênio Portátil — Conferência de Prontidão (`Itens 12 a 18`):**
+   * Conferir quantidade e pressão (`Kgf/cm²`) nos 7 pontos assistenciais: **UCI — Sala de Preparo (`12`)**, **UCI — Carrinho de Parada (`13`)**, **Posto de Enfermagem 1 (`14`)**, **Carrinho de Parada Posto 1 (`15`)**, **Posto de Enfermagem 2 (`16`)**, **Carrinho de Parada Posto 2 (`17`)** e **Ultrassonografia (`18`)**.
+6. **Cilindros de Oxigênio no Depósito (`Itens 19 e 20`):**
+   * Contabilizar cilindros **Cheios (`19`)** e **Vazios (`20`)** segregados por tamanho (`P`, `M`, `G`).
+7. **Painéis de Alarme de Gases e Caixa d'Água (`Itens 21 a 24`):**
+   * **Itens 21 e 22:** Verificar alarmes de **Oxigênio (`S / N`)** e **Ar Medicinal (`S / N`)**. *(Caso `S`, abrir chamado imediato).*
+   * **Itens 23 e 24:** Verificar **Abastecimento normal (`S / N`)** e **Nível de água normal (`S / N`)** no reservatório elevado.
 
 ---
 
-## 3. Registro de Controle Mensal e Evidências (Competência: 11/2026)
-
-| Período / Semana | Nível Mín. Tanque $O_2$ (%) | Pressão Linha $O_2$ (kgf/cm²) | Pressão Ar Comp. (kgf/cm²) | Pressão Vácuo (mmHg) | Ocorrências / Chamados Fornecedor |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **Semana 01** | ___ % | ___ | ___ | ___ | |
-| **Semana 02** | ___ % | ___ | ___ | ___ | |
-| **Semana 03** | ___ % | ___ | ___ | ___ | |
-| **Semana 04** | ___ % | ___ | ___ | ___ | |
-
-* **Planilha Diária Assinada (Scan PDF):** [📄 Anexar Registros POP-MAN-003 Nov/2026](../anexos/)
-* **Comprovantes de Abastecimento $O_2$ e Certificados de Lote:** [📄 Anexar NFs / Certificados Pureza](../anexos/)
-
-## 4. Aprovação e Validação
-* **Elaboração / Supervisão Manutenção:** _________________________________ Data: ___/___/2026
+## 3. Aprovação e Validação Institucional
+* **Elaboração / Supervisão Manutenção:** Sylvio Alves Mendes Junior (`CREA 1017179700/D-GO`) — Data: `18/12/2026`
 * **Validação Técnica (Engenharia / Farmácia CRF):** ______________________ Data: ___/___/2026
-
 
 ---
 
