@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261218-1419** | 18/12/2026 | **Enfermaria 103/104** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-1419_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-1418** | 18/12/2026 | **Enfermaria 101/102** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-1418_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-1412** | 18/12/2026 | **Sala de Apoio de Enfermagem** | Joyce/Coordenadora assistêncial | 1) Instalar porta na sala Apoio de Enfermagem enfrente ao posto de enfermagem 1  2) Instalação de Bancada proximo das tomadas para carregamento dos aparelhos eletronicos, bomba de infusão, monitor multiparametrico, cardioversores, respiradores pulmonar.  3) Transferir armário da sala de preparo na UCI para a sala Apoio de Enfermagem  4) Transferir armário da sala de preparo no Posto de Enfermagem 2 para a Sala Apoio de Enfermagem | [Ver Foto](chamados/assets/CH-261218-1412_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261217-1403-06** | 17/12/2026 | **Refeitório** | Sylvio (Checklist POP-013) | Infiltração nas janelas | Sem foto | **Aberto** |
