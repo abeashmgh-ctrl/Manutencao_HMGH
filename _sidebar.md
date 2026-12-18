@@ -78,6 +78,7 @@
   * [Quadros de Distribuição Elétrica](setores/4.20_quadros_distribuicao_eletrica.md)
   * [Refeitório](setores/4.31_refeitorio.md)
   * [Roçagem e Áreas Externas](setores/4.32_rocagem_areas_externas.md)
+  * [Sala de Apoio de Enfermagem](setores/Sala_de_apoio_de_enfermagem.md)
   * [Subestação, Transformador e Nobreaks](setores/4.21_subestacao_transformador_nobreaks.md)
   * [Telhado e Cobertura](setores/4.33_telhado_cobertura.md)
 
