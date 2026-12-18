@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261218-143658** | 18/12/2026 | **Enfermaria 205/206** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-143658_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-143631** | 18/12/2026 | **Enfermaria 203/204** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-143631_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-143557** | 18/12/2026 | **Enfermaria 201/202** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-143557_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-143531** | 18/12/2026 | **Enfermaria 129/130** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-143531_antes.jpeg ':ignore') | **Aberto** |
