@@ -7,6 +7,22 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261221-1304-16** | 21/12/2026 | **UCI** | Sylvio (Checklist POP-013) | Cilindro de oxigenio não encontrado tamanho F-36 | Sem foto | **Aberto** |
+| **CH-261221-1304-15** | 21/12/2026 | **Subestação, Transformador e Nobreaks** | Sylvio (Checklist POP-013) | Necessário limpeza da vegetação no local | Sem foto | **Aberto** |
+| **CH-261221-1304-14** | 21/12/2026 | **Sala de Apoio de Enfermagem** | Sylvio (Checklist POP-013) | Instalação de bancada, porta, armario | Sem foto | **Aberto** |
+| **CH-261221-1304-13** | 21/12/2026 | **Roçagem e Áreas Externas** | Sylvio (Checklist POP-013) | Vegetação necessita ser roçada na parte externa | Sem foto | **Aberto** |
+| **CH-261221-1304-12** | 21/12/2026 | **Refeitório** | Sylvio (Checklist POP-013) | Necessário pintura | Sem foto | **Aberto** |
+| **CH-261221-1304-11** | 21/12/2026 | **Recepção** | Sylvio (Checklist POP-013) | Vaso sanitário feminino entupido | Sem foto | **Aberto** |
+| **CH-261221-1304-10** | 21/12/2026 | **Pintura** | Sylvio (Checklist POP-013) | Refeitorio necessita urgente de retoque de pintura e retirar mofo da parede | Sem foto | **Aberto** |
+| **CH-261221-1304-09** | 21/12/2026 | **Oxigênio, Gases Medicinais e Vácuo** | Sylvio (Checklist POP-013) | Comunicamos a falta de cilindro tamanho F-36 que constava na sala de preparo da UCI, não foi encontrado desde 17-12-2026 | Sem foto | **Aberto** |
+| **CH-261221-1304-08** | 21/12/2026 | **Enfermaria 223/224** | Sylvio (Checklist POP-013) | Entupimento de vaso sanitário, jogaram papel | Sem foto | **Aberto** |
+| **CH-261221-1304-07** | 21/12/2026 | **Depósito** | Sylvio (Checklist POP-013) | necessário organizar, limpar e tirar infiltração da chuva | Sem foto | **Aberto** |
+| **CH-261221-1304-06** | 21/12/2026 | **Dedetização e Controle de Pragas** | Sylvio (Checklist POP-013) | caixas de iscas quebradas precisa ser substituidas | Sem foto | **Aberto** |
+| **CH-261221-1304-05** | 21/12/2026 | **Cozinha Hospitalar** | Sylvio (Checklist POP-013) | Necessário camara fria para armazenamento de resfriados, necessário camara fria de congelados, grande propagação de insetos na area de armazenamento das hortaliças e frutas que chegam do ceasa | Sem foto | **Aberto** |
+| **CH-261221-1304-04** | 21/12/2026 | **CME** | Sylvio (Checklist POP-013) | Bomba de dreno ar condicionado | Sem foto | **Aberto** |
+| **CH-261221-1304-03** | 21/12/2026 | **Central de Gases** | Sylvio (Checklist POP-013) | chave de fechadura da porta na sala de oxigênio quebrada | Sem foto | **Aberto** |
+| **CH-261221-1304-02** | 21/12/2026 | **Ar Comprimido** | Sylvio (Checklist POP-013) | Necessário abastecimento dos 12 cilindros de reserva (backup) | Sem foto | **Aberto** |
+| **CH-261221-1304-01** | 21/12/2026 | **Abrigo de Resíduo** | Sylvio (Checklist POP-013) | Roçagem de vegetação | Sem foto | **Aberto** |
 | **CH-261218-154400** | 18/12/2026 | **Cozinha Hospitalar** | Medolin/Nutricionista LG | Como combater a propagação de barata 🪳 que chegaram do Ceasa nestas caixas junto com as hortaliças, a cozinha não tem câmara fria. | [Ver Foto](chamados/assets/CH-261218-154400_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-154227** | 18/12/2026 | **Cozinha Hospitalar** | Medolin/Nutricionista LG | Fechar forro no teto da área onde é feito a lavagem de panelas | [Ver Foto](chamados/assets/CH-261218-154227_antes.jpeg ':ignore') | **Aberto** |
 | **CH-261218-144415** | 18/12/2026 | **Enfermaria de Isolamento 2** | Joyce/Coordenadora assistêncial | o suporte de identificação Beira Leito muda de posição, sai de onde ela se encontra atualmente e vai pra cima da cabeceira do leito como é possível ver na foto. | [Ver Foto](chamados/assets/CH-261218-144415_antes.jpeg ':ignore') | **Aberto** |
