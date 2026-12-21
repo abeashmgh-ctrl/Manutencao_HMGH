@@ -817,3 +817,144 @@
 | Tomografia | 🟢 **OK** | — |
 | UCI | 🟢 **OK** | — |
 | Ultrassonografia | 🟢 **OK** | — |
+
+
+---
+
+### Ronda de Inspeção — 21/12/2026 (12:51 às 12:51 • Inspetor: Sylvio)
+
+> **Resumo:** `92` setores **OK** • `16` **Não Conformidades (NC)** • `16` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 03 — POP MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 21/12/2026 | **Abrigo de Resíduo** | Roçagem de vegetação | **CH-261221-1304-01** |
+| 21/12/2026 | **Ar Comprimido** | Necessário abastecimento dos 12 cilindros de reserva (backup) | **CH-261221-1304-02** |
+| 21/12/2026 | **Central de Gases** | chave de fechadura da porta na sala de oxigênio quebrada | **CH-261221-1304-03** |
+| 21/12/2026 | **CME** | Bomba de dreno ar condicionado | **CH-261221-1304-04** |
+| 21/12/2026 | **Cozinha Hospitalar** | Necessário camara fria para armazenamento de resfriados, necessário camara fria de congelados, grande propagação de insetos na area de armazenamento das hortaliças e frutas que chegam do ceasa | **CH-261221-1304-05** |
+| 21/12/2026 | **Dedetização e Controle de Pragas** | caixas de iscas quebradas precisa ser substituidas | **CH-261221-1304-06** |
+| 21/12/2026 | **Depósito** | necessário organizar, limpar e tirar infiltração da chuva | **CH-261221-1304-07** |
+| 21/12/2026 | **Enfermaria 223/224** | Entupimento de vaso sanitário, jogaram papel | **CH-261221-1304-08** |
+| 21/12/2026 | **Oxigênio, Gases Medicinais e Vácuo** | Comunicamos a falta de cilindro tamanho F-36 que constava na sala de preparo da UCI, não foi encontrado desde 17-12-2026 | **CH-261221-1304-09** |
+| 21/12/2026 | **Pintura** | Refeitorio necessita urgente de retoque de pintura e retirar mofo da parede | **CH-261221-1304-10** |
+| 21/12/2026 | **Recepção** | Vaso sanitário feminino entupido | **CH-261221-1304-11** |
+| 21/12/2026 | **Refeitório** | Necessário pintura | **CH-261221-1304-12** |
+| 21/12/2026 | **Roçagem e Áreas Externas** | Vegetação necessita ser roçada na parte externa | **CH-261221-1304-13** |
+| 21/12/2026 | **Sala de Apoio de Enfermagem** | Instalação de bancada, porta, armario | **CH-261221-1304-14** |
+| 21/12/2026 | **Subestação, Transformador e Nobreaks** | Necessário limpeza da vegetação no local | **CH-261221-1304-15** |
+| 21/12/2026 | **UCI** | Cilindro de oxigenio não encontrado tamanho F-36 | **CH-261221-1304-16** |
+
+#### Matriz de Verificação por Setor (Págs. 01–02 — POP MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🔴 **NC** | Roçagem de vegetação (**CH-261221-1304-01**) |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🟢 **OK** | — |
+| Água | 🟢 **OK** | — |
+| Águas Pluviais e Infiltrações | 🟢 **OK** | — |
+| Ar Comprimido | 🔴 **NC** | Necessário abastecimento dos 12 cilindros de reserva (backup) (**CH-261221-1304-02**) |
+| Ar Condicionado e Climatização | 🟢 **OK** | — |
+| Assistência Social | 🟢 **OK** | — |
+| Autoclave — CME (Manutenção / Qualificação) | 🟢 **OK** | — |
+| Bebedouros | 🟢 **OK** | — |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🟢 **OK** | — |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🟢 **OK** | — |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🟢 **OK** | — |
+| Central de Gases | 🔴 **NC** | chave de fechadura da porta na sala de oxigênio quebrada (**CH-261221-1304-03**) |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🔴 **NC** | Bomba de dreno ar condicionado (**CH-261221-1304-04**) |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🔴 **NC** | Necessário camara fria para armazenamento de resfriados, necessário camara fria de congelados, grande propagação de insetos na area de armazenamento das hortaliças e frutas que chegam do ceasa (**CH-261221-1304-05**) |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🔴 **NC** | caixas de iscas quebradas precisa ser substituidas (**CH-261221-1304-06**) |
+| Depósito | 🔴 **NC** | necessário organizar, limpar e tirar infiltração da chuva (**CH-261221-1304-07**) |
+| DML 1 | 🟢 **OK** | — |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria 101/102 | 🟢 **OK** | — |
+| Enfermaria 103/104 | 🟢 **OK** | — |
+| Enfermaria 105/106 | 🟢 **OK** | — |
+| Enfermaria 107/108 | 🟢 **OK** | — |
+| Enfermaria 109/110 | 🟢 **OK** | — |
+| Enfermaria 111/112 | 🟢 **OK** | — |
+| Enfermaria 113/114 | 🟢 **OK** | — |
+| Enfermaria 115/116 | 🟢 **OK** | — |
+| Enfermaria 117/118 | 🟢 **OK** | — |
+| Enfermaria 119/120 | 🟢 **OK** | — |
+| Enfermaria 121/122 | 🟢 **OK** | — |
+| Enfermaria 123/124 | 🟢 **OK** | — |
+| Enfermaria 125/126 | 🟢 **OK** | — |
+| Enfermaria 127/128 | 🟢 **OK** | — |
+| Enfermaria 129/130 | 🟢 **OK** | — |
+| Enfermaria 201/202 | 🟢 **OK** | — |
+| Enfermaria 203/204 | 🟢 **OK** | — |
+| Enfermaria 205/206 | 🟢 **OK** | — |
+| Enfermaria 207/208 | 🟢 **OK** | — |
+| Enfermaria 209/210 | 🟢 **OK** | — |
+| Enfermaria 211/212 | 🟢 **OK** | — |
+| Enfermaria 213/214 | 🟢 **OK** | — |
+| Enfermaria 215/216 | 🟢 **OK** | — |
+| Enfermaria 217/218 | 🟢 **OK** | — |
+| Enfermaria 219/220 | 🟢 **OK** | — |
+| Enfermaria 221/222 | 🟢 **OK** | — |
+| Enfermaria 223/224 | 🔴 **NC** | Entupimento de vaso sanitário, jogaram papel (**CH-261221-1304-08**) |
+| Enfermaria CP1/CP2 | 🟢 **OK** | — |
+| Enfermaria CP3/CP4 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 1 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 2 | 🟢 **OK** | — |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🟢 **OK** | — |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🟢 **OK** | — |
+| Fossa e Esgotamento Sanitário | 🟢 **OK** | — |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🟢 **OK** | — |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🟢 **OK** | — |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🟢 **OK** | — |
+| Morgue | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🔴 **NC** | Comunicamos a falta de cilindro tamanho F-36 que constava na sala de preparo da UCI, não foi encontrado desde 17-12-2026 (**CH-261221-1304-09**) |
+| Pintura | 🔴 **NC** | Refeitorio necessita urgente de retoque de pintura e retirar mofo da parede (**CH-261221-1304-10**) |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🟢 **OK** | — |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🟢 **OK** | — |
+| Quadros de Distribuição Elétrica | 🟢 **OK** | — |
+| Raio-X | 🟢 **OK** | — |
+| Recepção | 🔴 **NC** | Vaso sanitário feminino entupido (**CH-261221-1304-11**) |
+| Refeitório | 🔴 **NC** | Necessário pintura (**CH-261221-1304-12**) |
+| Repouso | 🟢 **OK** | — |
+| Respirador Pulmonar Mecânico | 🟢 **OK** | — |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🔴 **NC** | Vegetação necessita ser roçada na parte externa (**CH-261221-1304-13**) |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Apoio de Enfermagem | 🔴 **NC** | Instalação de bancada, porta, armario (**CH-261221-1304-14**) |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🟢 **OK** | — |
+| SCIH | 🟢 **OK** | — |
+| Subestação, Transformador e Nobreaks | 🔴 **NC** | Necessário limpeza da vegetação no local (**CH-261221-1304-15**) |
+| Telhado e Cobertura | 🟢 **OK** | — |
+| Tomografia | 🟢 **OK** | — |
+| UCI | 🔴 **NC** | Cilindro de oxigenio não encontrado tamanho F-36 (**CH-261221-1304-16**) |
+| Ultrassonografia | 🟢 **OK** | — |
