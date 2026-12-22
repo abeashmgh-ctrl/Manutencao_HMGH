@@ -73,6 +73,7 @@
 
 | Data Evolução | ID | Área / Setor | Data Abertura | Solicitante | Solicitação | Serviço Executado | Evidências |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **22/12/2026** | CH-261221-1304-16 | **UCI** | 21/12/2026 | Sylvio (Checklist POP-013) | Cilindro de oxigenio não encontrado tamanho F-36 | Foi formalizado um comunicado interno de notificação dos responsáveis pelo setor. | Sem foto \| [Depois](chamados/assets/CH-261221-1304-16_depois.jpg ':ignore') |
 | **09/12/2026** | CH-261209-1622 | **Oxigênio, Gases Medicinais e Vácuo** | 09/12/2026 | Sylvio/Manutenção | Devolução do cilindro de oxigênio emprestado da UPA, comprovante em anexo 10 | retirada do cilindro pela White Martins | [Ver Foto](chamados/assets/CH-261209-1622_antes.jpg ':ignore') \| [Depois](chamados/assets/CH-261209-1622_depois.jpeg ':ignore') |
 
 ---
