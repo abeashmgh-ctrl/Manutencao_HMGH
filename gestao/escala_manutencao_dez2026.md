@@ -2,7 +2,7 @@
 
 > **Período de Vigência:** 01/12/2026 a 31/12/2026 | **Unidade:** Hospital Municipal Georges Hajjar – HMGH  
 > **Vinculação ABEAS:** [Bloco 5 — Equipe e Cobertura Operacional (Quesitos G1.01, G1.02 e G1.04)](gestao/05_gestao_manutencao_equipe.md)  
-> **Arquivo Original:** <a href="public/escala_equipe_de_manutencao_dezembro_2026.xlsx" download>📥 **Baixar Planilha Original da Escala (.XLSX)**</a>
+> **Arquivo Original:** <a href="public/escala_manutencao.zip" download>📥 **Baixar Planilha Original da Escala (.XLSX)**</a>
 
 ---
 
