@@ -41,6 +41,7 @@
 
 | Data Evolução | ID | Área / Setor | Data Abertura | Solicitante | Solicitação | Serviço Executado | Evidências |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **22/12/2026** | CH-261209-1200 | **Água** | 03/12/2026 | Sylvio/manutenção | Aferição do hidrômetro de água | Feito inclusão da rotina para aferir o consumo no checklist de gases medicinais e água. | [Ver Foto](chamados/assets/CH-261209-1200_antes.jpeg ':ignore') |
 
 ---
 
