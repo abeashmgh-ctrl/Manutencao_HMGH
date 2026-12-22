@@ -92,7 +92,7 @@
 
 * **Rotinas, Checklists e POPs**
   * [Painel de Rotinas](rotinas/painel_rotinas.md)
-  * [FOR.SCIH.006 — Dispensers e Lixeiras]
+  * [FOR.SCIH.006 — Dispensers e Lixeiras](rotinas/for_scih_006_dispensers_lixeiras.md)
   * [CHK-010 — Bebedouros](rotinas/chk_010_bebedouros.md)
   * [CHK-013 — Inspeção Setores HMGH](rotinas/chk_013_inspecao_setores_hmgh.md)
   * [CHK-014 — Limpeza Equipamentos Elétricos](rotinas/chk_014_limpeza_equipamentos_eletricos.md)
