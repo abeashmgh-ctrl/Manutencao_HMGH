@@ -14,5 +14,6 @@ Registrar formalmente a **entrega para uso assistencial** ou a **devolução té
 
 ## 2. Histórico de Termos de Movimentação Emitidos (`FOR.EC.001`)
 
-| Nº Termo | Data / Hora | Tipo Movimentação | Equipamento / Tag / Patrimônio | Origem ➔ Destino | Acessórios Conferidos | Entregue Por | Recebido Por (Categoria / Setor) |
-| :--- | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| Nº Termo | Data / Hora | Tipo Movimentação | Equipamento / Tag / Patrimônio | Origem ➔ Destino | Acessórios Conferidos | Entregue Por | Recebido Por (Categoria / Setor) | Evidência |
+| :--- | :---: | :---: | :--- | :--- | :--- | :--- | :--- | :---: |
+
