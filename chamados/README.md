@@ -7,6 +7,23 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261223-1642-17** | 23/12/2026 | **Telhado e Cobertura** | Kauan (Checklist POP-013) | Necessário plano de intervenção para evitar infiltrações | Sem foto | **Aberto** |
+| **CH-261223-1642-16** | 23/12/2026 | **Roçagem e Áreas Externas** | Kauan (Checklist POP-013) | Não conformidade identificada na ronda | Sem foto | **Aberto** |
+| **CH-261223-1642-15** | 23/12/2026 | **Refeitório** | Kauan (Checklist POP-013) | Pintura sendo realizada | Sem foto | **Aberto** |
+| **CH-261223-1642-14** | 23/12/2026 | **Quadros de Distribuição Elétrica** | Kauan (Checklist POP-013) | Necessário adequação dar NBRs revisão dos Layouts e troca de componentes | Sem foto | **Aberto** |
+| **CH-261223-1642-13** | 23/12/2026 | **QGBT** | Kauan (Checklist POP-013) | Instalação desbalanceada, corrigir o quanto antes para evitar problemas na unidade | Sem foto | **Aberto** |
+| **CH-261223-1642-12** | 23/12/2026 | **Prevenção e Combate a Incêndio** | Kauan (Checklist POP-013) | Sistema não está em total funcionamento | Sem foto | **Aberto** |
+| **CH-261223-1642-11** | 23/12/2026 | **Pintura** | Kauan (Checklist POP-013) | Necessário pintura em muitas áreas da unidade | Sem foto | **Aberto** |
+| **CH-261223-1642-10** | 23/12/2026 | **Iluminação** | Kauan (Checklist POP-013) | Muitas lâmpadas queimadas na unidade esperando a compra das mesmas para realizar a troca | Sem foto | **Aberto** |
+| **CH-261223-1642-09** | 23/12/2026 | **Guarita** | Kauan (Checklist POP-013) | Infiltrações | Sem foto | **Aberto** |
+| **CH-261223-1642-08** | 23/12/2026 | **Fossa e Esgotamento Sanitário** | Kauan (Checklist POP-013) | Necessário plano de intervenção, fossas com problemas de superlotação com a água pluvial | Sem foto | **Aberto** |
+| **CH-261223-1642-07** | 23/12/2026 | **Forros** | Kauan (Checklist POP-013) | Necessário tampar buracos nos tetos | Sem foto | **Aberto** |
+| **CH-261223-1642-06** | 23/12/2026 | **Estacionamento** | Kauan (Checklist POP-013) | Necessário troca das lâmpadas dos postes, repintar a marca das vagas e as grades dos portões | Sem foto | **Aberto** |
+| **CH-261223-1642-05** | 23/12/2026 | **Cozinha Hospitalar** | Kauan (Checklist POP-013) | Necessário instalação de exaustores, calor excessivo deixa o local insalubre para os trabalhadores | Sem foto | **Aberto** |
+| **CH-261223-1642-04** | 23/12/2026 | **Camas Hospitalares e Colchões** | Kauan (Checklist POP-013) | Colchões sem condições de uso, necessário troca | Sem foto | **Aberto** |
+| **CH-261223-1642-03** | 23/12/2026 | **Calhas** | Kauan (Checklist POP-013) | Muitas calhas dando infiltração | Sem foto | **Aberto** |
+| **CH-261223-1642-02** | 23/12/2026 | **Ar Condicionado e Climatização** | Kauan (Checklist POP-013) | Necessário a limpeza e troca dos filtros dos aparelhos | Sem foto | **Aberto** |
+| **CH-261223-1642-01** | 23/12/2026 | **Águas Pluviais e Infiltrações** | Kauan (Checklist POP-013) | Muitas infiltrações na unidade com as chuvas | Sem foto | **Aberto** |
 | **CH-261223-1629-09** | 23/12/2026 | **Refeitório** | Kauan (Checklist POP-013) | Paredes sendo pintadas | Sem foto | **Aberto** |
 | **CH-261223-1629-08** | 23/12/2026 | **Iluminação** | Kauan (Checklist POP-013) | Algumas lâmpadas queimadas no prédio, esperando a compra de lâmpadas serem realizadas | Sem foto | **Aberto** |
 | **CH-261223-1629-07** | 23/12/2026 | **Guarita** | Kauan (Checklist POP-013) | Resolver problemas de infiltrações | Sem foto | **Aberto** |
