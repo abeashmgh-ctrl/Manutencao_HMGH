@@ -12,6 +12,7 @@
     * [Bomba de Infusão](engenharia_clinica/bomba_de_infusao.md)
     * [Monitor Multiparamétrico](engenharia_clinica/monitor_multiparametrico.md)
     * [Respirador Mecânico Pulmonar](engenharia_clinica/respiradores_pulmonares.md)
+    * [Termo de Movimentação Patrimonial](engenharia_clinica/termo_movimentacao_patrimonio.md)
 
 * **Setor**
   * [Abrigo de Resíduos](setores/4.01_abrigo_residuos.md)
