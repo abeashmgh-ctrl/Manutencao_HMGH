@@ -7,6 +7,7 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261223-191815** | 23/12/2026 | **Cozinha Hospitalar** | Luciana / nutricionista LG | Solicita instalação de porta na entrada da cozinha com possibilidade de trancar, o controle de acesso a cozinha se faz necessário e urgente, no local hoje temos duas folhas de porta vai e vem que precisamos substituir | Sem foto | **Aberto** |
 | **CH-261223-1642-17** | 23/12/2026 | **Telhado e Cobertura** | Kauan (Checklist POP-013) | Necessário plano de intervenção para evitar infiltrações | Sem foto | **Aberto** |
 | **CH-261223-1642-16** | 23/12/2026 | **Roçagem e Áreas Externas** | Kauan (Checklist POP-013) | Não conformidade identificada na ronda | Sem foto | **Aberto** |
 | **CH-261223-1642-15** | 23/12/2026 | **Refeitório** | Kauan (Checklist POP-013) | Pintura sendo realizada | Sem foto | **Aberto** |
