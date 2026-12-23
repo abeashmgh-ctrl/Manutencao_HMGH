@@ -16,4 +16,5 @@ Registrar formalmente a **entrega para uso assistencial** ou a **devolução té
 
 | Nº Termo | Data / Hora | Tipo Movimentação | Equipamento / Tag / Patrimônio | Origem ➔ Destino | Acessórios Conferidos | Entregue Por | Recebido Por (Categoria / Setor) | Evidência |
 | :--- | :---: | :---: | :--- | :--- | :--- | :--- | :--- | :---: |
+| **TM-261223-153645** | 23/12/2026 14:39 | **ENTREGA PARA USO ASSISTENCIAL** | Cabo de monitor multiparametrico (`NA`) | UCI ➔ Engenharia Clínica | Cabo ECG 5 vias monitor multiparametrico danificado *(Estado: Equipamento com avaria / acessório faltante (ver obs.))* | Guilherme / UCI | Sylvio Mendes 5600234 (Equipe de Enfermagem) | [Ver Foto](chamados/assets/TM-261223-153645_foto.jpg ':ignore') |
 
