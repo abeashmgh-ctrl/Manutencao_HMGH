@@ -958,3 +958,67 @@
 | Tomografia | 🟢 **OK** | — |
 | UCI | 🔴 **NC** | Cilindro de oxigenio não encontrado tamanho F-36 (**CH-261221-1304-16**) |
 | Ultrassonografia | 🟢 **OK** | — |
+
+---
+
+### Ronda de Inspeção — 23/12/2026 (15:29 às 15:29 • Inspetor: Kauan)
+
+> **Resumo:** `30` setores **OK** • `9` **Não Conformidades (NC)** • `9` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 02 — FOR MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 23/12/2026 | **Calhas** | Há muitos pontos de vazamentos por causa das calhas mal instaladas | **CH-261223-1629-01** |
+| 23/12/2026 | **Camas Hospitalares e Colchões** | Muitos colchões sem condições de uso necessitando de troca | **CH-261223-1629-02** |
+| 23/12/2026 | **Cozinha Hospitalar** | Necessário exaustores de calor, condição insalubre lá devido ao calor | **CH-261223-1629-03** |
+| 23/12/2026 | **Estacionamento** | Necessário repintura das marcações das vagas e da grade | **CH-261223-1629-04** |
+| 23/12/2026 | **Forros** | Necessário tampar buracos das lâmpadas e resolver problemas de infiltrações | **CH-261223-1629-05** |
+| 23/12/2026 | **Fossa e Esgotamento Sanitário** | Necessário plano de intervenção, as fossas se enchem com a água pluvial | **CH-261223-1629-06** |
+| 23/12/2026 | **Guarita** | Resolver problemas de infiltrações | **CH-261223-1629-07** |
+| 23/12/2026 | **Iluminação** | Algumas lâmpadas queimadas no prédio, esperando a compra de lâmpadas serem realizadas | **CH-261223-1629-08** |
+| 23/12/2026 | **Refeitório** | Paredes sendo pintadas | **CH-261223-1629-09** |
+
+#### Matriz de Verificação por Setor (Pág. 01 — FOR MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🟢 **OK** | — |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🟢 **OK** | — |
+| Assistência Social | 🟢 **OK** | — |
+| Bebedouros | 🟢 **OK** | — |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🟢 **OK** | — |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🔴 **NC** | Há muitos pontos de vazamentos por causa das calhas mal instaladas (**CH-261223-1629-01**) |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🔴 **NC** | Muitos colchões sem condições de uso necessitando de troca (**CH-261223-1629-02**) |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🟢 **OK** | — |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🔴 **NC** | Necessário exaustores de calor, condição insalubre lá devido ao calor (**CH-261223-1629-03**) |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🟢 **OK** | — |
+| DML 1 | 🟢 **OK** | — |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 1 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 2 | 🟢 **OK** | — |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🔴 **NC** | Necessário repintura das marcações das vagas e da grade (**CH-261223-1629-04**) |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🔴 **NC** | Necessário tampar buracos das lâmpadas e resolver problemas de infiltrações (**CH-261223-1629-05**) |
+| Fossa e Esgotamento Sanitário | 🔴 **NC** | Necessário plano de intervenção, as fossas se enchem com a água pluvial (**CH-261223-1629-06**) |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🔴 **NC** | Resolver problemas de infiltrações (**CH-261223-1629-07**) |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🔴 **NC** | Algumas lâmpadas queimadas no prédio, esperando a compra de lâmpadas serem realizadas (**CH-261223-1629-08**) |
+| Refeitório | 🔴 **NC** | Paredes sendo pintadas (**CH-261223-1629-09**) |
