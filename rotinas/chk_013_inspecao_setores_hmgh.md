@@ -1022,3 +1022,113 @@
 | Higiene e Limpeza | 🟢 **OK** | — |
 | Iluminação | 🔴 **NC** | Algumas lâmpadas queimadas no prédio, esperando a compra de lâmpadas serem realizadas (**CH-261223-1629-08**) |
 | Refeitório | 🔴 **NC** | Paredes sendo pintadas (**CH-261223-1629-09**) |
+
+---
+
+### Ronda de Inspeção — 23/12/2026 (16:29 às 16:29 • Inspetor: Kauan)
+
+> **Resumo:** `60` setores **OK** • `17` **Não Conformidades (NC)** • `17` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 02 — FOR MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 23/12/2026 | **Águas Pluviais e Infiltrações** | Muitas infiltrações na unidade com as chuvas | **CH-261223-1642-01** |
+| 23/12/2026 | **Ar Condicionado e Climatização** | Necessário a limpeza e troca dos filtros dos aparelhos | **CH-261223-1642-02** |
+| 23/12/2026 | **Calhas** | Muitas calhas dando infiltração | **CH-261223-1642-03** |
+| 23/12/2026 | **Camas Hospitalares e Colchões** | Colchões sem condições de uso, necessário troca | **CH-261223-1642-04** |
+| 23/12/2026 | **Cozinha Hospitalar** | Necessário instalação de exaustores, calor excessivo deixa o local insalubre para os trabalhadores | **CH-261223-1642-05** |
+| 23/12/2026 | **Estacionamento** | Necessário troca das lâmpadas dos postes, repintar a marca das vagas e as grades dos portões | **CH-261223-1642-06** |
+| 23/12/2026 | **Forros** | Necessário tampar buracos nos tetos | **CH-261223-1642-07** |
+| 23/12/2026 | **Fossa e Esgotamento Sanitário** | Necessário plano de intervenção, fossas com problemas de superlotação com a água pluvial | **CH-261223-1642-08** |
+| 23/12/2026 | **Guarita** | Infiltrações | **CH-261223-1642-09** |
+| 23/12/2026 | **Iluminação** | Muitas lâmpadas queimadas na unidade esperando a compra das mesmas para realizar a troca | **CH-261223-1642-10** |
+| 23/12/2026 | **Pintura** | Necessário pintura em muitas áreas da unidade | **CH-261223-1642-11** |
+| 23/12/2026 | **Prevenção e Combate a Incêndio** | Sistema não está em total funcionamento | **CH-261223-1642-12** |
+| 23/12/2026 | **QGBT** | Instalação desbalanceada, corrigir o quanto antes para evitar problemas na unidade | **CH-261223-1642-13** |
+| 23/12/2026 | **Quadros de Distribuição Elétrica** | Necessário adequação dar NBRs revisão dos Layouts e troca de componentes | **CH-261223-1642-14** |
+| 23/12/2026 | **Refeitório** | Pintura sendo realizada | **CH-261223-1642-15** |
+| 23/12/2026 | **Roçagem e Áreas Externas** | Não conformidade identificada na ronda | **CH-261223-1642-16** |
+| 23/12/2026 | **Telhado e Cobertura** | Necessário plano de intervenção para evitar infiltrações | **CH-261223-1642-17** |
+
+#### Matriz de Verificação por Setor (Pág. 01 — FOR MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🟢 **OK** | — |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🟢 **OK** | — |
+| Água | 🟢 **OK** | — |
+| Águas Pluviais e Infiltrações | 🔴 **NC** | Muitas infiltrações na unidade com as chuvas (**CH-261223-1642-01**) |
+| Ar Comprimido | 🟢 **OK** | — |
+| Ar Condicionado e Climatização | 🔴 **NC** | Necessário a limpeza e troca dos filtros dos aparelhos (**CH-261223-1642-02**) |
+| Assistência Social | 🟢 **OK** | — |
+| Autoclave — CME (Manutenção / Qualificação) | 🟢 **OK** | — |
+| Bebedouros | 🟢 **OK** | — |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🟢 **OK** | — |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🔴 **NC** | Muitas calhas dando infiltração (**CH-261223-1642-03**) |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🔴 **NC** | Colchões sem condições de uso, necessário troca (**CH-261223-1642-04**) |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🟢 **OK** | — |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🔴 **NC** | Necessário instalação de exaustores, calor excessivo deixa o local insalubre para os trabalhadores (**CH-261223-1642-05**) |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🟢 **OK** | — |
+| DML 1 | 🟢 **OK** | — |
+| DML 2 | 🟢 **OK** | — |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🔴 **NC** | Necessário troca das lâmpadas dos postes, repintar a marca das vagas e as grades dos portões (**CH-261223-1642-06**) |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🔴 **NC** | Necessário tampar buracos nos tetos (**CH-261223-1642-07**) |
+| Fossa e Esgotamento Sanitário | 🔴 **NC** | Necessário plano de intervenção, fossas com problemas de superlotação com a água pluvial (**CH-261223-1642-08**) |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🔴 **NC** | Infiltrações (**CH-261223-1642-09**) |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🔴 **NC** | Muitas lâmpadas queimadas na unidade esperando a compra das mesmas para realizar a troca (**CH-261223-1642-10**) |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🟢 **OK** | — |
+| Morgue | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🟢 **OK** | — |
+| Pintura | 🔴 **NC** | Necessário pintura em muitas áreas da unidade (**CH-261223-1642-11**) |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🔴 **NC** | Sistema não está em total funcionamento (**CH-261223-1642-12**) |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🔴 **NC** | Instalação desbalanceada, corrigir o quanto antes para evitar problemas na unidade (**CH-261223-1642-13**) |
+| Quadros de Distribuição Elétrica | 🔴 **NC** | Necessário adequação dar NBRs revisão dos Layouts e troca de componentes (**CH-261223-1642-14**) |
+| Raio-X | 🟢 **OK** | — |
+| Recepção | 🟢 **OK** | — |
+| Refeitório | 🔴 **NC** | Pintura sendo realizada (**CH-261223-1642-15**) |
+| Repouso | 🟢 **OK** | — |
+| Respirador Pulmonar Mecânico | 🟢 **OK** | — |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🔴 **NC** | Não conformidade identificada na ronda (**CH-261223-1642-16**) |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Apoio de Enfermagem | 🟢 **OK** | — |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🟢 **OK** | — |
+| SCIH | 🟢 **OK** | — |
+| Subestação, Transformador e Nobreaks | 🟢 **OK** | — |
+| Telhado e Cobertura | 🔴 **NC** | Necessário plano de intervenção para evitar infiltrações (**CH-261223-1642-17**) |
+| Tomografia | 🟢 **OK** | — |
+| UCI | 🟢 **OK** | — |
+| Ultrassonografia | 🟢 **OK** | — |
