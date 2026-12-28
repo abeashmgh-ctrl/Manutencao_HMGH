@@ -102,6 +102,7 @@
   * [FRM-MAT — Controle de Materiais](rotinas/frm_controle_materiais.md)
   * [POP-MAN-003 — Gases Medicinais](rotinas/pop_man_003_gases_medicinais.md)
   * [POP-MAN-009 — Utilização do Gerador](rotinas/pop_man_009_utilizacao_gerador.md)
+  * [POP MAN 014 — Esgoto e Caixa de Gordura (Cozinha)](rotinas/pop_man_014_esgoto_caixa_gordura_cozinha.md)
 
 * **Diário de Obra e Fiscalização**
   * [Dossiê Regularização Sanitária (VISA 20260226)](diario/2026-10-02_Regularizacao-Sanitaria_Processo-20260226.md)
