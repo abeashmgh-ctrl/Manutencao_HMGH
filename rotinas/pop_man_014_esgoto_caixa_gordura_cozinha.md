@@ -69,3 +69,26 @@ Estabelecer a rotina preventiva, corretiva e comprobatória das inspeções no s
 > 2. **Manifesto de Transporte de Resíduos (MTR)** comprovando a destinação final ambientalmente adequada do resíduo gorduroso;
 > 3. **Comprovante de Coleta/Reciclagem de Óleo Vegetal Saturado** (evidenciando que o óleo de fritura não é descartado nas pias);
 > 4. **Ordens de Serviço (OS) concluídas** referentes aos setores `4.10. Caixa de Gordura`, `4.17. Cozinha Hospitalar` e `4.23. Fossa e Esgotamento Sanitário`.
+
+
+---
+
+## Histórico de Inspeções Executadas (FOR MAN 014 — VISA)
+
+### Vistoria FOR MAN 014 — 16/12/2026 (Responsável: Sylvio)
+
+> **Tipo de Ação:** `Inspeção Preventiva (Ronda)` • **Nível Gordura:** `Baixo (< 25% — Normal)` • **MTR/Certificado/OS:** `-` • **Próxima Limpeza:** `-`
+> **Resumo:** `10` Conformes (`C`) • `0` Não Conformes (`NC`)
+
+| Item | Ponto de Verificação Sanitária (VISA) | Status | Observação / OS |
+| :---: | :--- | :---: | :--- |
+| **01** | Localização e Isolamento das Caixas de Gordura | **C** | Implantação |
+| **02** | Tampas e Vedação Hermética Externa | **C** | — |
+| **03** | Nível de Acúmulo de Gordura e Sólidos | **C** | — |
+| **04** | Estrutura Interna, Septo (Chicana) e Saída | **C** | — |
+| **05** | Ralos Internos da Cozinha, Higienização e Refeitório | **C** | — |
+| **06** | Pias, Cubas, Sifões e Válvulas de Escoamento | **C** | — |
+| **07** | Descarte de Óleo Residual de Fritura | **C** | — |
+| **08** | Ausência de Refluxo e Conexão Pluvial Segregada | **C** | — |
+| **09** | Acabamento, Pintura e Limpeza do Entorno | **C** | — |
+| **10** | Comprovantes de Limpeza e Destinação (MTR) | **C** | — |
