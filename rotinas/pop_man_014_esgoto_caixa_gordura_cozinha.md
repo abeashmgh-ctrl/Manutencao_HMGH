@@ -61,3 +61,11 @@ Estabelecer a rotina preventiva, corretiva e comprobatória das inspeções no s
 * **Responsável Técnico Manutenção (HMGH):** Sylvio Alves Mendes Junior — CREA `1017179700/D-GO` • Visto: _____________________
 * **Coordenação de Nutrição / SND (HMGH):** ___________________________________________ • Visto: _____________________
 * **Controle de Infecção Hospitalar (SCIH):** ___________________________________________ • Visto: _____________________
+---
+
+> **Documentos Complementares Recomendados para Deixar na Pasta da Vigilância Sanitária (RDC ANVISA nº 216/2004):**  
+> Para a fiscalização da VISA em cozinhas hospitalares, manter sempre anexados junto a este checklist impresso:
+> 1. **Certificado de Limpeza da Caixa de Gordura** emitido pela empresa limpa-fossa/desentupidora (com CNPJ, Licença Ambiental vigente e assinatura do responsável técnico);
+> 2. **Manifesto de Transporte de Resíduos (MTR)** comprovando a destinação final ambientalmente adequada do resíduo gorduroso;
+> 3. **Comprovante de Coleta/Reciclagem de Óleo Vegetal Saturado** (evidenciando que o óleo de fritura não é descartado nas pias);
+> 4. **Ordens de Serviço (OS) concluídas** referentes aos setores `4.10. Caixa de Gordura`, `4.17. Cozinha Hospitalar` e `4.23. Fossa e Esgotamento Sanitário`.
