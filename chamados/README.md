@@ -7,6 +7,18 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261229-0826-12** | 26/12/2026 | **Repouso** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
+| **CH-261229-0826-11** | 26/12/2026 | **Morgue** | Sylvio (Checklist POP-013) | Botão liga/desliga da câmara fria danificado | Sem foto | **Aberto** |
+| **CH-261229-0826-10** | 26/12/2026 | **Gerador** | Sylvio (Checklist POP-013) | Necessário abastecimento tanque com 60% de combustivel | Sem foto | **Aberto** |
+| **CH-261229-0826-09** | 26/12/2026 | **Enfermaria 223/224** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
+| **CH-261229-0826-08** | 26/12/2026 | **Enfermaria 221/222** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
+| **CH-261229-0826-07** | 26/12/2026 | **Enfermaria 129/130** | Sylvio (Checklist POP-013) | Vaso entupido | Sem foto | **Aberto** |
+| **CH-261229-0826-06** | 26/12/2026 | **Enfermaria 119/120** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
+| **CH-261229-0826-05** | 26/12/2026 | **Enfermaria 101/102** | Sylvio (Checklist POP-013) | Vaso entupido | Sem foto | **Aberto** |
+| **CH-261229-0826-04** | 26/12/2026 | **Cozinha Hospitalar** | Sylvio (Checklist POP-013) | Válvula ralo da pia na cozinha quebrado | Sem foto | **Aberto** |
+| **CH-261229-0826-03** | 26/12/2026 | **CME** | Sylvio (Checklist POP-013) | luminária queimada | Sem foto | **Aberto** |
+| **CH-261229-0826-02** | 26/12/2026 | **Bebedouros** | Sylvio (Checklist POP-013) | Limpeza do bebedor | Sem foto | **Aberto** |
+| **CH-261229-0826-01** | 26/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Sylvio (Checklist POP-013) | vazamento de água | Sem foto | **Aberto** |
 | **CH-261223-191815** | 23/12/2026 | **Cozinha Hospitalar** | Luciana / nutricionista LG | Solicita instalação de porta na entrada da cozinha com possibilidade de trancar, o controle de acesso a cozinha se faz necessário e urgente, no local hoje temos duas folhas de porta vai e vem que precisamos substituir | Sem foto | **Aberto** |
 | **CH-261223-1642-17** | 23/12/2026 | **Telhado e Cobertura** | Kauan (Checklist POP-013) | Necessário plano de intervenção para evitar infiltrações | Sem foto | **Aberto** |
 | **CH-261223-1642-16** | 23/12/2026 | **Roçagem e Áreas Externas** | Kauan (Checklist POP-013) | Não conformidade identificada na ronda | Sem foto | **Aberto** |
