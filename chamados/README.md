@@ -18,7 +18,6 @@
 | **CH-261223-1642-13** | 23/12/2026 | **QGBT** | Kauan (Checklist POP-013) | Instalação desbalanceada, corrigir o quanto antes para evitar problemas na unidade | Sem foto | **Aberto** |
 | **CH-261223-1642-12** | 23/12/2026 | **Prevenção e Combate a Incêndio** | Kauan (Checklist POP-013) | Sistema não está em total funcionamento | Sem foto | **Aberto** |
 | **CH-261223-1642-11** | 23/12/2026 | **Pintura** | Kauan (Checklist POP-013) | Necessário pintura em muitas áreas da unidade | Sem foto | **Aberto** |
-| **CH-261223-1642-10** | 23/12/2026 | **Iluminação** | Kauan (Checklist POP-013) | Muitas lâmpadas queimadas na unidade esperando a compra das mesmas para realizar a troca | Sem foto | **Aberto** |
 | **CH-261223-1642-09** | 23/12/2026 | **Guarita** | Kauan (Checklist POP-013) | Infiltrações | Sem foto | **Aberto** |
 | **CH-261223-1642-08** | 23/12/2026 | **Fossa e Esgotamento Sanitário** | Kauan (Checklist POP-013) | Necessário plano de intervenção, fossas com problemas de superlotação com a água pluvial | Sem foto | **Aberto** |
 | **CH-261223-1642-07** | 23/12/2026 | **Forros** | Kauan (Checklist POP-013) | Necessário tampar buracos nos tetos | Sem foto | **Aberto** |
