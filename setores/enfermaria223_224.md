@@ -22,6 +22,7 @@
 
 | Data Evolução | ID | Área / Setor | Data Abertura | Solicitante | Solicitação | Serviço Executado | Evidências |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **29/12/2026** | CH-261215-1402-06 | **Enfermaria 223/224** | 02/12/2026 | Sylvio (Checklist POP-013) | Sanitário entupido, papel jogado no esgoto | Desentupimento de vaso realizado | Sem foto \| [Depois](chamados/assets/CH-261215-1402-06_depois.jpeg ':ignore') |
 | **29/12/2026** | CH-261229-0826-09 | **Enfermaria 223/224** | 26/12/2026 | Sylvio (Checklist POP-013) | vaso entupido | Desentupimento realizado | Sem foto \| [Depois](chamados/assets/CH-261229-0826-09_depois.jpeg ':ignore') |
 
 ---
