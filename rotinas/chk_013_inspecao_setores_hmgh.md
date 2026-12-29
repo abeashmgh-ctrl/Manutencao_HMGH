@@ -961,7 +961,7 @@
 
 ---
 
-### Ronda de Inspeção — 23/12/2026 (15:29 às 15:29 • Inspetor: Kauan)
+### Ronda de Inspeção — 22/12/2026 (15:29 às 15:29 • Inspetor: Kauan)
 
 > **Resumo:** `30` setores **OK** • `9` **Não Conformidades (NC)** • `9` chamados abertos.
 
