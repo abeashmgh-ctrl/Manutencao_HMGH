@@ -22,6 +22,7 @@
 
 | Data Evolução | ID | Área / Setor | Data Abertura | Solicitante | Solicitação | Serviço Executado | Evidências |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **29/12/2026** | CH-261229-0826-05 | **Enfermaria 101/102** | 26/12/2026 | Sylvio (Checklist POP-013) | Vaso entupido | Desentupimento realizado | Sem foto \| [Depois](chamados/assets/CH-261229-0826-05_depois.jpeg ':ignore') |
 
 ---
 
