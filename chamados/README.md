@@ -8,7 +8,6 @@
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **CH-261229-0826-10** | 26/12/2026 | **Gerador** | Sylvio (Checklist POP-013) | Necessário abastecimento tanque com 60% de combustivel | Sem foto | **Aberto** |
-| **CH-261229-0826-09** | 26/12/2026 | **Enfermaria 223/224** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
 | **CH-261229-0826-08** | 26/12/2026 | **Enfermaria 221/222** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
 | **CH-261229-0826-07** | 26/12/2026 | **Enfermaria 129/130** | Sylvio (Checklist POP-013) | Vaso entupido | Sem foto | **Aberto** |
 | **CH-261229-0826-06** | 26/12/2026 | **Enfermaria 119/120** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
