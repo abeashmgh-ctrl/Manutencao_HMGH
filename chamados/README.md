@@ -44,7 +44,6 @@
 | **CH-261221-1304-11** | 21/12/2026 | **Recepção** | Sylvio (Checklist POP-013) | Vaso sanitário feminino entupido | Sem foto | **Aberto** |
 | **CH-261221-1304-10** | 21/12/2026 | **Pintura** | Sylvio (Checklist POP-013) | Refeitorio necessita urgente de retoque de pintura e retirar mofo da parede | Sem foto | **Aberto** |
 | **CH-261221-1304-09** | 21/12/2026 | **Oxigênio, Gases Medicinais e Vácuo** | Sylvio (Checklist POP-013) | Comunicamos a falta de cilindro tamanho F-36 que constava na sala de preparo da UCI, não foi encontrado desde 17-12-2026 | Sem foto | **Aberto** |
-| **CH-261221-1304-08** | 21/12/2026 | **Enfermaria 223/224** | Sylvio (Checklist POP-013) | Entupimento de vaso sanitário, jogaram papel | Sem foto | **Aberto** |
 | **CH-261221-1304-07** | 21/12/2026 | **Depósito** | Sylvio (Checklist POP-013) | necessário organizar, limpar e tirar infiltração da chuva | Sem foto | **Aberto** |
 | **CH-261221-1304-06** | 21/12/2026 | **Dedetização e Controle de Pragas** | Sylvio (Checklist POP-013) | caixas de iscas quebradas precisa ser substituidas | Sem foto | **Aberto** |
 | **CH-261221-1304-05** | 21/12/2026 | **Cozinha Hospitalar** | Sylvio (Checklist POP-013) | Necessário camara fria para armazenamento de resfriados, necessário camara fria de congelados, grande propagação de insetos na area de armazenamento das hortaliças e frutas que chegam do ceasa | Sem foto | **Aberto** |
