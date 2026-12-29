@@ -8,7 +8,6 @@
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **CH-261229-0826-10** | 26/12/2026 | **Gerador** | Sylvio (Checklist POP-013) | Necessário abastecimento tanque com 60% de combustivel | Sem foto | **Aberto** |
-| **CH-261229-0826-05** | 26/12/2026 | **Enfermaria 101/102** | Sylvio (Checklist POP-013) | Vaso entupido | Sem foto | **Aberto** |
 | **CH-261229-0826-04** | 26/12/2026 | **Cozinha Hospitalar** | Sylvio (Checklist POP-013) | Válvula ralo da pia na cozinha quebrado | Sem foto | **Aberto** |
 | **CH-261229-0826-02** | 26/12/2026 | **Bebedouros** | Sylvio (Checklist POP-013) | Limpeza do bebedor | Sem foto | **Aberto** |
 | **CH-261229-0826-01** | 26/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Sylvio (Checklist POP-013) | vazamento de água | Sem foto | **Aberto** |
