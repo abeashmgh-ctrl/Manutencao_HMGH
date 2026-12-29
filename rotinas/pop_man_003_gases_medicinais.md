@@ -51,6 +51,7 @@ Estabelecer a rotina padronizada de inspeção diária, leitura de parâmetros, 
 
 | Data | Horário | Tanque Carga / Pressão / Rede | O₂ Esq (Cil/Rede) | O₂ Dir (Cil/Rede) | Comp. Ar (Alm/Res/Rede/Dreno) | Portáteis (UCI Prep/UCI Car/P1/Car P1/P2/Car P2/USG) | Depósito Cheios (P/M/G) | Depósito Vazios (P/M/G) | Alarmes (O₂/Ar) | Água (Abast/Nível) | Funcionário |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **29/12/2026** | 13:29–14:29 | 44 Pol / 10.6 / 10 Kgf | 100 / 6 Bar | 100 / 6 Bar | N / 8 / 6 / NA | UCI:1(130) Car:1(150) P1:1(100) CP1:1(100) P2:1(150) CP2:1(120) USG:1(130) | P:2 M:0 G:12 | P:5 M:1 G:6 | O₂:N Ar:N | Hidr:766171 Limp:06/08/2026 | Sylvio |
 | **28/12/2026** | 07:46–07:46 | 52 Pol / 10 / 10 Kgf | 100 / 6 Bar | 95 / 6 Bar | N / 8 / 6 / NA | UCI:1(130) Car:1(150) P1:1(60) CP1:1(140) P2:1(120) CP2:1(120) USG:1(120) | P:2 M:0 G:12 | P:5 M:1 G:6 | O₂:N Ar:N | Hidr:- Limp:06/08/2026 | Sylvio |
 | **27/12/2026** | 07:46–07:46 | 57 Pol / 7.6 / 6 Kgf | 100 / 6 Bar | 95 / 6 Bar | N / 8 / 6 / NA | UCI:1(90) Car:1(70) P1:1(60) CP1:1(50) P2:1(80) CP2:1(70) USG:1(120) | P:3 M:0 G:12 | P:1 M:1 G:6 | O₂:N Ar:N | Hidr:- Limp:06/08/2026 | Sylvio |
 | **26/12/2026** | 07:46–07:46 | 65 Pol / 7.2 / 6 Kgf | 100 / 6 Bar | 95 / 6 Bar | N / 8 / 6 / NA | UCI:1(100) Car:1(80) P1:1(80) CP1:1(70) P2:1(90) CP2:1(90) USG:1(120) | P:3 M:0 G:12 | P:1 M:1 G:6 | O₂:N Ar:N | Hidr:- Limp:06/08/2026 | Sylvio |
