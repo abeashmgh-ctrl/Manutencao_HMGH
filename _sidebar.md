@@ -89,6 +89,7 @@
   * [Bloco 7 — Áreas Complementares](gestao/07_areas_complementares.md)
   * [Blocos 8–10 — Tratativas SEMUSA e Reunião](gestao/08_questionamentos_semusa_e_reuniao.md)
   * [Anexo I — Checklist de Documentos](gestao/anexo_01_checklist_documentos.md)
+  * [Contratos Terceirizados (FOR-015)](gestao/contratos_terceiros.md)
   * [Escala de Serviço — Dezembro/2026](gestao/escala_manutencao_dez2026.md)
 
 * **Rotinas, Checklists e POPs**
