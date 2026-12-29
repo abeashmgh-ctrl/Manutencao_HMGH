@@ -116,7 +116,6 @@
 | **CH-261215-1409-02** | 03/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Sylvio (Checklist POP-013) | Comprar boba de dreno do ar condicionado da sala limpa | Sem foto | **Aberto** |
 | **CH-261215-1409-01** | 03/12/2026 | **Ar Comprimido** | Sylvio (Checklist POP-013) | Verificar vazamento de cilindros backup | Sem foto | **Aberto** |
 | **CH-261215-1402-09** | 02/12/2026 | **UCI** | Sylvio (Checklist POP-013) | Trocar luminária queimada | Sem foto | **Aberto** |
-| **CH-261215-1402-08** | 02/12/2026 | **Morgue** | Sylvio (Checklist POP-013) | Ligação da segunda câmara fria | Sem foto | **Aberto** |
 | **CH-261215-1402-07** | 02/12/2026 | **Enfermaria CP3/CP4** | Sylvio (Checklist POP-013) | Trocar maçaneta da porta quebrada | Sem foto | **Aberto** |
 | **CH-261215-1402-06** | 02/12/2026 | **Enfermaria 223/224** | Sylvio (Checklist POP-013) | Sanitário entupido, papel jogado no esgoto | Sem foto | **Aberto** |
 | **CH-261215-1402-05** | 02/12/2026 | **Bebedouros** | Sylvio (Checklist POP-013) | Conserto do bebedor do refeitório | Sem foto | **Aberto** |
