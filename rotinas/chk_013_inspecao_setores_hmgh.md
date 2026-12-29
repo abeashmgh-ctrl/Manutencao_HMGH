@@ -1132,3 +1132,140 @@
 | Tomografia | 🟢 **OK** | — |
 | UCI | 🟢 **OK** | — |
 | Ultrassonografia | 🟢 **OK** | — |
+
+
+---
+
+### Ronda de Inspeção — 26/12/2026 (07:51 às 07:51 • Inspetor: Sylvio)
+
+> **Resumo:** `96` setores **OK** • `12` **Não Conformidades (NC)** • `12` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 02 — FOR MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 26/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | vazamento de água | **CH-261229-0826-01** |
+| 26/12/2026 | **Bebedouros** | Limpeza do bebedor | **CH-261229-0826-02** |
+| 26/12/2026 | **CME** | luminária queimada | **CH-261229-0826-03** |
+| 26/12/2026 | **Cozinha Hospitalar** | Válvula ralo da pia na cozinha quebrado | **CH-261229-0826-04** |
+| 26/12/2026 | **Enfermaria 101/102** | Vaso entupido | **CH-261229-0826-05** |
+| 26/12/2026 | **Enfermaria 119/120** | vaso entupido | **CH-261229-0826-06** |
+| 26/12/2026 | **Enfermaria 129/130** | Vaso entupido | **CH-261229-0826-07** |
+| 26/12/2026 | **Enfermaria 221/222** | vaso entupido | **CH-261229-0826-08** |
+| 26/12/2026 | **Enfermaria 223/224** | vaso entupido | **CH-261229-0826-09** |
+| 26/12/2026 | **Gerador** | Necessário abastecimento tanque com 60% de combustivel | **CH-261229-0826-10** |
+| 26/12/2026 | **Morgue** | Botão liga/desliga da câmara fria danificado | **CH-261229-0826-11** |
+| 26/12/2026 | **Repouso** | vaso entupido | **CH-261229-0826-12** |
+
+#### Matriz de Verificação por Setor (Pág. 01 — FOR MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🟢 **OK** | — |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🟢 **OK** | — |
+| Água | 🟢 **OK** | — |
+| Águas Pluviais e Infiltrações | 🟢 **OK** | — |
+| Ar Comprimido | 🟢 **OK** | — |
+| Ar Condicionado e Climatização | 🟢 **OK** | — |
+| Assistência Social | 🟢 **OK** | — |
+| Autoclave — CME (Manutenção / Qualificação) | 🔴 **NC** | vazamento de água (**CH-261229-0826-01**) |
+| Bebedouros | 🔴 **NC** | Limpeza do bebedor (**CH-261229-0826-02**) |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🟢 **OK** | — |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🟢 **OK** | — |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🟢 **OK** | — |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🔴 **NC** | luminária queimada (**CH-261229-0826-03**) |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🔴 **NC** | Válvula ralo da pia na cozinha quebrado (**CH-261229-0826-04**) |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🟢 **OK** | — |
+| DML 1 | 🟢 **OK** | — |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria 101/102 | 🔴 **NC** | Vaso entupido (**CH-261229-0826-05**) |
+| Enfermaria 103/104 | 🟢 **OK** | — |
+| Enfermaria 105/106 | 🟢 **OK** | — |
+| Enfermaria 107/108 | 🟢 **OK** | — |
+| Enfermaria 109/110 | 🟢 **OK** | — |
+| Enfermaria 111/112 | 🟢 **OK** | — |
+| Enfermaria 113/114 | 🟢 **OK** | — |
+| Enfermaria 115/116 | 🟢 **OK** | — |
+| Enfermaria 117/118 | 🟢 **OK** | — |
+| Enfermaria 119/120 | 🔴 **NC** | vaso entupido (**CH-261229-0826-06**) |
+| Enfermaria 121/122 | 🟢 **OK** | — |
+| Enfermaria 123/124 | 🟢 **OK** | — |
+| Enfermaria 125/126 | 🟢 **OK** | — |
+| Enfermaria 127/128 | 🟢 **OK** | — |
+| Enfermaria 129/130 | 🔴 **NC** | Vaso entupido (**CH-261229-0826-07**) |
+| Enfermaria 201/202 | 🟢 **OK** | — |
+| Enfermaria 203/204 | 🟢 **OK** | — |
+| Enfermaria 205/206 | 🟢 **OK** | — |
+| Enfermaria 207/208 | 🟢 **OK** | — |
+| Enfermaria 209/210 | 🟢 **OK** | — |
+| Enfermaria 211/212 | 🟢 **OK** | — |
+| Enfermaria 213/214 | 🟢 **OK** | — |
+| Enfermaria 215/216 | 🟢 **OK** | — |
+| Enfermaria 217/218 | 🟢 **OK** | — |
+| Enfermaria 219/220 | 🟢 **OK** | — |
+| Enfermaria 221/222 | 🔴 **NC** | vaso entupido (**CH-261229-0826-08**) |
+| Enfermaria 223/224 | 🔴 **NC** | vaso entupido (**CH-261229-0826-09**) |
+| Enfermaria CP1/CP2 | 🟢 **OK** | — |
+| Enfermaria CP3/CP4 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 1 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 2 | 🟢 **OK** | — |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🟢 **OK** | — |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🟢 **OK** | — |
+| Fossa e Esgotamento Sanitário | 🟢 **OK** | — |
+| Gerador | 🔴 **NC** | Necessário abastecimento tanque com 60% de combustivel (**CH-261229-0826-10**) |
+| Guarita | 🟢 **OK** | — |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🟢 **OK** | — |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🟢 **OK** | — |
+| Morgue | 🔴 **NC** | Botão liga/desliga da câmara fria danificado (**CH-261229-0826-11**) |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🟢 **OK** | — |
+| Pintura | 🟢 **OK** | — |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🟢 **OK** | — |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🟢 **OK** | — |
+| Quadros de Distribuição Elétrica | 🟢 **OK** | — |
+| Raio-X | 🟢 **OK** | — |
+| Recepção | 🟢 **OK** | — |
+| Refeitório | 🟢 **OK** | — |
+| Repouso | 🔴 **NC** | vaso entupido (**CH-261229-0826-12**) |
+| Respirador Pulmonar Mecânico | 🟢 **OK** | — |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🟢 **OK** | — |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Apoio de Enfermagem | 🟢 **OK** | — |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🟢 **OK** | — |
+| SCIH | 🟢 **OK** | — |
+| Subestação, Transformador e Nobreaks | 🟢 **OK** | — |
+| Telhado e Cobertura | 🟢 **OK** | — |
+| Tomografia | 🟢 **OK** | — |
+| UCI | 🟢 **OK** | — |
+| Ultrassonografia | 🟢 **OK** | — |
