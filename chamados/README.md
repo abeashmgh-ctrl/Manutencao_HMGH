@@ -7,7 +7,6 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CH-261229-0826-12** | 26/12/2026 | **Repouso** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
 | **CH-261229-0826-11** | 26/12/2026 | **Morgue** | Sylvio (Checklist POP-013) | Botão liga/desliga da câmara fria danificado | Sem foto | **Aberto** |
 | **CH-261229-0826-10** | 26/12/2026 | **Gerador** | Sylvio (Checklist POP-013) | Necessário abastecimento tanque com 60% de combustivel | Sem foto | **Aberto** |
 | **CH-261229-0826-09** | 26/12/2026 | **Enfermaria 223/224** | Sylvio (Checklist POP-013) | vaso entupido | Sem foto | **Aberto** |
