@@ -28,3 +28,4 @@
 
 | Nº Reg. | Data / Hora | Empresa / Contrato | Tipo de Atendimento | Equipamento / Sistema / Setor | Técnico Executor (Terceiro) | Nº OS / RAT / MTR / Laudo | Status / Pendências | Acompanhante HMGH | Evidência |
 | :--- | :---: | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
+| **CT-261230-151528** | 30/12/2026 08:49 | **Contrato Empresa Limpa Fossa** *(Contr: 001/2026)* | Manutenção Corretiva / Chamado | Limpeza de Fossa / Bomba de sucção / 16m³ — Procedimento para limpeza da fossa de esgoto sanitário, realizado pela empresa Adonay Limpeza de Fossa e Desentupidora, coletado o equivalente por sucção 16m³ de uma caminhão e feito destinação correta para a Estação de Tratamento de Esgoto da Saneago | Diego / Patric | RAT-001-2026 | 🟢 Concluído — Sistema/Equipamento Operacional | Sylvio Alves / Manutenção | [Ver Foto](chamados/assets/CT-261230-151528_contrato.jpeg ':ignore') |
