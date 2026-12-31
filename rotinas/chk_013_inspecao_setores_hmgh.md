@@ -1269,3 +1269,157 @@
 | Tomografia | 🟢 **OK** | — |
 | UCI | 🟢 **OK** | — |
 | Ultrassonografia | 🟢 **OK** | — |
+
+---
+
+### Ronda de Inspeção — 30/12/2026 (09:25 às 11:25 • Inspetor: Sylvio)
+
+> **Resumo:** `100` setores **OK** • `19` **Não Conformidades (NC)** • `19` chamados abertos.
+
+#### Não Conformidades Registradas (Pág. 02 — FOR MAN 013)
+
+| Data | Setor | Não Conformidade Encontrada | Chamado Nº |
+| :--- | :--- | :--- | :---: |
+| 30/12/2026 | **Abrigo de Resíduo** | Fechar portas do abrigo | **CH-261231-1039-01** |
+| 30/12/2026 | **Ar Comprimido** | Verificar casamento de cilindros | **CH-261231-1039-02** |
+| 30/12/2026 | **Cadeiras, Mobiliário e Transporte** | Conserto de cadeiras de banho e de acompanhante | **CH-261231-1039-03** |
+| 30/12/2026 | **Camas Hospitalares e Colchões** | Falta 12 colchões no repouso | **CH-261231-1039-04** |
+| 30/12/2026 | **Contrato — Coleta de Óleo Vegetal Saturado (Cozinha)** | A definir contrato e cadastro pra emissão do MTR | **CH-261231-1039-05** |
+| 30/12/2026 | **Contrato — Dedetizadora Dourados (Controle de Pragas)** | Agendado aplicação de veneno para o dia 05-01-2027 às 16h | **CH-261231-1039-06** |
+| 30/12/2026 | **Contrato — Empresa Limpa Fossa** | A definir contrato | **CH-261231-1039-07** |
+| 30/12/2026 | **Contrato — Limpeza da Caixa d'Água** | A definir contrato | **CH-261231-1039-08** |
+| 30/12/2026 | **Contrato — Remoção e Descarte da Caixa de Gordura e Resíduos Gordurosos** | Aguardando definição de contrato para emissão do MTR | **CH-261231-1039-09** |
+| 30/12/2026 | **CME** | Aguardando aprovação de orçamento | **CH-261231-1039-10** |
+| 30/12/2026 | **Depósito** | Necessário limpeza e organização | **CH-261231-1039-11** |
+| 30/12/2026 | **DML 1** | Falta desentupidor de vaso | **CH-261231-1039-12** |
+| 30/12/2026 | **Enfermaria 107/108** | Infiltração na parede | **CH-261231-1039-13** |
+| 30/12/2026 | **Enfermaria 221/222** | Tampa e assento sanitário | **CH-261231-1039-14** |
+| 30/12/2026 | **Enfermaria de Isolamento 1** | Torneira | **CH-261231-1039-15** |
+| 30/12/2026 | **Estacionamento** | Sinalização horizontal | **CH-261231-1039-16** |
+| 30/12/2026 | **Respirador Pulmonar Mecânico** | 3 respiradores aguardando manutenção | **CH-261231-1039-17** |
+| 30/12/2026 | **Roçagem e Áreas Externas** | Remoção de entulho | **CH-261231-1039-18** |
+| 30/12/2026 | **Subestação, Transformador e Nobreaks** | Limpeza | **CH-261231-1039-19** |
+
+#### Matriz de Verificação por Setor (Pág. 01 — FOR MAN 013)
+
+| Setor Inspecionado | Status | Observação / Chamado |
+| :--- | :---: | :--- |
+| Abrigo de Resíduo | 🔴 **NC** | Fechar portas do abrigo (**CH-261231-1039-01**) |
+| Acessibilidade | 🟢 **OK** | — |
+| Administrativo | 🟢 **OK** | — |
+| Água | 🟢 **OK** | — |
+| Águas Pluviais e Infiltrações | 🟢 **OK** | — |
+| Ar Comprimido | 🔴 **NC** | Verificar casamento de cilindros (**CH-261231-1039-02**) |
+| Ar Condicionado e Climatização | 🟢 **OK** | — |
+| Assistência Social | 🟢 **OK** | — |
+| Autoclave — CME (Manutenção / Qualificação) | 🟢 **OK** | — |
+| Bebedouros | 🟢 **OK** | — |
+| Bomba de Infusão (Manutenção / Calibração) | 🟢 **OK** | — |
+| Bomba de Infusão (Movimentação de Setor) | 🟢 **OK** | — |
+| Cadeiras, Mobiliário e Transporte | 🔴 **NC** | Conserto de cadeiras de banho e de acompanhante (**CH-261231-1039-03**) |
+| CAF | 🟢 **OK** | — |
+| Caixa de Gordura | 🟢 **OK** | — |
+| Caixas d'Água e Reservatórios | 🟢 **OK** | — |
+| Calhas | 🟢 **OK** | — |
+| Câmara Fria e Necrotério | 🟢 **OK** | — |
+| Camas Hospitalares e Colchões | 🔴 **NC** | Falta 12 colchões no repouso (**CH-261231-1039-04**) |
+| Central de Gases | 🟢 **OK** | — |
+| Central Tecnologia da Informação | 🟢 **OK** | — |
+| Contrato — Bravin (Vasos de Pressão, Ar Comprimido e Vácuo) | 🟢 **OK** | — |
+| Contrato — Coleta de Óleo Vegetal Saturado (Cozinha) | 🔴 **NC** | A definir contrato e cadastro pra emissão do MTR (**CH-261231-1039-05**) |
+| Contrato — Dedetizadora Dourados (Controle de Pragas) | 🔴 **NC** | Agendado aplicação de veneno para o dia 05-01-2027 às 16h (**CH-261231-1039-06**) |
+| Contrato — Empresa Limpa Fossa | 🔴 **NC** | A definir contrato (**CH-261231-1039-07**) |
+| Contrato — Limpeza da Caixa d'Água | 🔴 **NC** | A definir contrato (**CH-261231-1039-08**) |
+| Contrato — Malta (Ar Condicionado / PMOC) | 🟢 **OK** | — |
+| Contrato — Multi Service (Gerador de Energia) | 🟢 **OK** | — |
+| Contrato — Outros Serviços de Contrato Terceirizado | 🟢 **OK** | — |
+| Contrato — Remoção e Descarte da Caixa de Gordura e Resíduos Gordurosos | 🔴 **NC** | Aguardando definição de contrato para emissão do MTR (**CH-261231-1039-09**) |
+| Contrato — Vanguarda (Comodato Bomba de Infusão e Monitor) | 🟢 **OK** | — |
+| Contrato — White Martins (Gases Medicinais, Tanque e Backup) | 🟢 **OK** | — |
+| Chuveiros Elétricos | 🟢 **OK** | — |
+| CME | 🔴 **NC** | Aguardando aprovação de orçamento (**CH-261231-1039-10**) |
+| Coordenação Assistencial | 🟢 **OK** | — |
+| Cozinha Hospitalar | 🟢 **OK** | — |
+| Cuidados Paliativos | 🟢 **OK** | — |
+| Dedetização e Controle de Pragas | 🟢 **OK** | — |
+| Depósito | 🔴 **NC** | Necessário limpeza e organização (**CH-261231-1039-11**) |
+| DML 1 | 🔴 **NC** | Falta desentupidor de vaso (**CH-261231-1039-12**) |
+| DML 2 | 🟢 **OK** | — |
+| Enfermaria 101/102 | 🟢 **OK** | — |
+| Enfermaria 103/104 | 🟢 **OK** | — |
+| Enfermaria 105/106 | 🟢 **OK** | — |
+| Enfermaria 107/108 | 🔴 **NC** | Infiltração na parede (**CH-261231-1039-13**) |
+| Enfermaria 109/110 | 🟢 **OK** | — |
+| Enfermaria 111/112 | 🟢 **OK** | — |
+| Enfermaria 113/114 | 🟢 **OK** | — |
+| Enfermaria 115/116 | 🟢 **OK** | — |
+| Enfermaria 117/118 | 🟢 **OK** | — |
+| Enfermaria 119/120 | 🟢 **OK** | — |
+| Enfermaria 121/122 | 🟢 **OK** | — |
+| Enfermaria 123/124 | 🟢 **OK** | — |
+| Enfermaria 125/126 | 🟢 **OK** | — |
+| Enfermaria 127/128 | 🟢 **OK** | — |
+| Enfermaria 129/130 | 🟢 **OK** | — |
+| Enfermaria 201/202 | 🟢 **OK** | — |
+| Enfermaria 203/204 | 🟢 **OK** | — |
+| Enfermaria 205/206 | 🟢 **OK** | — |
+| Enfermaria 207/208 | 🟢 **OK** | — |
+| Enfermaria 209/210 | 🟢 **OK** | — |
+| Enfermaria 211/212 | 🟢 **OK** | — |
+| Enfermaria 213/214 | 🟢 **OK** | — |
+| Enfermaria 215/216 | 🟢 **OK** | — |
+| Enfermaria 217/218 | 🟢 **OK** | — |
+| Enfermaria 219/220 | 🟢 **OK** | — |
+| Enfermaria 221/222 | 🔴 **NC** | Tampa e assento sanitário (**CH-261231-1039-14**) |
+| Enfermaria 223/224 | 🟢 **OK** | — |
+| Enfermaria CP1/CP2 | 🟢 **OK** | — |
+| Enfermaria CP3/CP4 | 🟢 **OK** | — |
+| Enfermaria de Isolamento 1 | 🔴 **NC** | Torneira (**CH-261231-1039-15**) |
+| Enfermaria de Isolamento 2 | 🟢 **OK** | — |
+| Engenharia Clínica | 🟢 **OK** | — |
+| Estacionamento | 🔴 **NC** | Sinalização horizontal (**CH-261231-1039-16**) |
+| Farmácia | 🟢 **OK** | — |
+| Faturamento | 🟢 **OK** | — |
+| Forros | 🟢 **OK** | — |
+| Fossa e Esgotamento Sanitário | 🟢 **OK** | — |
+| Gerador | 🟢 **OK** | — |
+| Guarita | 🟢 **OK** | — |
+| Hemodiálise | 🟢 **OK** | — |
+| Higiene e Limpeza | 🟢 **OK** | — |
+| Iluminação | 🟢 **OK** | — |
+| Janelas | 🟢 **OK** | — |
+| Laboratório | 🟢 **OK** | — |
+| Morgue | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Manutenção / Acessórios) | 🟢 **OK** | — |
+| Monitor Multiparamétrico (Movimentação de Setor) | 🟢 **OK** | — |
+| Móveis e Armazenamento | 🟢 **OK** | — |
+| Ouvidoria | 🟢 **OK** | — |
+| Oxigênio, Gases Medicinais e Vácuo | 🟢 **OK** | — |
+| Pintura | 🟢 **OK** | — |
+| Pisos, Rodapés e Revestimentos | 🟢 **OK** | — |
+| Portas e Portões | 🟢 **OK** | — |
+| Posto de Enfermagem 1 | 🟢 **OK** | — |
+| Posto de Enfermagem 2 | 🟢 **OK** | — |
+| Prescrição Médica | 🟢 **OK** | — |
+| Prevenção e Combate a Incêndio | 🟢 **OK** | — |
+| Projeto Arquitetônico e Regularização Sanitária | 🟢 **OK** | — |
+| QGBT | 🟢 **OK** | — |
+| Quadros de Distribuição Elétrica | 🟢 **OK** | — |
+| Raio-X | 🟢 **OK** | — |
+| Recepção | 🟢 **OK** | — |
+| Refeitório | 🟢 **OK** | — |
+| Repouso | 🟢 **OK** | — |
+| Respirador Pulmonar Mecânico | 🔴 **NC** | 3 respiradores aguardando manutenção (**CH-261231-1039-17**) |
+| RH | 🟢 **OK** | — |
+| Roçagem e Áreas Externas | 🔴 **NC** | Remoção de entulho (**CH-261231-1039-18**) |
+| Rouparia | 🟢 **OK** | — |
+| Sala de Apoio de Enfermagem | 🟢 **OK** | — |
+| Sala de Reunião | 🟢 **OK** | — |
+| Sala Multi | 🟢 **OK** | — |
+| SAME | 🟢 **OK** | — |
+| SCIH | 🟢 **OK** | — |
+| Subestação, Transformador e Nobreaks | 🔴 **NC** | Limpeza (**CH-261231-1039-19**) |
+| Telhado e Cobertura | 🟢 **OK** | — |
+| Tomografia | 🟢 **OK** | — |
+| UCI | 🟢 **OK** | — |
+| Ultrassonografia | 🟢 **OK** | — |
