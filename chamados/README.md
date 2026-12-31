@@ -7,6 +7,25 @@
 
 | ID | Data Abertura | Setor | Solicitante | Solicitação | Foto | Status / Evolução |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CH-261231-1039-19** | 30/12/2026 | **Subestação, Transformador e Nobreaks** | Sylvio (Checklist POP-013) | Limpeza | Sem foto | **Aberto** |
+| **CH-261231-1039-18** | 30/12/2026 | **Roçagem e Áreas Externas** | Sylvio (Checklist POP-013) | Remoção de entulho | Sem foto | **Aberto** |
+| **CH-261231-1039-17** | 30/12/2026 | **Respirador Pulmonar Mecânico** | Sylvio (Checklist POP-013) | 3 respiradores aguardando manutenção | Sem foto | **Aberto** |
+| **CH-261231-1039-16** | 30/12/2026 | **Estacionamento** | Sylvio (Checklist POP-013) | Sinalização horizontal | Sem foto | **Aberto** |
+| **CH-261231-1039-15** | 30/12/2026 | **Enfermaria de Isolamento 1** | Sylvio (Checklist POP-013) | Torneira | Sem foto | **Aberto** |
+| **CH-261231-1039-14** | 30/12/2026 | **Enfermaria 221/222** | Sylvio (Checklist POP-013) | Tampa e assento sanitário | Sem foto | **Aberto** |
+| **CH-261231-1039-13** | 30/12/2026 | **Enfermaria 107/108** | Sylvio (Checklist POP-013) | Infiltração na parede | Sem foto | **Aberto** |
+| **CH-261231-1039-12** | 30/12/2026 | **DML 1** | Sylvio (Checklist POP-013) | Falta desentupidor de vaso | Sem foto | **Aberto** |
+| **CH-261231-1039-11** | 30/12/2026 | **Depósito** | Sylvio (Checklist POP-013) | Necessário limpeza e organização | Sem foto | **Aberto** |
+| **CH-261231-1039-10** | 30/12/2026 | **CME** | Sylvio (Checklist POP-013) | Aguardando aprovação de orçamento | Sem foto | **Aberto** |
+| **CH-261231-1039-09** | 30/12/2026 | **Contrato — Remoção e Descarte da Caixa de Gordura e Resíduos Gordurosos** | Sylvio (Checklist POP-013) | Aguardando definição de contrato para emissão do MTR | Sem foto | **Aberto** |
+| **CH-261231-1039-08** | 30/12/2026 | **Contrato — Limpeza da Caixa d'Água** | Sylvio (Checklist POP-013) | A definir contrato | Sem foto | **Aberto** |
+| **CH-261231-1039-07** | 30/12/2026 | **Contrato — Empresa Limpa Fossa** | Sylvio (Checklist POP-013) | A definir contrato | Sem foto | **Aberto** |
+| **CH-261231-1039-06** | 30/12/2026 | **Contrato — Dedetizadora Dourados (Controle de Pragas)** | Sylvio (Checklist POP-013) | Agendado aplicação de veneno para o dia 05-01-2027 às 16h | Sem foto | **Aberto** |
+| **CH-261231-1039-05** | 30/12/2026 | **Contrato — Coleta de Óleo Vegetal Saturado (Cozinha)** | Sylvio (Checklist POP-013) | A definir contrato e cadastro pra emissão do MTR | Sem foto | **Aberto** |
+| **CH-261231-1039-04** | 30/12/2026 | **Camas Hospitalares e Colchões** | Sylvio (Checklist POP-013) | Falta 12 colchões no repouso | Sem foto | **Aberto** |
+| **CH-261231-1039-03** | 30/12/2026 | **Cadeiras, Mobiliário e Transporte** | Sylvio (Checklist POP-013) | Conserto de cadeiras de banho e de acompanhante | Sem foto | **Aberto** |
+| **CH-261231-1039-02** | 30/12/2026 | **Ar Comprimido** | Sylvio (Checklist POP-013) | Verificar casamento de cilindros | Sem foto | **Aberto** |
+| **CH-261231-1039-01** | 30/12/2026 | **Abrigo de Resíduo** | Sylvio (Checklist POP-013) | Fechar portas do abrigo | Sem foto | **Aberto** |
 | **CH-261229-0826-10** | 26/12/2026 | **Gerador** | Sylvio (Checklist POP-013) | Necessário abastecimento tanque com 60% de combustivel | Sem foto | **Aberto** |
 | **CH-261229-0826-02** | 26/12/2026 | **Bebedouros** | Sylvio (Checklist POP-013) | Limpeza do bebedor | Sem foto | **Aberto** |
 | **CH-261229-0826-01** | 26/12/2026 | **Autoclave — CME (Manutenção / Qualificação)** | Sylvio (Checklist POP-013) | vazamento de água | Sem foto | **Aberto** |
